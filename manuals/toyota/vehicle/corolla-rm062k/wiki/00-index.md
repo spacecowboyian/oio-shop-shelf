@@ -1,6 +1,6 @@
 # Index — Toyota Corolla chassis and body repair manual — RM062K (May 1987, French)
 
-[Open the English reader with original scans](../read.html)
+[Download the English PDF with linked French diagrams](https://github.com/spacecowboyian/oio-shop-shelf/releases/download/manuals-corolla-rm062k/RM062K-reviewed-English-indexed.pdf) · [Review decisions](../review/decisions.md)
 
 ## Chapters
 
