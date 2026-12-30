@@ -1,0 +1,108 @@
+CL-16
+
+CIRCUIT DE CLIMATISATION — Compresseur
+
+€
+
+L'h LE,
+
+AGTIIE
+
+sms. Except. Css du
+
+, FI\YX moteur 1C moteur 1C
+VU =
+
+Lisa LL]
+
+120°C
+
+Avec la direction
+Arrôt éanvistée
+
+{sans continuité! TT
+PL ed (IR?
+
+En fonction
+{continuité}
+
+ni
+
+mr
+
+1809c * Sans direction
+
+COMPRESSEUR
+VÉRIFICATION SUR LE VÉHICULE
+
+1.
+
+INSTALLER LE BLOC DES MANOMÈTRES DE COL-
+LECTEUR
+{Se reporter à ls page CL-14)
+
+FAIRE TOURNER LE MOTEUR AU RÉGIME RALENTI
+
+VÉRIFIER LES POINTS SUIVANTS AU NIVEAU DU COM-
+PRESSEUR:
+
+(a) Les indications fournies par les manomètres haute
+pression et basse pression ne doivent pas respecti-
+vernent être plus basses ni plus élevées que les valeurs
+nominales.
+
+{b) Bruit métallique
+{c) Fuites du joint d'étanchéité d'arbre
+
+Remettre le compresseur en état quand l'une des vérifica-
+tions révèle une défaillance.
+
+VÉRIFIER L'ACCOUPLEMENT MAGNÉTIQUE
+
+(8) Vérifier s'il y a des traces d'huile sur le plateau dé pres-
+sion et le rotor.
+
+{b) Vérifier si les roulements de l'accouplement magné-
+tique font du bruit ou si de la graisse en suinte,
+
+{c) Se servir d'un ohmmètre pour mesurer la résistance
+de la bobine de stator entre le fil de jonction de l'accou-
+plement et la masse.
+
+Résistance nominale: 3,4 — 3,8 ( à 20°C
+
+Remplacer la bobine si la résistance ne correspond pas à
+
+la valeur spécifiée.
+
+(d) Relier le câble positif (+} provenant de la batterie à
+la borne 1 et vérifier que l'accouplement magnétique
+est excité dans ces conditions.
+
+Remplacer le bobinage si l'accouplement magnétique n'est
+pas excité,
+
+MESURE DE PRÉCAUTION: Ne pas court-circuiter le fil-
+positif (+) du faisceau de fils électriques et le véhicule au
+moment de l’application de la tension de la batterie.
+
+VÉRIFIER LE CAPTEUR DE VITESSE DE ROTATION
+(Moteurs 4A-GE, 2E, 1C: uniquement avec la direction
+assistée)
+
+Mesurer le résistance entre les deux bornes À et B du cap-
+teur de vitesse de rotation à l'aide d'un ohmmètre.
+
+Résistance nominale: 200 — 260 { à 20°C
+Remplacer le capteur de vitesse de rotation si la résistance
+ne correspond pas à la valeur spécifiée.
+
+VÉRIFIER LE CAPTEUR DE TEMPÉRATURE
+{Uniquement pour les moteurs 4A-GE, 2E)
+
+Vérifier qu'il existe Une continuité entre les deux bornes
+C et D.
+
+Remplacer le capteur de température si la continuité n'est
+pas relevée.
+

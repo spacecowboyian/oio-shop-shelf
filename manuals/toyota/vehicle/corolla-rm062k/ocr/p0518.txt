@@ -1,0 +1,64 @@
+CIRCUIT DE CLIMATISATION — Description générale
+
+1.  SCHÉMA DE PRINCIPE DE CIRCUIT DE CLIMATISATION
+Coupe- Relais de Fusible de  Contacteur de
+circuit chauffage climatissteur clilinstisateur ©
+57 © MS 56
+Relais
+e Le = (il Double d'accouplernent
+Contacteur Fusible pressostat magnétique
+d'allumage Moteur de
+soufflerie ef Amplifi
+= ï Soüpape de |*MPIIICs- Capteur de
+—<- Batterie commutation |teur de cli- | témpératüré
+Réglage de [à à dépression |matiseur
+puissance de 1 &
+soufflerie apteur de
+vitesse de Accouple-
+rotation ment
+___ _"imn magnétique
+de k<A » Thermistance a
+Temp.
+AC 1308
+2. COMMENT L'ACCOUPLEMENT MAGNÉTIQUE EST-IL EXCITÉ ?
+
+Le processus général jusqu'à ée que l'accouplement magnétique soit excité est décrit ci-dessous.
+
+(©)
+
+S-O-—0-0-6-6-—® —© -e-
+
+Contacteur d'allumage placé sur ‘’ON'’
+
+Réglage de puissance de soufflerie placée sur ‘ON’ — Relais de chauffage placé sur ON’
+{Moteur de soufflerie placé sur ‘‘RUN‘‘)
+
+Contacteur de climatiseur placé sur ‘’ON'* Amplificateur de climatiseur placé sur
+
+"ON!" (alimentation générale de l'ampli-
+ficateur de climatiseur)
+
+Double pressostat placé sur ‘’ON’’:
+Etat du liquide réfrigérant (2,1 kg/cm2? (206 kPa) à moins de 27 kg/com*? (2.648 kPa))
+
+La thermistance fournit ta température de l'évaporateur à l'amplificateur de climatiseur.
+
+Soupape de commutation à dépression placée sur ‘'ON'"
+
+Ralenti accéléré du moteur
+
+Relais d'accouplement magnétique placé sur "ON":
+
+Capteur de température placé sur ON‘:
+La température du capteur de température est inférieure à 180°C.
+
+Accouplernent magnétique placé sur ‘’ON’’
+
+Le capteur de vitesse de rotation informe l'amplificateur de climatiseur de la vitesse de rotation
+du compresseur.
+
+Si le compresseur n'est pas bloqué, l'accouplement magnétique est excité en permanence.
+NB: Le véhicule équipé d'un moteur 1C est muni d'un système électrique de sorte que l'accouple-
+
+ment mégnétique n'est pas excité ä intermittence lors de la mise en marche du moteur.
+

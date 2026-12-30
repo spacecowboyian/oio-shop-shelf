@@ -1,0 +1,45 @@
+EC-44 CIRCUITS ÉLECTRIQUES DE LA CARROSSERIE — Combiné de bord
+Except. Coupé: conduite à droite, sans compte-tours (Euro
+Bloc raccord Bloc raccord Bloc raccord
+de câblage ‘'A'’ de céblage ‘‘B'* de câblage ‘’C'’
+Drm Er TAN : # ia à
+S165432 WS876 5432) 10947 654323
+DE
+CAT
+No. Sur bloc raccord de câblage
+3 | Masse (sans rhéastat de réglage d'éclairage)
+Voyant de niveau Borne 1 de rhéostat de réglage d'éclairege
+Le 0 C3 À favec un rhéostat de réglage d'éclairage)
+ai -ge HE — 5 | Fusible TAIL
+auge dé niveny
+LS 82 6 | Sonde émettrice de thermomètre d'eau
+© 81 8 | Bome 10 do commande de Hrojecteurs antibrouillard avridre
+Thermomètre d'eau DAS 1 | Mosse
+Voyant de élignotint 2 | Borne 3 de sonde émattrice de niveau d'assence
+c7 01 _ 3 | Fusibi GE
+Vovant de chanotant usible GAU
+ca o—1 gauche —0 08 4 | Temporisntaur de préchauffage
+Voyant de faux de 8 ë x
+ct route 5 orne 1 de contacteur de rappel de fltre à eséenou
+Sr d'ouverture & | Contrôleur Econodrive de contactéur de dépression
+C1 O— pe PIRPER n—O'c2 8 | fusible CHARGE
+ovant de décharge k
+oh 0) ka & pt" S |} Fusiblè ENGINE
+Lg Voyant de filtre à du)
+sence 1 | Fusible DOME
+B-5
+Voyant dé fran 2 | Contecteur de platonnier sur porte
+© Voyant de Fosse 268 3 | Bome 2 de sonde émettrice de niveau d'essence
+1]
+Dr ue ho cs + | Borne 10 de contactour de désémbueur de lunette arrière
+pÿ-2échaullage 4 BA 5 | Menotontact de basse pression d'huile
+ca o—À @) nt ° | C 5 | Borne 3 dé contacteur de rappel de niveau de liquide de
+Voyent de projecteurs frein et contacteur de frein de stationnement {série CE)
+anubrouillard arriére | :
+AB O— M D-MHrouaNE armée 7 | Bome 28 do commande combinée
+NO 8 | Masse
+Circuit de . 9 Île
+contrôleur orne 25 de commande combinée
+Econagrive | 10 | Some 23 de commande combinée
+xe @ Voyant: d'éciairoge O A3
+

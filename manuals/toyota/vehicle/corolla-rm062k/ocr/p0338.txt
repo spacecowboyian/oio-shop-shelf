@@ -1,0 +1,75 @@
+EC-28 CIRCUITS ÉLECTRIQUES DE LA CARROSSERIE — Dispositifs d'éclairage
+
+RELAIS D'INTÉGRATION Système de rappel de dispositif d'éclairage
+allumés
+
+VÉRIFICATION DU RELAIS D'INTÉGRATION
+
+PTE (Continuité)
+ho ulnirie 614
+
+Vérifier qu'il existe une continuité entre les bo
+
+[Méle)
+
+(Femelle) ayant 8 même numéro du bloc raccord de câbl
+fi mâle et du bloc raccord de câblage femelle du r
+HEË OOOENOMTTE {b) Appliquer la pointe de touche de l'ohmmètre de f
+=—_——> stiasr que le courant provenant de l'appareil puisse cir
+S:121:C
+
+de la borne 12 à 8 puis vérifier qu'il y a contin
+
+(cl Inverser la position des pointes de touche et v
+à présent qu'il n'y a pas de continuité.
+
+Remplacer le relais si la continuité n'est pas conforme
+spécifications.
+
+Côté faisceau de fils électriques
+
+(Circuit de relais)
+
+Débrancher les blocs raccord de câblage du relais et v
+fier l'état des blocs raccord de câblage côté faisceau
+fils électriques et côté bloc de raccordement d'après &
+Côte bloc de raccordament indications du tableau ci-dessous.
+
+N2fhous|n)3/818j4 31/2!t
+
+(Côté faisceau de fils électriques)
+
+Elément à vérifier | Branchement de l'ins- Conditions de vérification Valeur spécifiée
+
+Continuité ‘2-9 _ “Continuité
+
+Réglage de | Déverrouilée fintarrupteur dé bouclu sur OFFI | Absence dé continuité !
+16 — Masse la ceinture
+de sécurité | Bouclée (interrupteur de boucle sur ON) | Continuiré
+
+7 — Masse _ Continuité
+
+*%: Uniquement pour les modèles équipés d'un système de rappel de fixation de celnture de sécurité.
+*2; [| y a une résisténce dans le-circuit étant donné la présence d'une limpe.
+
+| (Côté bloc de raccordement)
+
+Elément à vérifier | Bionehement de l'ins- Conditions de vérification Valeur spécifiée
+| Continuité 8 — Masse Etat de la porte Fermée fintémupteur de plefonnié: sut OFF] | Abnënce de continuité W
+côté conducteur Ouverte {intérruptaur de plafonnier sur ONI | Continuité
+\2 = dise Etat de le porte Fermée fintorruptuur de platonniar sur OFFI | Absence de continuité L
+côté passager Ouverte (interrupteur de plafonniss aur ON) | Continuité
+Tension = Mise Position du contac- [LOCK Aueune tension
+teur d'allumage ACC Tension de {a battorie
+Position du contac- |LOCK ou ACC Aucune tension
+8 — Mosse #
+teur d'allumage ON Tenbion de la batterie
+Î . [OFF Auoune ténsion
+11 = Masse Position de 1à com :
+mande d'écisirage |TAIL Tension de la batterie
+"13 — Masse _- Tension de la batterie
+“12 Uniquement pour les modèles équipés d'un système de rappel dé fixation dé celnture de séeurité.
+
+Remplacer le relais si son fonctionnement n'est pas con-
+forme aux spécifications.
+

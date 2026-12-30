@@ -1,0 +1,68 @@
+CL-32 CIRCUIT DE CLIMATISATION — Soupape de cominutation à dépression
+
+ACQU 74
+
+ACOG75
+
+Absence de continuité
+
+ACOG7?
+
+SOUPAPE DE COMMUTATION À
+DÉPRESSION
+
+{Se reporter à la pages CL-9.)
+
+VÉRIFICATION DE LA SOUPAPE DE COMMUTA-
+TION À DÉPRESSION
+
+pe
+
+DÉPOSER LA SOUPAPE DE COMMUTATION À
+DÉPRESSION
+
+VÉRIFIER LA CONTINUITÉ DU CIRCUIT DE DÉPRESSION
+
+DANS LA SOUPAPE DE COMMUTATION À DÉPRESSION
+
+EN SOUFFLANT DANS LE CONDUIT
+
+{a) Raccorder les bornes de soupape de commutation à
+dépression aux bornes de batterie en procédant
+comme représenté sur l'illustration.
+
+{b) injecter de l'air dans le conduit "A" et vérifier que l'air
+
+ressort par le conduit ‘’B'* mas non pes par le filtre
+"C°r.
+
+{c) Débrancher la batterie,
+
+{d} injecter de l'air dans le coriduit ‘’A'* et vérifier que l'air
+ressort par le filtre ‘‘C'" mais non pas par le conduit
+LL : LES
+
+Remplacer la soupape de commutation à dépression quand
+
+une anomalle est relevée,
+
+VÉRIFIER S'IL Y À UN COURT-CIRCUIT
+
+Utiliser un ohmmètre pour vérifier qu'aucune continuité
+n'est relevée entre chacune des bornes et le boîtier de la
+soupape de commutation & dépression.
+
+Réparer ou remplacer la soupape de commutation à dépres-
+sion quand un court-circuit est relevé.
+
+VÉRIFIER S'IL Y A COUPURE DE CIRCUIT
+
+Utiliser un ohmmètre pour mesurer la résistance entre les
+deux bornes de la soupape de commutation à dépression.
+
+Résistance nominale:
+37 — 44 9 à 20°C
+
+Remplacer la soupape de commutation à dépression si la
+résistance n'est pas conforme aux spécifications.
+

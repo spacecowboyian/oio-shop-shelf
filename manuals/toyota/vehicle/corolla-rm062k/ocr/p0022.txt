@@ -1,0 +1,38 @@
+ENSEMBLE BOITE DE VITESSES MANUELLE ET PONT AVANT —
+
+Dépannage
+
+Mesures de précaution,
+
+niture d'étanchéité en se servant d'une lame de rasoir où d'un grattoir conçu pour ce travail.
+
+MESURES DE PRÉCAUTION
+
+Se conformer aux recommandations suivantes lors de l'utilisation du produit FIPG.
+* Retirer soigneusement toute trace de produit d'étanchéité usé (FIPG) des surfaces d'application de la gar-
+
+* Nettoyer soigneusement toutes les pièces démontées pour retirer la moindre trace de produit.
+* Nettoyer les deux surfaces d'étanchéité à l'aide d'un solvant sans résidus.
+* Appliquer un cordon de produit d'étanchéité d'environ 1 mm d'épaisseur sur la surface à rendre étanche:
+
++ L'assemblage des pièces doit se faire en moins de 10 minutes après l'application sinon le produit d'étan-
+chéité (FIPG} doit être complètement retiré et une nouvelle application doit être faite.
+
+vitesses
+
+Anomalie Causes possibles Remèdes Page
+Bruit Avarie de la boîte de vitesses ou Démonter et examiner la boîte de BM-8,
+du différentiel vitesses ou le différentiel 31, 57
+Mauvaise qualité d'huile Changer d'huile
+Insuffisance d'huile Refaire l'appaint d'huile
+Fuites d'huile Excès d'huile Eliminer l'excédent d'huile
+Usure ou endommagement de joint | Remplacer {e joint d'étanchéité BM-8,
+d'étanchéité d'huile, joint torique d'huile, l& joint torique Gu la garni- 37: 67,
+ou garhiture d'étanchéité ture d'étanchéité concernés SE-17
+Difficulté où impossibi- Avarie du céble de commande Remplacer le câble de commande
+lité de changer de Avarie de la boîte de vitesses Démonter ét examiner la boîte de | BM-8,
+vitesse vitesses 31, 57
+Les vitesses sautent Avarie de la boîte de vitesses Démonter et examiner la boîte de BM:8,
+
+31, 57
+

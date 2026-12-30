@@ -1,0 +1,75 @@
+EC-70 CIRCUITS ÉLECTRIQUES DE LA CARROSSERIE — Système de chauffage de siège
+
+«||
+
+&.
+
+e
+Oo
+
+Ê
+
+fErbÔt 44 2
+
+Bloc raccard
+de câblage ‘'A!"
+
+Bloc raccord
+de câblage ‘‘B"
+
+GA432G 2.1
+
+ÉtHMI70GA447?
+
+Vérification de dispositif
+1.
+
+VÉRIFIER LA COMMANDE CHAUFFAGE DE SIÈGE
+(Continuité)
+
+Borne
+Position ————
+
+de la coinmande
+Hi OO | o—+o
+LO (a, Le
+
+Remplacer la commande si la continuité n'est pas
+aux spécifications.
+
+VÉRIFICATION DU CHAUFFAGE DE SIÈGE
+(Côté au coussin de siège/continuité}
+
+{al Une continuité doit être relevée entre les bornes
+et B-1.
+
+{b} Choisir un local frais (où la température est infériet
+à 20°C) et vérifier qu'il y a continuité entre les!
+nes À-1 et A-3,
+
+Remplacer le chauffage de siège si la continuité n’est p
+conforme aux spécifications.
+
+(Thermostat/fonctionnement)
+
+(a)  Réchauffer le thermostat jusqu'à 40°C à l'aide d'Ls
+lampe.
+
+(b} Aucune continuité ne doit être relevée entre les «
+nes 1 et 3 à une température supérieure à 408
+
+{c) Laisser le siège refroidir. Dès que la température
+Siège descend en-dessous de 20°C, vérifier qu'il y
+continuité entre les bornes 1 et 3.
+
+Remplacer le chauffage de siège si la continuité n’est
+conforme aux spécifications.
+
+2 4 1 3
+
+(Dossier de siège}
+Vérifier qu'il y a continuité entre les bornes 1 et 2.
+
+Remplacer le chauffage de siège si la continuité n’est a
+conforme aux spécifications.
+

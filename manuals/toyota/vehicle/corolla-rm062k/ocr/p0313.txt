@@ -1,0 +1,67 @@
+CIRCUITS ÉLECTRIQUES DE LA CARROSSERIE — Informations Générales EC-3
+
+RÉENCLENCHEMENT DE COUPE-CIRCUIT |
+
+1.  DÉPOSER LE COUPE-CIRCUIT
+(8) Débrancher le câble négatif (—) de la batterie. |
+{b) Retirer le coupe-cirouit.
+
+2. RÉENCLENCHEMENT DE COUPE-CIRCUIT
+
+LS YP {a} introduire une aiguille dans le trou de réenclenchement
+du coupe-circuit et presser.
+
+Enfoncer / +=
+
+LIABT RE
+
+(b) Se servir d’un ohmmètre pour vérifier qu'il y a conti-
+nuité entre les deux bornes du coupe-cireuit.
+
+Remplacer le coupe-circuit s'il n'y 4 pas la continuité
+prévue.
+
+L'TLRUR
+
+NB: Si le coupe-circuit doit être remplacé, remonter un
+coupe-circuit dont l’'ampérage est identique.
+
+| |
+| |
+12/24 V C.C. 30 À
+
+V/
+
+ns 1
+
+Même valeur d'ampérage
+
+BEL
+
+3. REPOSER LE COUPE-CIRCUIT
+(8) Reposer lé coupe-circuit
+EN, {b} Rebrancher le câble négatif (—) de la batterie.
+
+{ a) f ‘€: N.B: Si le coupe-circuit se déclenche régulièrement et
+
+be ei \ y coupe le courant, c'est l'indice qu'il y a court-circuit quel-
+
+4 que part. Faire vérifier le circuit par un spécialiste en élec-
+! | tricité automobile.
+
+GREUE
+
+REMPLACEMENT DE FUSIBLE ET D'ÉLÉMENT-
+
+FUSIBLE
+
+Même valeur d'armpérage
+10 N.B.: Quand un fusible où un élément-fusible est rem-
+a placé, il est impératif que l'un ou l'autre le soit par un fusi-
+ble ou un élément-fusible ayant le même ampérage.
+
+#
+Le
+
+been
+

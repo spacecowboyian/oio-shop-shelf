@@ -1,0 +1,80 @@
+FR-16
+
+CIRCUIT DE FREINAGE — Servofrein
+
+Côté conduite flexible
+
+»
+Cf = Injection
+és j (EE In) d'air
+
+Injection + | — Absence
+d'air ju
+
+Côté réservoir
+à dépression
+
+d'air
+
+unOobOË
+
+Agent étanchéifiant liquide
+
++
+
+ba1627
+
+REMONTAGE DU SERVOFREIN
+{Se reporter à la page FR-14)
+
+1.
+
+{Moteur Diesel)
+
+la) Retirer le clapet de rétenue de la canalisation
+dépression.
+
+(b) Vérifier que l'air cireule normalement du réservoir:
+dépression à (a conduite flexible.
+
+ic) S'assurer que l'air ne peut pas circuler de fa condu
+flexible au réservoir à dépression.
+
+Au besoin, rernplacer le clapet de retenue.
+
+(d) Enduire le filetage du clapet de retenue d'agent éta
+chéifiant liquide comme représenté.
+
+Agent étanchéifiant liquide: No. de pièce 08826-000
+ou un produit équivalent
+
+le) Reposer le clapet de retenue.
+Couple de serrage: 300 cm.kg (29 N:m)
+
+(f)  Reposer la conduite flexible à dépression sur le clé:
+pet de retenue avec le collier de conduite flexible.
+
+ENDUIRE LES SURFACES DES PIÈCES REPRÉSENTÉES
+SUR LA FIGURE CI-DESSOUS DE GRAISSE À BASE DE
+SILICONE
+
+Surface de coulissement de ta
+
+tige de poussée et du joint
+
+Toute là surface du disque
+
+de réaction
+
+Surface de contact de membrane et de
+Carter
+
+Surface de coulissement de la tige
+d'actionnement et du Corps de soupape
+
+Surface de coulissement du joint
+d'étanchéité de carter postérieur et de
+corps de soupape
+
+en171>
+

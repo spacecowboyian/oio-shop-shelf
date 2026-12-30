@@ -1,0 +1,78 @@
+CL-20 CIRCUIT DE CLIMATISATION — Condenseur
+
+CONDENSEUR )
+
+{Se reporter à la page CL-9.)
+
+VÉRIFICATION SUR LE VÉHICULE
+
+1. VÉRIFIER LE DEGRÉ D'ENDOMMAGEMENT ET D'O8S
+TRUCTION DES AILETTES DE CONDENSEUR
+Les nettoyer au jet d'eau sous pression si elles sont encre
+sées et les assécher à l'air comprimé.
+MESURE DE PRÉCAUTION: Veiller à ne pas endommæ
+ger les ailettes au cours de ce travail,
+Siles allettes sont tardues, les redresser à l'aide d'un tous
+névis où d'une paire de pinces.
+
+2. VÉRIFIER SI LES RACCORDS DE CONDENSEUR FUIENT
+
+A & Au besoin, effectuer les réparations nécessaires.
+2 es 2 EU DÉPOSE DU CONDENSEUR
+
+PC ed DL || | 1: VIDANGER LE CIRCUIT DE RÉFRIGÉRATION
+= ER ES Lo / À Ex {Se reporter à la page CL-15.)
+
+. rhg al 2. DÉPOSER LES ÉLÉMENTS SUIVANTS
+SR OS)": (2) Calandre de radiateur
+NES (b) Attache-capot et entretoise centrale
+{c) Moteur de ventilateur de condenseur
+(td) Avertisseur
+(e) Pare-chocs
+{f) _ Radiateur d'huile (uniquement pour le moteur 4A-GEI
+N.B.: Les conduites flexibles de radiateur d'huile ne doi-
+vert pas être débranchées.
+3. DÉBRANCHER LA CANALISATION DE LIQUIDE ET LA
+CONDUITE FLEXIBLE DE REFOULEMENT DU RACCORD
+DE SORTIE DE CONDENSEUR
+N.8.: Obturer immédiatement les raccords pour empêcher
+toute infiltration d'humidité dans le circuit de réfrigération.
+4.  DÉPOSER LE CONDENSEUR
+Déposer les deux boulons de fixation.
+
+REPOSE DU CONDENSEUR
+(Se reporter à la page CL-9.)
+
+1. REPOSER LE CONDENSEUR
+Reposer les deux boulons de fixation en prenant soin de
+vérifier que les butées en caoutchouc sont parfaitement
+montées sur les brides de montage.
+
+2. REBRANCHER LA CANALISATION DE LIQUIDE ET LA
+CONDUITE FLEXIBLE DE REFOULEMENT AU CON-
+DENSEUR
+Couple de serrage:
+
+Canalisation de liquide 140 cm.kg (14 Nm)
+Conduite flexible de refoulement
+250 cm.kg (25 N:m)
+3. REPOSER LES ÉLÉMENTS SUIVANTS:
+(a) Calandre de radiateur
+{b) Attache-capot et entretoise centrale
+{c) Moteur de ventilateur de condenseur
+id) Avertisseur
+le) Pare-chocs
+{fl Radiateur d'huile (uniquement pour le moteur 4A-GE)
+
+4.  SILE CONDENSEUR A ÉTÉ REMPLACÉ, REMPLIR LE COM-
+PRESSEUR D'HUILE DE COMPRESSEUR
+Huile de compresseur: 4A-GE, 2E/DENSO OIL 7
+
+4A-F, 1C/DENSO OIL 6 ou
+SUNISO 55G
+Verser 40 — 50 cc d'huile
+
+5. FAIRE LE VIDE, CHARGER ET FAIRE UN ESSAI DE FONC-
+TIONNEMENT DU CIRCUIT DE RÉFRIGÉRATION
+{Se reporter à la page CL-15.)
+

@@ -1,0 +1,82 @@
+ENSEMBLE BOITE DE VITESSES MANUELLE ET PONT AVANT — E0ites de vitesses
+
+C40,C50 et C52  BM:19
+
+26.
+
+27.
+
+28.
+
+29.
+
+{b} Se servir d'un comparateur à cadran pour mesurer de
+jeu de graissage entre chaque pignon et l'arbre moteue
+où l'arbre de sortie quand le roulement à galets cylin-
+driques est en place.
+
+Jeu nominal: 0,015 — 0,058 mm
+Jeu maximum: 0,070 mm
+
+Remplacer le pignon, le roulement à galets cylindriques où
+l'arbre quand la limite de jeu est dépassée.
+
+DÉGAGER L'ANNEAU ÉLASTIQUE, DÉPOSER LE ROULE-
+MENT À BILLES RADIAL, LE PIGNON DE QUATRIÈME, LES
+ROULEMENTS À GALETS CYLINDRIQUES ET LA BAGUE
+DE SYNCHRONISATION DE L'ARBRE MOTEUR
+
+(8) Se munir de deux tournevis et d'un marteau pour déga-
+ger l'anneau élastique en le chassant.
+
+{b) Déposer le roulement à billes radial à l'aide d’une
+presse en se servant de l'outil spécial SST.
+
+SST 09950-00020
+
+{c) Déposer le pignon de quatrième, les roulements à
+galets cylindriques et la bague de synchronisation,
+
+DÉPOSER L'ANNEAU ÉLASTIQUE, LE MANCHON BALA-
+DEUR NO. 2 COMPLET, LE PIGNON DE TROISIÈME, LA
+BAGUE DE SYNCHRONISATION ET LES ROULEMENTS À
+GALETS CYLINDRIQUES
+
+{81 Se munir de deux tournevis et d'un marteau pour déga-
+ger l'anneau élastique en le chassant,
+
+{b) Déposer le manchon baladeur No. 2, fe pignon de troi-
+sième, la bague de synchronisation et les roulements
+à galets cylindriques en se servant de l'outil spécial
+SST et d'une presse.
+
+SST 09950-00020
+
+DÉPOSER LE ROULEMENT À BILLES RADIAL, LE PIGNON
+MENÉ DE QUATRIÈME ET L'ENTRETOISE DE L'ARBRE DE
+SORTIE
+
+(8) Déposerle roulement 4 billes radial et le pignon mené
+de quatrième à l'aide d'une presse et de l'outil spé-
+cial SST.
+
+SST 09950-00020
+
+{b) Déposer l'entretoise.
+
+DÉPOSER LE PIGNON MENÉ DE TROISIÈME, LE PIGNON
+DE SECONDE, LE ROULEMENT À GALETS CYLINDRI-
+QUES, L'ENTRETOISE ET LA BAGUE DE SYNCHRONI-
+SATION
+
+la) Engager le manchon baladeur No, 1 dans le pignon
+de première.
+
+{bj Déposer le pignon mené de troisième et le pignon de
+seconde à l'aide d'une presse et de l'outil spécial SST.
+
+SST 09950-00020
+
+(c) Déposer te roulement à galets cylindriques, l’entretoise
+et la bague de synchronisation.
+

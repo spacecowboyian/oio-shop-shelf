@@ -1,0 +1,53 @@
+ENSEMBLE BOITE DE VITESSES
+AUTOMATIQUE ET PONT AVANT — Dépannage BA:5
+
+'ANNAGE
+
+rques d'ordre général
+
+2s pannes d'une boîte de vitesses automatique peuvent être à l'origine d'une défaillance du moteur
+u se situer directement dans la boîte de vitesses. Ces deux secteurs doivent être précisément séparés
+tant de procéder au dépannage proprement dit.
+
+dépannage doit commencer avec la plus simple des opérations et progresser dans l'ordre de difficulté,
+nais il convient avant tout de savoir si la panne de situe dans le moteur ou seulement dans la boîte
+e vitesses.
+
+vérifications doivent être exécutées dans l’ordre suivant:
+
+VÉRIFICATIONS DE BASE (Se reporter à la page BA-8)
+
+(8) Vérifier la pression de gonflage des pneumatiques.
+
+(b) Vérifier le régime ralenti.
+
+{c) Vérifier le niveau d'huile et l'état de l'huile.
+
+(d) Vérifier les repères du câble d'accélérateur
+
+(le) Vérifier la tringlerie de commande de changement de vitesses.
+{(f} Vérifier le contacteur de point mort,
+
+l
+ESSAI DE CALAGE (Se reporter à la page BA-10)
+Vérifier l'état du moteur et du convertisseur de couple.
+
+i
+ESSAI DE RETARD (Se reporter à la page BA-11)
+
+Vérifier l'usure de la boîte de vitesses automatique (chaque embrayage,
+frein et pignon).
+0
+
+ESSAI HYDRAULIQUE {Se reporter à la page BA-12)
+
+Mesurer la pression de canalisation et procéder aux vérifications de base
+du circuit de liquide hydraulique.
+
+ï
+ESSAI SUR ROUTE (Se reporter à la page BA-14)
+
+Vérifier si la défaillance se situe au niveau de la boîte de vitesses automatique.
+Le présence de bruits ou de vibrations permet de penser que !8 panne se situe
+dans le compresseur, le moteur, les demi-arbres de roue, les pneumatiques, etc.
+

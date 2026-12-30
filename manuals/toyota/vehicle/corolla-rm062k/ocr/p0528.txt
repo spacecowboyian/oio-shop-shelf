@@ -1,0 +1,128 @@
+CIRCUIT DE CLIMATISATION — Vérification sur le véhicule
+
+CL-13
+
+Montage Montage Montage
+normal anormal anormal
+ChHouee
+
+£CONC3 LCOQUS
+
+(Moteur 4A:F)
+
+Sans DA
+
+(Moteur 2E)
+
+Avec DA Sans DA
+
+(Moteur 1€)
+
+10 kg
+
+Avec DA
+
+Comp,
+
+Sans DA
+
+AC314
+
+PS (DAI .… Direction assistée
+V/P (PI) ..... Poulie intermédiaire
+C!S (Vi) …. Vilebrequin
+
+VÉRIFICATION SUR LE VÉHICULE
+1.
+
+np
+
+10.
+
+VÉRIFIER LE DEGRÉ D'ENDOMMAGEMENT ET D'OBSTRUCTION
+DES AILETTES DE CONDENSEUR
+
+Les nettoyer au jet d'eau sous pression si elles sont encrassées.
+MESURE DE PRÉCAUTION: Veiller à ne pas endommager les
+ailettes pendant ce travail.
+
+VÉRIFIER QUE LES COURROIES D'ENTRAÎNEMENT SONT INS-
+TALLÉES CORRECTEMENT
+
+Vérifier que les courroies d'entrainement sont engagées Correc-
+tement dans les gorges de poulie.
+
+VÉRIFIER QUE LA TENSION DES COURROIES D'ENTRAÎNEMENT
+EST NORMALE
+
+Tension de courroie d'entraînement sous une pression de 10 kg
+
+(98 N): mm
+Moteur Courroie neuve Courroie usée
+4A —F 6,0 — 7,0 8,5 — 9,5
+48 — GE 6,0 — 7,0 8,0 — 11.0
+2€ Avec DA 7,55 — 8,5 11,0 — 12,6
+Sans DA 5,0 — 6,0 70 — 8,5
+ic Avec DA 11,0 — 140 15,0 — 18,0
+Sans DA 50— 6,0 7,0 —- 8.0
+(Référence)
+Vérifier la tension de courroie d'entrainement à l'aide de l'outil
+spécial SST.
+SST 09216-00020 et 08216-00030
+Moteur Courroie neuve Courroie usée
+AA-F, 1€ 65 — 65 kg 25 — 40 kg
+AA-GE, 2€ 10 - 80 kg 30 — 45 kg
+N.B.:
++ La mention ‘‘courroie nouve'' se rapport à une courroie
+
+d'entraînement qui a été utilisée pendant moins de 5 minutes
+sur un moteur en fonction.
+
+» La mention ‘‘courrole usés" se rapporte à une courroie d'entrai-
+nement qui à été utilisée pendant plus de 5 minutes sur un
+moteur en fonction.
+
+e Vérifier que la courroie d'entraînement est engagée carrecte-
+ment dans les gorges de la poulie.
+
+METTRE LE MOTEUR EN MARCHE
+
+PLACER LE CONTACTEUR DE CLIMATISEUR SUR MARCHE
+
+Vérifier que le climatiseur fonctionne normalement sur chacune
+
+des positions du réglags de puissance de soufflerie.
+
+VÉRIFIER LE FONCTIONNEMENT DE L'ACCOUPLEMENT
+
+MAGNÉTIQUE
+
+Vérifier l'état du fusible de climatisebr quand l'accouplement
+
+magnétique ne s'enclenche pss.
+
+VÉRIFIER QUE LE RÉGIME RALENTI AUGMENTE COMME PRÉVU
+
+Le régime du moteur doit croître dès que l'enclenchement de
+
+l'accouplement magnétique a lieu
+
+Régime ralenti accéléré nominal:
+
+Moteur Régime ralenti sccéléré
+AA:GE, 4AF .
+2E 950 + 50
+1C 800 + 50
+VÉRIFIER QUE LE MOTEUR DU VENTILATEUR DE CONDENSEUR
+FONCTIONNE
+
+VÉRIFIER LA QUANTITÉ DE RÉFRIGÉRANT
+
+Au besoin, faire l'appoint de réfrigérant si des bulles sont visi-
+bles dans le regard de contrôle. (Se reporter 8 la page CL-14.]}
+DANS LE CAS CONTRAIRE OU Si LE REFROIDISSEMENT EST
+INSUFFISANT, VÉRIFIER Si DES FUITES SE PRODUISENT
+
+En se servant d'un contrôleur de fuites à gaz, inspecter chaquà
+organe du circuit de réfrigération. {Se reporter à la page CL-15.)
+

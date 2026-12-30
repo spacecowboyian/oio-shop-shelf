@@ -1,0 +1,71 @@
+EC-14 CIRCUITS ÉLECTRIQUES DE LA CARROSSERIE — Dispositifs d'éclairage
+
+Description du système
+Système rétractable de projecteurs (Coupé)
+
+d__ À ?#
+. FF 2 Br? _ 4
+cs
+A) ï 2e {
+H n M
+il D O6
+D
+n |5 15
+4 KR 7 IE Th )—(2}—(1 4
+SE LS ÉE LÉ 3
+are 2 | CM F5 ÿ
+© È +: 5j
+" : Ë d Êl
+5 ICONE) à 7
++ D Zi De £5 ss pe |
+— = ss 8 2 —E ! “1 :
+
+æ
+=
+TA
+
+Le courant va de la batterie aux bornes 3 et 10 du relais de rétracteur de projecteurs.
+Des exemples de fonctionnement de la commande sont indiqués ci-après.
+NB: Les chiffres entre parenthèses se rapportent äu projecteur gauche.
+
+F:
+
+COMMANDE D'ÉCLAIRAGE EN POSITION ‘’HEAD-* OÙ INVERSEUR FEUX DE ROUTE-CROISEM
+EN POSITION ‘FLASH!
+
+Dès que la commande est placée sur la position indiquée, une continuité est réalisée entre la borne
+du relais et la masse de la carrosserie. Une continuité est également établie entre les bornes 7 et
+
+du relais. Le relais entre ensuite en fonction et fait emprunter le trajet suivant au courant: borne!
++ borne 4 (1) du relais — borne 4 du moteur de rétractaur de projecteurs — borne 5 du moteur =
+masse de la carrosserie de sorte que le moteur entre en fonction pour que les projecteurs soient rele
+
+Dès que les projecteurs sant relevés, l'interrupteur limiteur entre en fonction de sorte que la continur
+entre les bornes 1 et 2 du moteur est interrompue tandis qu'elle est établie entre les bornes 2 et
+
+Il en résulte que le relais est mis au repos et les projecteurs restent en position.
+
+CHANGEMENT DE POSITION DE LA COMMANDE D'ÉCLAIRAGE DE LA POSITION ‘‘HEAD'’ À LA POS
+TION “‘TAIL'‘’ OU ‘‘HOLD''
+
+Dès que la commande est placée sur la position indiquée, la continuité entre la borne 8 du relais et
+masse de la carrosserie est interrompue tandis qu'une continuité est établie entre la borne 6 du re
+et la masse de la carrosserie,
+
+Ceci fait que les projecteurs ne changent pas de positiori.
+
+CHANGEMENT DE POSITION DE LA COMMANDE D'ÉCLAIRAGE DE LA POSITION ‘TAIL‘’ À LA PO
+TION ‘’OFF"
+
+Dès que la commande est placée sur la position indiquée, là continuité entre la borne 6 du relais et {
+masse de la carrosserie est également interrompue, Une continuité est établie entre les bornes 1 1€
+12 du relais, ce qui permet au relais d'entrer en fonction et de faire emprunter le circuit suivant au c
+rant: bofne 3 — borne 4 (1) du relais —+ borne 4 du moteur de rétracteur de projecteurs — borne &
+du moteur — masse de la carrosserie de sorte que l& moteur entre-en fonction pour que les project
+soient rétractés.
+
+Dès que les projecteurs sont rétractés, l'interrupteur limiteur entre en fonction de sorte que la conte.
+nuité entre les bornes 2 et 3 du moteur est interrompue tandis qu'elle est établie entre les bornes 1 et Z
+
+Il en résulte que le relais est mis au repos et les projecteurs restenten position:
+

@@ -1,0 +1,62 @@
+CIRCUITS ÉLECTRIQUES DE LA CARROSSERIE — Cornbiné de bord EC-41
+
+Except. Coupé: conduite à gauche, avec un compte-tours
+(Europe: Except. GTi)
+
+Bloc raccord Bloc raccord Bloc raccord
+de cäblage ‘A de câblage ‘8° de câblage “‘C"'
+
+dt La 6Sdté 13% FRÈRE
+
+000 ES
+
+je) 09 = à®
+je O ue
+00000 OG
+
+À T I Il 1 [
+
+BEtBr?
+
+No. Sur bloc reccord de câblage
+1 | Borne 28 de commande combinée
+2 | Borne 23 de commande combinée
+Mount de décharge KA 3 | Borne 25 de commande combinée
+Go Pt FER à 4 | Fusible CHARGE
+05300 87
+Voyant A8 TNVSRE 6 | Fusible ENGINE
+d'ussynce cs A
+Voyant do 7 | Menocontact de bssso pression d'huile
+cresson d'huile O AT .
+20) 8 | Botne 1 de contacteur de rappel dé niveau dé liquidé dé frein, contac-
+Témoin de créchouftoqu L
+8-5 o—+-5 086 teur de train de stationnement et contacteur 8 dépression lsûrie CE)
+D ñe:frein —O AS 9 | Borne 10 de contacteur de désembueur de lunette
+10 | Contrôleur Econodrive de contacteur de dépression
+Jauge de niveau
+€ nie 088 1 | Fusibie TAIL
+nt 4 <S 3 | Masse isaña rhéostat de réglage d'éclairage]
+D) —Q 8-4 Borne 1 de rhéostat de réglage d'éclairage
+TS CO D TOUS oc? {avec un rhéastat de réglage d'écinirage)
+Cireuit de T0 410 5 | Fusible GAUGE
+contrôleur : :
+Econodrive 6 | Temporisateur du préchauffage (série CE)
+7 | Borne 1 de contacteur de rappel de filtro à essence
+Voyant de chagnotant Es
+A4 droit _ À 8 | Borne 3 do sande émertrice de niveau d'essonca
+RE] dé giignerant des 10 | Musse
+A3 © Or do tuux de
+2 | 1 | Contacteur de plafénnièr sut porte
+s sombueur dé 2 | Fusible DOME
+A9 lunette nvri | usible DO
+METRE NE 3 | Borne 10 de contacteur de projecteurs antibrouillard arrière
+c30 ovant ('ouvarturs c 5 | Borne 2 de sonde émettrice de niveau d'essence
+porte
+ca F re Qc: 6 | Sonde émettrice de thermomètre d'eau
+td’
+81 cie _ 083 7 | Allumeur ou NA (éries ÉE, AE)
+Borne 1 de capteur de vitesse [série CE)
+8 | Mosse
+
+CAL
+

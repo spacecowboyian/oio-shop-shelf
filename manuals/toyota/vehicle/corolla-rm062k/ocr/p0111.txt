@@ -1,0 +1,67 @@
+BA-6
+
+ENSEMBLE BOITE DE VITESSES
+
+AUTOMATIQUE ET PONT AVANT Dépannage
+
+Dépannage d'ordre général
+
+ment au moment de
+l'accélération
+
+Avare du distributeur hydraulique
+Avarie de la boîte de vitesses
+
+Inspecter lé distributeur hydraulique
+
+Démonter et inspecter la boîte de
+vitesses
+
+Problèmes Causes possibles Remèdes Page
+L'huile de boîte est Contamination de l'huile Remplacer l'huile BA-6
+décolorés ou sent le Avarie du convertisseur de couple | Remplacer le convertisseur de BA-29
+brülé couple
+
+Avsrie de la boîte de vitesses Démonter et inspecter la boîte de
+vitesses
+Le véhicule refuse de se | Le câblé de commande de boîte est | Régler l& câble de commande BA-9
+déplacer quel que soit le | dérégté
+rapport de marche avant | Aÿsrie du distributeur hydraulique Inspecter le distributeur hydraulique
+ou de marche arrière ou du régülateur primaire
+engagé Avarie de la boîte de vitesses Démonter et inspecter la boîte de
+vitesses
+Le véhicule refuse de se | Avarie du cliquet de verrouillage de | Inspecter le cliquet de verrouillage
+déplacer quel que soit le | stationnement de stationnement
+rapport engagé Avarie du distributeur hydraulique Inspecter le distributeur hydraulique
+où du régulateur primaire
+Avarie du convertisseur de couple Remplacer le convertisseur de BA-29
+couple
+Rupture du plateau d'entrainement | Remplacer le convertisseur de BA-29
+de convertisseur de couple couplé
+Obstruction de ls crépine d'admis- Nettoyer la crépine d'huile
+sion de pompe à huile
+Avane de la boîte de vitesses Démonter et inspecter la boîte de
+vitesses
+Position anormale du Le céble de comrnande de boïte est | Régler le câble de commande BA-9
+levier sélecteur des déréglé
+vitesses Avarie de la soupape de commande | Inspecter le distributeur hydraulique
+manuelle et du levier
+Avsrie de la boîte de vitesses Démonter et inspecter la boîte de
+vitesses
+Difficulté d'engagement | Le câble de cornmande d'accéléra- Régler le câble de commande BA-9
+de n'importe quel tion sst déréglé d'accélération
+rapport Avarie du distributeur hydraulique Inspecter le distributeur hydraulique
+ou du régulateur primaire
+Avarie des pistons d'accumulateur Inspecter les pistons d'accumu-
+lateur
+Avarie de la boîte de vitesses Démonter et inspecter ls boîte de
+vitesses
+Retard des passages au | Le câble de commande d'accéléra- Régler le câble de commande BA-9
+rapport supérieur 1-2, tlon est déréglé d'accélération
+2-3 où de rétrogradetion | Avarie du régulateur Inspecter le régulateur BA-25
+3-2 puis retour sur 3 Avare du distributeur hydraulique Inspecter le distributeur hydraulique
+Patinage lors du change: | Le câble de commande de bolte est | Régler Le câble de commande BA-9
+ment au rapport supé- dérégié
+rieur 1-2, 2:3 ou Le câble de commande d'accéléra- | Régler le câble de commande BA-98
+pétinage et frémisse. tion est déréglé d'accélération
+

@@ -1,0 +1,69 @@
+CIRCUITS ÉLECTRIQUES DE LA CARROSSERIE — Système audio EC-91
+
+3. MAUVAISE QUALITÉ DU SON DÉLIVRÉ
+
+(a) La qualité du son délivré est médiocre lors de l'écoute des programmes radiophoniques.
+Causes possibles:
+« interférences fantômes dues & une intercep- + Vibrations produites par des organes environ-
+
+tion excessive des signaux nant les haüt-parieurs
++ Le cadran d'accord n'est pas Synchronisé avec * panne de haut-parleur
+l'émetteur
+
++ Câble d'antenne ou antenne défectueuse + Panne de l'autoradio
+
++ Installation anormale des haut-parleurs
+
+Nombreux sont les ces où il eat quasiment
+[Lo méito phare etes Qui PE mpassible de résoudre les interférences do stations
+uniquement ? fantômes FM et un niveau de réception excessif à
+proximité d'un émetteur AM,
+Non
+Le dispositif d'accord est-il L'installation provisoire Vérifier l'antenne, le câble
+ment Synhronisé ? parfaite | Qui! d'une autre antenne résout. | Oui d'antenne £t offectuer les
+#llu le problème ? réparations nécessaires.
+Non Non
+omis. ) | Passer à l'essai 2. |
+ESSAI 2
+L'installation des haut- Des vibrations sont-elles L'installation dur
+parleurs est-elle normale Oui | émises par dés organes Non autre haut:parteur Remplacer le
+(ils mal branchés où serrage envirannant les haut- résout-elle le haut-parleur.
+excessif) ? parleurs ? problème ?
+Non
+
+Installer correctement les haut-
+parieurs. Remplacer le châssis du Nix
+tion des rss s'il est tordu ?
+
+Remplacer
+l'autoradio.
+
+NB: Les distorsions sur la bande FM ont tendance à aug-
+menter de façon notoire quand le dispositif d'accord n'est
+pas synchronisé correctement.
+
+(b) La qualité du son délivré est médiocre à l'écoute du lecteur de cassette stéréo.
+Causes possibles:
+
++ Bande endommagée «+ Vibrations produites par des organes environ-
++ Tête magnétique encrassée nant les haut-parleurs
+«+ Installation anormale des haut-parleurs + Panne de haut-parleur
+
++ Panne du lecteur de cassette stéréo
+ESSAI 1
+
+Le qualité du son délivré Oui
+
+£'améllore-t-alle en utilisant +-—— pee
+
+une autre bande ? endommagée
+Non
+
+“ls tète magnétique. La quallté du son FE =)
+se mue ? {Consulter les TUE 4 + Normal
+
+do nettoyage.| 1)
+Non
+
+| Posser à l'essai 2. |
+

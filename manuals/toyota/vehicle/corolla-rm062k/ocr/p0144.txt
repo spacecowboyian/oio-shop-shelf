@@ -1,0 +1,65 @@
+SUSPENSION ET ESSIEU — Movyeu d'essieu avant SE-9
+
+FAcs31
+
+540023
+
+<1562
+
+FA0633
+
+r1385
+
+DÉMONTAGE DU MOYEU D'ESSIEU AVANT
+(Se reporter à la page SE-7)
+
+1:
+
+DÉPOSER LE DÉFLECTEUR PARE-POUSSIÈRE
+(a) Placer la fusée d'essieu dans un étau.
+
+N.B: Se servir de mordaches pour ne pas abîmier la fusée
+d'essieu.
+
+{b}) Déposer le déflecteur à l'aide d'un tournevis.
+
+DÉPOSER LA ROTULE DE LA FUSÉE D'ESSIEU
+
+{a) Déposer l'écrou de fixation de rotule sur la fusée
+d'essieu.
+
+{b) Séparer la rotule de la fusée d'essieu en se servant
+de l'outil spécial SST.
+
+SST 09950-20017
+
+DÉPOSER LE JOINT D'ÉTANCHÉITÉ D'HUILE INTERNE
+
+Déposer le joint d'étanchéité d'huile interne en le séparant
+de ls fusée d'essieu à l'aide d'un tournevis en se servant
+de l'outil spécial SST.
+
+SST 09308-00010
+
+DÉPOSER L'ANNEAU ÉLASTIQUE D'OUVERTURE <
+
+Se servir d'une paire de pinces à anneau élastique pour
+déposer l'anneau élastique d'ouverture de la fusée d'essiau.
+
+SÉPARER LE MOYEU D'ESSIEU DE LA FUSÉE D'ESSIEU
+
+(a) Déposer les trois boulons et séparer le couvercle an-
+tipoussière de frein à disque et la fusée d'essieu.
+
+{b) Chasser le moyeu d'essieu de la fusée d'essieu à l'aide
+de l'outil spécial SST.
+
+SST 09950-20017
+(ec) Déposer le couvercle pare-poussière.
+
+DÉPOSER LA CAGE INTERNE DE ROULEMENT (IN-
+
+” TÉRIEURE)
+
+”
+

@@ -1,0 +1,17 @@
+DIRECTION — Direction assistée (Boîtier de direction) DR-77
+
+19. REPOSER LES CONDUITES FLEXIBLES DE BRAQUAGE
+
+7 : DROITE ET GAUCHE
+\ il (a)  Reposer les quatre joints toriques sur les canalisations. |
+= < Longueur de (b) Reposer et serrer les conduites flexibles au couple
+Lt pivotement prescrit à l'aide de l'outil spécial SST.
+
+SST 03633-00020
+Couple de serrage: 110 cm.kg (11 N-m)
+N.B.: Se servir d'une clé dynamométrique dont la longueur
+
+Libé de pivotement est de 30 cm.
+
+20. REPOSER LA SOUPAPE RÉGULATRICE D'AIR
+

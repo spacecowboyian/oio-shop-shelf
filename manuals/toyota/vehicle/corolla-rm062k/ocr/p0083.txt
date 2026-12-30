@@ -1,0 +1,52 @@
+BM-64 ENSEMBLE BOITE DE VITESSES MANUELLE ET PONT AVANT — Boîte de vitesses S50
+
+4.
+
+MESURER LE JEU DES FOURCHETTES DE SÉLECTION ET
+DES MANCHONS BALADEUR
+
+Mesurer le jeu entre le manchon baladeur et la fourchette
+de sélection à l’aide d'un jeu de cales d'épaisseur,
+
+Limite maximum: 1,0 mm
+
+Remplacer la fourchette de sélection ou le manchon
+baladeur si le jeu est supérieur à la limite prescrite.
+
+AU 8ESOIN, REMPLACER LE ROULEMENT AVANT DE
+L'ARBRE MOTEUR
+
+(a) Retirer le boulon et le récunpérateur d'huile de carter
+de boîte-pont.
+
+{(b) Extraire le roulement à l'aide de l'outil spécial SST.
+SST 09308-00010
+
+{c)  Reposer un roulement neuf à l'aide de l'outil spécial
+SST.
+
+SST 09310-35010
+
+(d)  Reposer le récupérateur d'huile de carter de boîte-pont
+et serrer le boulon au couple de serrage prescrit.
+
+Couple de serrage: 75 em.kg (7,4 N-m)
+
+AU BESOIN, REMPLACER LE ROULEMENT AVANT DE
+L'ARBRE DE SORTIE
+
+(a) Déposer le boulon et la plaque d'arrêt de roulement.
+
+{(b)  Chasser le roulement à l’aide l'outil spécial SST.
+SST 09308-00010
+
+(c)  Emmancher un roulement neuf à ls presse à l'aide de
+l'autil spécial SST.
+
+SST 09310-35010
+
+(d)  Reposer la plaque d'arrêt de roulement et serrer le bou-
+lon aû couple de serrage prescrit,
+
+Couple de serrage: 185 cm.kg (18 N-m)
+

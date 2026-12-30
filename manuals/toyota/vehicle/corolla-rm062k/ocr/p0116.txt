@@ -1,0 +1,62 @@
+ENSEMBLE BOITE DE VITESSES
+AUTOMATIQUE ET PONT AVANT — PéPannage 8A-11
+
+sai de retard
+
+certain délai ou retard a lieu avant que le choc d'accouplement soit ressenti quand le levier sélecteur
+vitesses est engagé sur une des positions alors que le moteur tourne au régime ralenti. Ce délai a été
+à des fins de vérification des conditions de fonctionnement de l'embrayage avant, l'embrayage direct
+des freins de première et de marche arrière.
+
+_ MESURE DE PRÉCAUTION:
+
+{3) Cet essai doit être effectué quand l'huile de boîte de vitesses se trouve à sa température normale
+de fonctionnement (50 — 80°C).
+
+{b) Aménager une minute d'intervalle entre chaque essai.
+ic) Effectuer trois relevés et faire la moyenne.
+
+MESURER LE RETARD
+
+{ä) Serrer complètement le frein de stationnement
+
+(b) Mettre le moteur en marche et vérifier le régime ralenti.
+
+Régime ralenti: Moteur 2E 850 tr/mn
+Moteur 4A-F sans direction assistée 800 tr/mn, avec direction assistée 900 tr/mn
+
+(c) Déplacer le levier sélecteur des vitesses de la gamme N à la gamme D. Se servir d'un chronomètre
+pour mesurer le temps nécessaire du moment où le levier est engagé en position jusqu'au moment
+où le choc d'accouplement est ressenti.
+
+Retard: Moins de 1,2 seconde
+
+(d) Suivant un procédé identique, mesurer le délai nécessaire de la gamme N à la gamme R.
+Retard: Moins de 1,5 seconde
+
+ESTIMATION
+
+le) Sile délai de la garnme N à la gamme D est supérieur à la durée nominale:
+«+ La pression de canalisation est trop basse
+e« L'embrayage avant est usé
+
+tb) Sile délai de la gamme N à la gamme R est supérieur à la valeur nominale:
++ La pression de canalisation est trop basse
+
++ L'embrayage direct est usé
+
++ Les freins de première et de marche arrière sont usés
+
+Bruit d'accouplement
+11
+\ /
+
+2
+
+1
+
+HIS
+
+Bruit d'accouplement
+T£0048
+

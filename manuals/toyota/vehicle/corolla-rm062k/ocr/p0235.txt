@@ -1,0 +1,159 @@
+DR-2
+
+DIRECTION — Mesures de précaution, Dépannage, Vérifications sur le véhicule
+
+MESURES DE PRÉCAUTION
+
+Remplacer convenablement les pièces qui doivent l'être car
+ne procédant pas ainsi, les performances de ta direction risq
+
+d'être gravement affectées et de constituer un danger pote
+tiel lors du déplacement du véhicule.
+
+DÉPANNAGE
+
+Anomalie
+
+Causes postibtes
+
+Rembdes
+
+Lo direction est dure
+
+Les pneumatiques sont mal gontiéa
+Graissoge insuffisant
+
+Angle de chasse excessif
+Usure des artioulotions de lo direction
+
+Usure des rotules sphôriques de brou
+infétiaur
+
+Cintrege de le colonne de direction
+Déréglage ou rupture du boîtier dé direction
+
+Roïlächement de le courroie de diréction
+assistée
+
+Insuffisance d'huile dans 1e réservoir
+Défaillance de la direction essintée
+
+Gonflor 185 pneumäétiques & le pression
+présorite
+
+Lubrilior ln suspension et la timoneris de
+dimctian
+
+Vérifier le géométrie des rouon avant
+
+Remplacer les orticulutions de direction
+endommagées
+
+Remplacer lés rotules sphériques de bras
+intérieur
+
+lnspoctér le colonne de direction
+Régler ou séparer le boitier de direction
+Régler là tunsion de ln courroie
+
+Vérifier le nivenu du réservoir
+Vérifiur ln direction assistée
+
+DR.50, 62
+
+Rétout incomplet ces
+roues on ligné droite
+
+Las pruumatiques sont mat gontiés
+Graissage intuffisant
+
+Dérégloge de lu géométrit des roues avant
+Cintrage de la colonne de ditection
+Déréplage ou rupture du boîtier de direction
+
+Gonflor tes pneumatiques à la oression
+prescrite
+
+Lubrifier lo suspension et la timonerie de
+direction
+
+Vérifior la géométrie don roues avant
+Inspocter io colonne do direction
+Régler ot réparer le boltier de direction
+
+$E-3
+
+SE-3
+DR-3
+DR-17, 50
+
+Jeu excessif
+
+Usure des roulemunts de Moyaux avant
+
+Usure de chape d'arbre princinil ou de
+Chape d'arbre intormédisire
+
+Usure des rotules sphétiques de bran
+inférieur
+
+Usure des articulations dé diréétion
+
+Déréglage ou rupture du boîtier dé diroction
+
+Remplacer les roulornonts de moyeux avant
+Rempiacer l'arbre principal ou l'arbro intor-
+médinire
+
+Remplacer les rotules sphériques de bros
+Infévieur
+
+Bumplacar les articulotions de direction
+sndommegées
+
+Régler et réparer le boltier dé direction
+
+SE-7
+
+SE-25
+
+DR-17. 50
+
+DR-17, 50
+
+Bruit anormal
+
+Desserrage da la timonarie de direction
+Usure des articulations de direction
+
+Dérégiage ou rupture du boîtier dé direction
+
+Ressorrer ln timonesie de direction
+
+Ramplucir tés articulations de direction
+endommagées
+
+Régler où réparer le boîtier de direction
+
+DA-17, 50
+
+D8-17, 50
+
+Jeu libre LE
+meximum
+
+30 mm
+
+VÉRIFICATIONS SUR LE VÉHICULE
+
+VÉRIFIER QUE LE JEU LIBRE DU VOLANT DE DIRECTION
+EST NORMAL
+
+Le véhicule étant arrêté et les roues avant parfaitement en
+ligne droite, faire jouer modérément le volant de direction
+d'avant en arrière sans trop appuyer dessus.
+
+Le jeu ne doit pas dépasser la limite maximum spécifiée.
+Limite de jeu:
+Réparer si le jeu n'est pas conforme aux spécifications.
+

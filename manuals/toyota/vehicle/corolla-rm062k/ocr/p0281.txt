@@ -1,0 +1,49 @@
+j DR-48 DIRECTION — Direction assistée (Pompe de direction assistée)
+
+8. MESURER LA PRÉCHARGE SUR L'ARBRE DE POMPE
+
+(8) Vérifier que l'arbre tourne sans offrir de résistance
+sans produire de bruit anormal.
+
+{b) Reposer provisoirement l'écrou de poulie d'entraîm
+ment et vérifier le couple de rotation.
+
+Couple de rotation:
+égal ou inférieur à 2,8 cm.kg (0,3 Nm)
+
+LALPH
+
+9. (Pour l8 moteur 1C)
+REPOSER LA CUVETTE DU RESSORT DE SOUPAPE RÉ
+LATRICE DE DÉBIT
+
+{a)  Reposer un joint torique neuf sur la cuvette de res
+
+{b) introduire la cuvette de ressort en prenant soin d'orien
+ter le trou de boulon vers l'extérieur et reposer sur
+logement.
+
+{c) Reposer un anneau élastique à l'aide d'une pince #
+anneau élastique.
+
+10. REPOSER LE RESSORT, LA SOUPAPE RÉGULATRICE DE
+DÉBIT, LES JOINTS TORIQUES ET LE RACCORD DE
+LUMIÈRE SOUS PRESSION
+
+(a) Reposer le ressort et la soupape dans le logement.
+
+{b) Reposer un joint torique neuf dans la gorge du rats
+cord de lumière sous pression.
+
+1914
+
+(c) Reposer et serrer le raccord de lumière sous pression,
+au couple prescrit.
+
+Couple de serrage: 700 cm.kg (69 N-m)
+
+(d) (Moteur 4A-F)
+Reposer le coude, un joint neuf et le boulon de raccord.
+
+Couple de serrage: 450 om.kg (44 Nm)
+

@@ -1,0 +1,86 @@
+CIRCUITS ÉLECTRIQUES DE LA CARROSSERIE — Combiné de bord EC-53
+
+2-2. (Except. Coupé)
+VÉRIFIER L'ÉMETTEUR DE JAUGE
+
+fa) Brancher une série de trois piles sèches de 1,5 V.
+
+{b) Appliquer le fil positif (+) provenant des piles sèches
+à la borne 3 ën passant par l'intermédiaire d'une lampe
+de contrôle de 3,4 W et le fil négatif (—) à la borne 4.
+
+(c) Vérifier que la tension augmente entre les bornes 3
+et 4 avec le déplacement du flotteur de la position
+haute à |a position basse.
+
+(d) Mesurer la résistance entre les bornes 3 et 4 sur cha-
+que position du flottaur.
+
+9 3
+
+"À ,»
+Environ
+Ar 40
+F \
+
+Ce]
+
+Position du flotteur mm
+
+Résistance ((}
+
+E
+
+Environ 42
+Environ 138
+
+Envicon 3
+Environ 110
+
+É- C3
+
+Remplacer l'émetteur de jauge quand l'indication de résis-
+
+|O tance n'est pas conforme aux spécifications.
+
+LISE EN
+
+Système de voyant de niveau d'essence
+(Coupé)
+
+Contacteur 1. VÉRIFICATION DU VOYANT DE NIVEAU D'ESSENCE
+
+} allumage (8) Débrancher le bloc raccord de cäblage de la sonde
+
+émettrice de jauge.
+
++ ( {b) Relier les bornes 2 et 3 du bloc raccord de céblage
+sur le faisceau de fils électriques.
+
+Es + (c) Placer le contacteur d'allumage sur ON et vérifier que
+la lampe s'allume,
+
+Si le voyant ne s'allume pas, retirer et inspecter la lampe.
+
+VÉRIFIER LE FONCTIONNEMENT DU CONTACTEUR DE
+VOYANT
+
+(a) Appliquer la tension de la batterie entre les bornes 2
+et 3 en passant par l'intermédiaire d'une lampe de con-
+trôle 3,4 W et vérifier que la lampe s'allume.
+
+É N.B.: Un certain délai est requis avant que la lampe
+s'allume.
+
+\//
+
+LRELS)
+
+{b) Plonger le contacteur dans de l'essence et vérifier que
+la lampe s'éteint dans ces conditions.
+
+Remplacer le récepteur de jauge si son fonctionnement
+n'est pas conforme aux spécifications.
+
+CURE ET!
+

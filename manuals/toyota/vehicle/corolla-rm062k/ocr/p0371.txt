@@ -1,0 +1,53 @@
+CIRCUITS ÉLECTRIQUES DE LA CARROSSERIE — Combiné de bord EC-61
+
+Voyant
+
+Contacteur
+d'allumage
+
+|
+
+ROZ
+
+L
+
+Bloc de
+raccordement
+
+Au repos
+
+=
+
+Excité
+
+Système de voyant de ceinture de sécurité
+
+1. VÉRIFIER LE FONCTIONNEMENT DU VOYANT
+
+(a) Mettre la borne 2 du relais d'intégration à la masse
+en conservant le faisceau de fils électriques branché.
+
+(b)_ Placer le contacteur d'allumage en position ON pour
+vérifier que le voyant s'allume.
+
+Si le voyant ne s'allume pas, retirer et inspecter la larnpe.
+
+2. VÉRIFIER LE FONCTIONNEMENT DU CONTACTEUR DE
+BOUCLE DE CEINTURE DE SÉCURITÉ
+
+{ai Une continuité doit être relevée entre les bornes du
+bloc raccord de câblage côté contacteur quand la cein-
+ture de sécurité est bouclée.
+
+(bl Aucune continuité ne doit être relevée entre les bor-
+nes du bloc raccord de câblage côté contacteur quand
+la ceinture de sécurité n'est pas bouclée.
+
+Remplacer le dispositif intérieur à la ceinture de sécurité
+en cas de défaillance.
+
+3. VÉRIFICATION DU RELAIS D'INTÉGRATION
+
+Se reporter au système de rappel de dispositifs d'éclairage,
+page EC-28.
+

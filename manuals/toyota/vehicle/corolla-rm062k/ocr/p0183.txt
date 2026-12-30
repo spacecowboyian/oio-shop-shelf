@@ -1,0 +1,64 @@
+SUSPENSION ET ESSIEU — Suspension arrière (Type rigide à ressort à lames) SE-47
+
+Tous de ls même longueur
+
++40017
+
+Rebond
+
+SACOTR
+
+nAGKS: |
+
+AA 0451
+
+Ressort à lames
+
+DÉPOSE ET REMONTAGE DU RESSORT À
+LAMES
+
+Déposer et séparer les pièces de ressort à lames telles
+qu'elles sont représentées à la page SE-46.
+
+(POINT ESSENTIEL DE REPOSE DE RESSORT À LAMES)
++ Amener le ressort à lames en position.
+
+« Remonter provisoirement le boulon et les écrous sur
+la carrosserie at la jumelle de ressort.
+
+- Serrer les étriers de facon que la longueur de tous
+les étriers sous les cuvettes dé ressort soit
+identique.
+
+« Faire rebondir le véhicule pour équilibrer la sus-
+pension,
+
+« Serrer les boulons et écrous d'assemblage au cou-
+
+pie prescrit en faisant reposer le poids du véhicule
+sur la suspension,
+
+REMPLACEMENT DE MANCHON
+
+1. DÉPOSER LE MANCHON
+
+Chasser le manchon du ressort à lames en se servant de
+l'outil spécial SST.
+SST de manchon avant
+
+09710-14012 (09710-00060, 09710-00050)
+
+Manchon arrière
+09250-10011 (09252-10010, 09254-10010)
+
+2. REPOSER LE MANCHON
+
+Emmancher un manchon neuf dans le ressort à lames en
+se servant de l'outil spécial SST.
+
+N.B.: Ne pas utiliser de lubrifiant pour effectuer cette opé-
+ration d'emmanchement.
+SST de manchon avant
+09710-22020 (09710-01030, 09710-01020)
+Manchon arrière
+09710-22041 (09710-02040, 09710-02020)

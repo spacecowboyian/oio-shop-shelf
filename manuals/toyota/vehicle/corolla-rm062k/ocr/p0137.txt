@@ -1,0 +1,50 @@
+SE-2
+
+SUSPENSION ET ESSIEU — Dépannage
+
+DÉPANNAGE
+
+Anomaiies Causes possibles Remèdes ie,
+Avant Arrière
+Louvoiements/ | Pneus mal gonflés ou usés Changèr de pneus ou les gon- SE-3 SE-3
+tractions ler à la pression appropriée
+latérales Déréglege de ls géométrie des | Vérifier ta géométrie des roues | SE-3 SE-3
+roues avant
+Usure de roulement de moyeu Rempiacer le roulement de SE-8 SE-35, 43
+moyeu
+Desserrage où rupture de pièces | Resserrar où remplacer les piè- SE-25 SE-39, 46
+de suspension avant ou arrière ces concernées de la sus-
+pension
+Desserrage ou usure de la timo- | Réssérrer où remplaer la timo- | DA-17, 50, e
+nerie de direction nerie de direction 62
+Dérégiage du boîtier de direc- Ajuster où réparer le boîtier de DR-18, 51, —
+tion où rupture de pièces direction 64
+Talonnage Surcharge du véhicule Vérifier ls charge du véhicule _ _
+Usure d’amortisseur Remplacer l'amortisseur SE-26 SE-40, 46
+Affaissement des ressorts Remplacer les ressorts con- SE-27 SE-40, 47
+d'amortisseur cernés
+Oscillations/ Gonflage anormal des pneus Gongier les pneus correctement | SE-3 SE-3
+soubréesauts Cintrage ou rupture de barre Inspecter la barre stabilisatrice SE-28 SE-42
+stabilisatrice
+Usure d'amortisseur Remplacer l'amortisseur SE-26 SE:40, 46
+Shimmy dans Usure ou gonflage anormal des Changer de pneus où les gon- SE-3 _
+les roues avant | pneus fler correctement
+Déséquilibre des roues Eduilibrer les roues — —
+Usure d'amortisseur Remplacer l'amortisseur SE-26 _
+Déréglage de la géométrie des Vérifier la géométrie des roues SE-3 _
+roues avant
+Usure des roulements dé moyeu | Remplacer lés roulements de SE-8 —
+moyeu
+Usure de rotules sphériques ou | Inspecter les rotules sphériques | SE-30 —
+de manchons et les manchons
+Dessérrage ou usure de la timo- | Resserrer ou remplacer la timo- DR:17, 50, _
+nerie de direction nerie de direction 62
+Déréglage du boîtiér de direc- Régler où réparer le boîtier de DR-18, 51, —
+tion où rupture de pièces direction 64
+Usure snor- Gonflage anormal des pneus Gonfler correctement les pneus | SE-3 SE-3
+male des Usure des amortisseurs Rempiscer les amortisseurs SE-26 SE-40, 46
+pneus Dérégiage de la géométrie des | Vérifier la géométrie des roues | SE-4 SE-4
+roues
+Usure des pièces de la sus- Remplacer les piéces de la sus- | SE-25 SE-39, 46
+pension pension
+

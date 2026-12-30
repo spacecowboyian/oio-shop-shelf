@@ -1,0 +1,70 @@
+BM-66 _ENSEMBLE BOITE DE VITESSES MANUELLE ET PONT AVANT — Boîte de vitesses S50
+
+12. AU BESOIN, REMPLACER LE JOINT D'ÉTANCHÉITÉ
+D'HUILE DU COUVERCLE DE LEVIER DE COMMANDE DE
+CHANGEMENT DE VITESSES
+
+(a)  Dégager le joint d'étanchéité d'huile en faisant levier
+à l'aide d'ün tournevis,
+
+{b)  Emmancher un joint d'étanchéité d'huile neuf 4 l'aide
+de l'outil spécial SST jusqu'à affleurement avec la sur-
+face du couvercle,
+
+SST 09608-20012 (09608-00080, 09608-03020)
+
+{c)  Enduire la lèvre du joint d'étanchéité d'huile de graisse
+MP.
+
+SST SST 13. AU BESOIN, REMPLACER LE JOINT D'ÉTANCHÉITÉ
+4 D'HUILE DU PIGNON MENÉ DE L'INDICATEUR DE VITESSE
+LA
+
+$M000 AMO0N
+
+(al Dégager le joint d'étanchéité d'huile à l’aide de l'outil
+spécial SST.
+
+SST 09821-00010
+
+{b)} Emmancher un joint d'étanchéité d'huile neuf à l'aide
+de l'outil spécial SST.
+
+| SST 09201-60011
+SMO0SE SMOOBS
+Profondeur de montage: 19 mm
+
+(6)  Enduire la lèvre du joint d'étanchéité d'huile de graisse
+MP.
+
+14. AU BESOIN, REMPLACER LA GOUPILLE DE LIMITATION
+DE MARCHE ARRIÈRE
+
+(a) Déposer le bouchon fileté droit à l'aide de l'outil SST.
+SST 09313-30021
+
+{b) Se servir d'un chasse-goupilles et d’un marteau pour
+chasser la goupille élastique reinurée.
+
+{c)  Reposer la goupille de limitation de marche arrière.
+(d)  Emmancher une goupille élastique rainurée.
+; (el Enduire le filetage du bouchon d'agent d'étanchéité.
+
+Agent d'étanchéité:
+
+No. de pièce 08833-00080, THREE BOND TB 1344,
+LOCTITE 242 ou un produit équivalent.
+
+{f Reposer le bouchon fileté droit à l’aide de l'outil SST.
+SST 09313-30021
+
+Couple de serrage: 130 cm.kg (13 N-m)
+
+MONO.
+
+23 SMO0ZS
+
+=
+
+*
+

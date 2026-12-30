@@ -1,0 +1,52 @@
+SE-4
+
+SUSPENSION ET ESSIEU — Géométrie des roues
+
+Avant
++
+A: Intérieur
+B: Extérieur
+
+B
+
+|
+
+A
+
+Vérification des roues avant
+
+1.
+
+VÉRIFIER L'ANGLE DE BRAQUAGE DES ROUES
+Angle de braquage des roues: Se reporter à la page A:13!
+
+Quand une différence d'angle de braquage est relevée par
+rapport à la valeur nominale, vérifier si la longueur des
+barres d'accouplement gauche et droite est identique.
+
+N.B.: Il est impossible de régler correctement l'angle de
+braquage des roues si la longueur des barres d'accouple-
+ment gauche et droite n’est pas identique.
+
+Si la longueur des barres d'accouplement a été modifiée
+afin de régler l'angle de braquage des roues, vérifier une
+seconde fois le pincement des roues.
+
+VÉRIFIER LE CARROSSAGE, L'ANGLE DE CHASSE ET L'IN-
+CLINAISON DES PIVOTS DE FUSÉE
+
+Angles de carrossage, chasse et inclinaison des pivots de
+fusée: Se reporter à la page A-12
+
+N.B.: L'angle de carrossage n'est pas réglable de sorte
+que s’il ne se situe pas dans les limites prescrites, vérifier
+et remplacer les pièces de la suspension concernées.
+
+VÉRIFICATION DU PINCEMENT
+
+Mesurer le pincement à l’aide d'un vérificateur de pince-
+ment en procédant de la facon suivante.
+
+{a) Faire rebondir le véhicule afin de stabiliser la sus-
+pension.
+

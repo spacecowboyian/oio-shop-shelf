@@ -1,0 +1,10 @@
+BM-62 ENSEMBLE BOITE DE VITESSES MANUELLE ET PONT AVANT — Boîte de vitesses 550
+
+{h} Déposer la plaque d'arrêt de fourchette, le levier in-
+terne de changement de vitesse No. 1 et la plaque de
+verrouillage de changement de vitesse.
+
+( Déposer la bague ouverte de l'axe.
+
+SM00 72 SMOD II
+

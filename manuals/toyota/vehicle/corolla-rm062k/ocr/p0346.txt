@@ -1,0 +1,62 @@
+EC-36 CIRCUITS ÉLECTRIQUES DE LA CARROSSERIE — Combiné de bord
+
+Circuit de combiné de bord
+Coupé: conduite à gauche
+
+Bloc raccord Bloc raccord Bloc raccord
+de câblage ‘’A* de câblage ‘8 de câblage ‘‘C”"
+FE Ft
+
+Témoin
+
+Toro
+
+DELS12 BEEN
+Combiné de bord {Combiné de bord)
+Neyent de niveau No. Sur bloc raccord de câblage
+essence £
+cs —+à den 1 | Fusible CHARGE
+Jauge du niveau
+d'essence 5 AS 4 | Masse
+D DA4 8 | Borne 1 de sonde émettrice de niveau d'essence
+Thermomètre d'eau 6 | Masse (sans théostat de réglage d'éciairege)
+12) 2920 A Borne 4 de rhéostat de réglage d'écinirage
+ace (avec un rhéostat de régiage d'éclairage)
+d+ (NO al feux de route o6s 7 | Fusible TAIL
+e 3 | Borne 10 de commande de désembueur de lunette arrière
+ee RS; D: B4 12 | Bome 3 de sonde émettrice dé niveau d'essance
+[ 1
+Voÿant dé cgnbtent Bome 23 de commande combinée
+sé À gauche | 4 | Allumeur ou HA
+Voyant de clignotant 8 6 | Masse
+820—1 droit \ 7 | Borne 28 de commende combinée
+— Ô Voyant de décharge js 8 | Bome 25 de commande combinée
+Û 1 | Füsible ENGINE
+SORALCELISS c? 5
+
+Fusible GAUGE
+À ï 7 | Borne 1 de contacteur de rappel de niveau de liquide de
+ATC © Éclairage do combiné 4 A8 c ?
+frein at contacteur de frein de stationnement
+
+19 ©— y — | 9 | Masse
+Désembueur de lunette arrière
+
+10 | Sonde émettrice de thermomètre d'eau
+
+Témoin
+
+émoin
+| Témoin basse pression (T )
+
+1 ot 2 No. Côté bloc raccord de câblige
+Témoin d'ouverture de Fusible GAUGE
+
+porté
+30 @ O4 Manocontact de basse pression d'huile
+
+Fusible DOME
+ps Comucteur de plafonnier sûr porte
+
+& © N =
+

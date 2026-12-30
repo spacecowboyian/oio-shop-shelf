@@ -1,0 +1,61 @@
+ENSEMBLE BOITE DE VITESSES MANUELLE ET PONT AVANT — Pos de Vicsses
+
+C40, C50 et C52
+
+22bT |
+
+VÉRIFICATION DES PIÈCES CONSTITUTIVES DE
+LA BOÎTE DE VITESSES
+
+1”
+
+VÉRIFICATION DE L'ARBRE MOTEUR
+
+(3) Mesurer le diamètre extérieur de la surface de portée
+de l'arbre moteur 4 l’aide d'un micromètre.
+
+Diamètre extérieur minimum:
+Section A 24,870 mm
+
+B 26,470 mm
+
+C 30,370 mm
+
+D 24,970 mm
+
+{b) Mesurer le taux de voilage de l'arbre avec Un compa-
+rateur à cadran.
+
+Taux de voilage maximum: 0,05 mm
+
+VÉRIFICATION DE L'ARBRE DE SORTIE
+
+(a) Mesurer le diamètre extérieur de la surface de portée
+de l'arbre de sortie à l'aide d'un micromètre.
+
+Diamètre extérieur minimum:
+Section A 32,970 mm
+
+B 37,970 mm
+
+C 31,970 mm
+
+{b) Mesurer le taux de voilage de l'arbre avec un compa-
+rateur à cadran.
+
+Taux de voilage maximum: 0,05 mm
+
+VÉRIFIER LES BAGUES DE SYNCHRONISATION
+
+(a) Faire tourner chaque bague de synchronisation tout
+en pressant pour vérifier si elles offrent une résistance.
+
+{bi Mesurer le jeu entre la surface arrière de la bague de
+synchronisation et le bord de la cannelure du pignon
+correspondant.
+
+Jeu minimum: 0,6 mm
+
+Remplacer la bague de synchronisation si le jeu est infé-
+rieur à la limite prescrite.
+

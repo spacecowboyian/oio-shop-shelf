@@ -1,0 +1,58 @@
+DR-40
+
+DIRECTION — Direction assistée (Pompe de direction assistée)
+
+6a2430
+
+4AF
+
+DÉMONTAGE DE LA POMPE DE DIRECTION
+ASSISTÉE
+
+1. INSTALLER LA POMPE DE DIRECTION ASSISTÉE D:
+UN ÉTAU
+
+MESURE DE PRÉCAUTION: Ne pas trop serrer les m
+res de l'étau.
+
+2. (Pour les moteurs 2E, 4A-F) :
+DÉPOSER LA POULIE D'ENTRAÎNEMENT
+
+(8) Déposer l'écrou d'assemblage de poulie d'entrañ
+ment à l'aide de l'outil spécial SST immobilisant
+poulie.
+
+SST 09616-30020
+{b) Déposer la poulie d'entraînement et la clavetts
+Woodruff.
+
+3. (Pour le moteur 1C)
+DÉPOSER LE COUVERCLE DE PROTECTION DE POU
+D'ENTRAÎNEMENT
+
+4.  DÉPOSER LA SOUPAPE RÉGULATRICE D'AIR
+(a) Déposer la soupape régulatrice d'air.
+(b) Déposer le cuvette de raccord.
+
+5. (Pour le moteur 4A-F) l
+DÉPOSER LE RÉSERVOIR, LA PLATINE DE FIXATION ET.
+LE JOINT TORIQUE
+
+{a) Déposer les trois boulons d'assemblage et la platine
+de fixation.
+
+{b) Déposer les boulons, le réservoir et le joint toriquen
+
+6. (Except. le moteur 4A-F)
+DÉPOSER LE RACCORD DE LUMIÈRE D'ASPIRATION ET
+LE JOINT TORIQUE
+
+Déposer les boulons d'assemblage, le raccord de lumière!
+d'aspiration et le joint torique.
+7.  DÉPOSER LA SOUPAPE RÉGULATRICE DE DÉBIT
+
+(8) (Moteur 4A-F)
+Déposer le boulon de raccord, le joint et le coude.
+
+{b) Déposer le raccord de lumière sous pression.
+(c) Déposer le joint torique et le séparer du raccord,

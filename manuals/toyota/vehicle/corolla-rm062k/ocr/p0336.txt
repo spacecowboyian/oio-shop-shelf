@@ -1,0 +1,69 @@
+EC-26
+
+CIRCUITS ÉLECTRIQUES DE LA CARROSSERIE — Dispositifs d'éclairage
+
+Côté faisceau de fils électriques
+
+6
+13
+
+LREE
+
+(Norvège et Suède)
+
+JOUR
+
+Système d'éclairage de conduite de jour
+
+VÉRIFICATION DU RELAIS D'ÉCLAIRAGE DE CONDUI
+
+Débrancher le bloc raccord de câblage de relais et v
+l'état du bloc raccord de câblage côté faisceau de fils
+triques d'après les indications du tableau ci-dessous.
+
+Elément à véritier | Branchement de l'ins- Conditions de vérification Valeur spécifiée
+Continuité Position de l'invarseur | Position feux de croistment ou | A continuité
+1 — Masse feux de routalfaux de fous :ds LoUtS
+croisement Clignotement Cantinuité
+à _'lie Posirion.de ls:com: OFF ou TAIL Aucune continulté
+mande d'éclairage | HeAn Continuité
+é one Pésition'dà li: com: OFF Aucune continuité
+mande d'éclairage | TAN où HEAD Continuité
+Position du l'inverseur | Feux de croisement Aucune continuité
+8 — Messe leux de route/faux de
+croisement Feux da route ou clignotément Continuité
+Tension 2 — Messe - Toñsion de la batters
+4 — Masse _ Tansion de le battere
+6: Miss Poaiion drcontec: LOCK ou ACC Aucune tension |
+tour d'allumagu ON Tenaion de |a batteries
+_ Aucune tension
+7 — Masse -
+Mettre le borne 2 à la musse Tension de le battene
+10 — Mhsse - Tension de \8 batterie
+12:— Miüis Témoin de préchauffage allumé Tension de la batters
+isérie CE) Moteur en fonction Aucune tension
+ta= Miiéé Position du contac- OFF, ACC où ON Aucune tension
+teur d'allumage START Tension de la batterie”
+Remplacer le relais si son fonctionnement n'est pas
+forme aux spécifications.
+Système d'éclairage feux de route-croisement
+(Royaume-Uni)
+1. VÉRIFICATION DES RELAIS
+(Relais de feux de route-croisement No. 1)
+Borne ", |
+z CL “4 1 2 3 4
+S & Q Conditions de vérification
+C1 | . O—{ Ho
+Î LC} o o
+{5} 4) Appliquer la tension de in batterie -
+dersso eines | Ontre les bornes 1 at 3 9
+
+Remplacer ie ralais si son fonctionnément n'est pas
+
+forme aux spécifications.
+
+(Relais de feux de route-croisement No. 2)
+Se reporter à la page EC-23 pour le relais de comman
+
+de projecteurs.
+

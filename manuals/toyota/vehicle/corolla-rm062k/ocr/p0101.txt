@@ -1,0 +1,69 @@
+ENSEMBLE BOITE DE VITESSES _ Différentiel (Boîtes de vitesses
+BM-82 MANUELLE ET PONT AVANT  C40, C50, C52 et S50)
+
+TAO023 TAUOA
+
+TA0070
+
+TA00S TAGOZE
+
+3.
+
+REMONTAGE DU CARTER DE DIFFÉRENTIEL
+
+(a) Reposer les bagues de butée qui ont été déposées sur
+les pignons planétaires.
+
+bi  Reposer les pignons planétaires avec leurs bagues de
+butée, les bagues de butée de pignons satellites et les
+pignons satellites.
+
+{c)  Reposer l'axe des pignons satellites.
+
+Id) Mesurer le jeu réactif de denture d'un pignon
+planétaire tout en repoussant un des pignons vers le
+carter.
+
+Jeu réactif de denture nominal: 0,05 — 0,20 mm
+
+Se servir du tableau ci-dessous comme moyen de référence
+pour choisir les bagues de butée permettant d'obtenir le
+jeu réactif de denture se plaçant dans les limites spécifiées.
+Essayer de choisir des bagues dont l'épaisseur est égale
+de chaque côté.
+
+Epaisseur de bague de butée mm
+0,95 1,10
+1,00 1,15
+1,05 1,20
+
+Si le jeu réactif de denture ne se situe pas dans les limites
+spécifiées, remonter des bagues de butée de différente
+épaisseur.
+
+(e)  Reposer la goupille d'arrêt,
+
+(1)  Emrmaencher la goupille d'arrêt dans le carter et
+dans le trou de l'axe de pignons satellites avec
+un chasse-goupilles et un marteau.
+
+(2) Freiner le carter de différentiel.
+
+REPOSE DU DIFFÉRENTIEL
+
+T.
+
+REPOSER LE DIFFÉRENTIEL ASSEMBLÉ SUR LA
+BOÎTE-PONT
+
+C40, C50 et C52
+{Se reporter aux descriptions 18 à 37 et 39 à 45 des
+pages BM-20 à 27)
+
+S50
+{Se reporter aux descriptions 17 à 37 et 39 à 48 des
+pages BM-70 à 77)
+
+REPOSER LA BOÎTE-PONT
+(Se reporter à la page BM-4)
+

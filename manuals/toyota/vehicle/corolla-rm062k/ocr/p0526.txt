@@ -1,0 +1,53 @@
+CIRCUIT DE CLIMATISATION — Dépannage _
+
+DÉPANNAGE
+
+Anomalies Couses possibles Remèdes Page
+Absence d'air de Le souffierle ne fonctionne pas
+refrokissement ls) Fusible GAUGE détruit flemolocer le fume et vénfier s'y a un courveireur | CL-4 à 8
+lb) Elément-Augible détruit Ramyplacue l'éférment fusible et infor s'il y # un céuniteuit | CL-4 à B
+lc) Coupe-creuir défectueux Véritier le coupe-cirouit CLA 838
+ld) Relais HEATER défectueux Vériièr le rotait EC-67
+le) Fusible HEATER détruit Remploser le fusible et vérifier s° y 2 un court-citcuit CL438
+(#) Moteur de souffisrie détectugux Vérifigr le moteur de soufflerie EC-67
+(a) Résistance de souftlerie défectueuse Vérifier la résistance de soufflorie EC-67
+{h} Contactaur de sauftierie défoctueux Vérifier lu commande de rouffiarie EC-67
+Ü) CAblage où masse défectueuse Effectuer los réparations nécessaires CL-4 8 8
+L'ecçouplement magnétique ne s'enclenche pas
+fat L'élément-fusible 190 À CDS) ént détruit Romgtacer l'inent-fusible nc vénher sav aucouterut | CL-4 à 8
+(bi Rolalé d'accoudlemant magrnitique défeatueus | Vérifier le relais CL-27
+tel Accoupiement mognétique défectueux | Vérifier l'accouplément magnétique CL-18
+fd) Fusible de climatiseur détruit Remalacer Le husibie et Vérifier s'y à un court-circuit CL-4 à 8
+lo) Contacreur de climatiseur défectueux Vérifier le contacteur Ct-25
+4)  Thermiatance défectueuse Vérifier la thermisténce CE-28
+loi Amplilicateur de climatiseur défeutunux Véritier l'amplificateur CL-27 à 31
+(h} Cépteur de vitesse de rotation défectueux Vérihier le copteur CL-16
+lnvoc lu direction assintée)
+Capteur de température défectueux Vérifier le cépteur CL:16
+luniquement moteurs ZE, 4A-GE)
+Ü) Pressostst défectueux Vérifier le pressostat CL-27
+(k] Câblage où messe défectueuse Effectuer les réporations nécessaires CL-4 à 8
+Il)  Epuisement de rétrigérant Vérifiér ln pression du réfrigérant CL:12, 14
+Le compresseur né tourne pas normalement
+(ol Couroié d'antrainamnt détendue ou sectionnén Ajustor ou semplacer la courroin d'entrainement CL-13
+(b) Compresseur défectueux Réemalacee le compresseur CL:17
+Soupape de dérante défectueuse Vérifier la soupape de détente CL-21
+Fultes du circuit Soumettre le circuit à des essais dé fuites | CL-15
+Culot de funible de récepteur détruit ou Vérifier le récoptour ©L-19
+écrun ancrassé
+Admission Patinege de l'accoupléement magnétique Vérifier l'accouplement magnétique CL-16
+uen Soupape de détente défectuuuso Vérifier la soupape de détente CL-21
+Excès d'humidité dans le circuit Vidanger et rechorger le-cireuit CL-15
+Capteur de vitesse de rotation défectueux Vérifier le capteur CL-16
+{avec la diraction assistée)
+Amplificateur de climatiseur défectueux Vérifier l'ampliticateur CL-29 à 31
+Câbisge défectueux Effectuer les réparations nécessaires CL-4 58
+Admission d'air Encrassement du condengeur Vérifier te condenseur CL-20
+refroidi uniquement | patinage de la courroie d‘éhtrainemant Vérifier où romplecer la courroie d'entrainement | CL-13
+à grandn vitesse
+Compresseur défectueux Vérifiur le compresseur CL-16
+Insuffisance où excès de réfrigérant Vérifier le quantité de rétrigérant CL-12, 14
+Présence d'air dans le circuit Vidanger et charger L& cireuit CL-15
+
+“fl: élément-fusible
+

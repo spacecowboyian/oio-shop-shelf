@@ -1,0 +1,63 @@
+L2
+
+ENSEMBLE BOITE DE VITESSES MANUELLE ET PONT AVANT — Boîte de vitesses S50 BM-63
+
+CMOot3
+
+CMOD13
+
+VÉRIFICATION DES PIÈCES CONSTITUTIVES DE
+LA BOÎTE DE VITESSES
+
+1.
+
+VÉRIFICATION DE L'ARBRE MOTEUR
+
+(al Mesurer le diamétre extérieur de la surface de portée
+de l'arbre moteur à l'aide d'un micromètre.
+
+Diamètre extérieur minimum:
+Section A 26,970 mm
+
+B 32,470 mm
+
+C 33,090 mm
+
+D 29,970 mm
+
+{b}) Mesurer le taux de voilage de l'arbre avec un com-
+parateur à cadran,
+
+Taux de voilage maximum: 0,05 mm
+
+VÉRIFICATION DE L'ARBRE DE SORTIE
+
+(a) Mesurer le diamètre extérieur de la surface de la por-
+tée de l’arbre de sortie à l’aide d'un micromètre.
+
+Diamètre extérieur minimum:
+Section À 31,970 mm
+
+B 37,970 mm
+
+C 31,970 mm
+
+{b) Mesurer le taux de voilage de l'arbre avec un com-
+parateur à cadran,
+
+Taux de voilage maximum: 0,05 mm
+
+VÉRIFIER LES BAGUES DE SYNCHRONISATION
+
+(a) Faire tourner chaque bague de synchronisation tout
+en pressant pour Vérifier si elles offrant une résistance.
+
+{b) Mesurer le jeu entre la surface arrière de la bague de
+Synchronisation et le bord de la cannelure du pignon
+correspondant,
+
+Jeu minimum: 0,6 mm
+
+Remplacer la bague de synchronisation si le jeu est inférieur
+à le limite prescrite.
+

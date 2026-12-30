@@ -1,0 +1,84 @@
+8M-50 ENSEMBLE BOITE DE VITESSES MANUELLE ET PONT AVANT — Boîtes de vitesses
+
+C140 et C150
+
+2h68 HIJZI
+
+Côté
+moteur ®
+
+LMOO1 1 CMOS
+
+82735
+
+30.
+
+31.
+
+32.
+
+33.
+
+(C150)
+REPOSER LE PIGNON MENÉ DE CINQUIÈME
+
+Se servir de l'outil spécial SST pour reposer le pignon mené
+de 5ème.
+
+SST 09309-12020
+
+(C150)
+
+REPOSER L'ENTRETOISE, LES ROULEMENTS À GALETS
+CYLINDRIQUES, LE PIGNON DE CINQUIÈME ET LA BAGUE
+DE SYNCHRONISATION
+
+{a}  Reposer l'entretoise.
+
+{b)  Enduire les roulements à galets cylindriques d'huile
+pour engrenage.
+
+(c) Reposer le pignon de 5ème avec les roulements à
+galets cylindriques et la bague de synchronisation:
+
+1C150)
+INTRODUIRE LE MOYEU D'EMBRAYAGE NO. 3DANS LE
+MANCHON BALADEUR
+
+{a} Réposer le manchon d'embrayage et les clavettes de
+sélection sur le manchon baladeur.
+
+(b}  Reposer les ressorts des clavettes de sélection ‘enpre-
+nant soin de les plaçer sous les clavettes de séléction.
+
+MESURE DE PRÉCAUTION: Effectuer le tierçege appro-
+prié des ressorts de clavette de sélection detelle sorte que
+leurs coupes ne se trouvent pas dans le même alignement.
+
+{C150) 3
+REPOSER L'ENSEMBLE DE MANCHON BALADEUR NO. 3
+AVEC LA FOURCHETTE NO. 3
+
+(a) Faire reposer l'extrémité de l'arbre moteur surune cale
+d'épaisseur ou un élément semblable de faconi à rele-
+ver la boîfte-pont.
+
+{b)  Emmancher le manchon baladeur No, 3 avec la four-
+chette à l’aide de l'outil spécial SST.
+
+SST 09612-22011
+
+MESUREDE PRÉCAUTION: Prendre soin de faire coïnci-
+der les rainures de bague de synchronisation avec les cla-
+vettes de sélection,
+
+.
+
+. 1C150)
+
+MESURER LE JEU LATÉRAL DU PIGNON DE CINQUIÈME
+
+Mesurer le jeu axial du pignon de cinquième à l'aide d'un
+comparateur à cadran. \
+
+Jeu nominal: 0,10 — 0,57 mm

@@ -1,0 +1,75 @@
+SUSPENSION ET ESSIEU — Demi-arbres de roue avant SE-15
+
+LORES |?
+
+rat3
+
+£40022
+
+#A1729
+
+Répères
+d'alignement
+
+FA1938
+
+MESURE DE PRÉCAUTION: Le roulement de moyeu ris-
+que d'être endommagé s'il doit supporter le poids du véhi-
+cule dans des conditions telles qu'à l’occasion du
+déplacement du véhicule alors que les demni-arbres de roue
+sont désaccouplés. Ceci fait que s'il est absolument néces-
+saire de faire reposer le poids du véhicule sur le roulement
+de moyeu d'essieu, le faire reposer tout d’abord sur l'outil
+spécial SST.
+
+SST 09608-16041 (09608-02020, 09608-02040)
+
+DÉPOSE DES DEMI-ARBRES DE ROUE AVANT
+{Se reporter à la page SE-14)
+
+1. DÉPOSER LA GOUPILLE FENDUE, LE CHAPEAU DE
+CONTRE-ÉCROU ET LE CONTRE-ÉCROU
+
+(a) Déposer la goupille fendue et le chapeau de contre-
+écrou.
+
+{b) Desserrer le contre-écrou de roulement tout en enfon-
+çant la pédale de frein.
+
+2.  DÉPOSER LE COUVERCLE INFÉRIEUR DE PROTECTION DU
+MOTEUR
+
+3.  VIDANGER L'HUILE POUR ENGRENAGE OÙ LE LIQUIDE
+
+4. DÉSACCOUPLER LES EMBOUTS DE BARRE D'ACCOUPLE-
+MENT ET LES FUSÉES D'ESSIEU
+
+(a) Déposer la goupille fendue et l'écrou de la fusée
+d'essieu.
+
+{b) Désaccoupler les embouts de barres d'accouplement
+des fusées d'essieu en se servant de l'outil spécial
+SST.
+
+SST 09611-22012
+
+5. (Moteurs 4A-GE, 1C)
+DESSERRER LES SIX ÉCROUS DE FIXATION IMMOBILI-
+SANT LE DEMI-ARBRE DE ROUE AVANT SUR L'AXE DES
+PIGNONS PLANÉTAIRES DE DIFFÉRENTIEL
+
+Desserrer les six écrous de fixation tout en enfonçant la
+pédale de frein.
+
+Oe
+
+DÉPOSER L'ÉTRIER DE FREIN
+
+Séparer l'étrier de frein de la fusée d'essieu et le suspen-
+dre à ün fil métallique.
+
+7. DÉPOSER LE DISQUE ROTATIF
+
+N.B: Tracer des repères d'alignement sur lé disque rotatif
+et le moyeu d'essieu avant de déposer le disque rotatif.
+

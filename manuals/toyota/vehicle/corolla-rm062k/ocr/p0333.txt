@@ -1,0 +1,62 @@
+CIRCUITS ÉLECTRIQUES DE
+
+LA CARROSSERIE — Dispositifs d'éclairage
+
+EC-23
+
+Vérification de dispositif
+Système de commande de projecteurs et de cli-
+
+gnotants
+1. VÉRIFIER LA COMMANDE COMBINÉE
+(Commande d'éclairage)
+Borne icouleurt} 22 31 33 20
+Position de la summatide fCimIr) (mi {ri (G}
+OFF
+UP Œœ D
+TAIL Go =;
+HEAD 2
+(Commande combinée inverseur feux de route-
+croisement/clignotants)
+Inverseur feux de route- croisement
+Borne Icouteur 24 29 32 34
+Position de L commande (RG) iW8) (RY) (RW)
+Ctiqnotant ———— 2
+Feux de croisement ae mn
+Faux de toute Qt
+[] Commande de clignotams
+CRLAL Boire Léduleur) 21 25 28
+Position de ln cammande (GWI (GB) iGY)
+Virage à gaucte D)
+Neutre
+Virage à dioite © }
+Remplacer la commande si 18 continuité n'est pas conforme
+aux spécifications.
+2. VÉRIFIER LE RELAIS
+(Relais de commande de projecteurs)
+1 Bome
+[ ] 1 2 3 4
+Se : Fe ( SLR ) Canditions-de vérification
+H KR &——6 He
+3 Appliquer la tension de lu batterie . :
+ardt ons entre les bornes 1e2
+(Relais de commande de feux de position arrière)
+sr Borne
+14, — —{ mt 1 2 | 3 | 4
+Er D: | Conditions de vérification
+< Zi \
+1} FA } à o—__H—0
+@—8 Appliquer la tension de la batterie o D
+de ter mirsrs gergat] ONE les bornes 1 et 3
+(Relais d'inverseur feux de route-croisement)
+Borne
+42} — 1; 1 2 3 4
+LS 4 Conditions de vérification
+QUE S me
+s Ho
+———” à — 3 Appliquer le tension de la batterie :
+sets] ontre les bornes 2et4
+
+Remplacer le relais si la continuité n'est pas conforme aux
+spécifications.
+

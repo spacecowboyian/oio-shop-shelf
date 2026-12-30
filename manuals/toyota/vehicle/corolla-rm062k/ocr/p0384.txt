@@ -1,0 +1,66 @@
+EC-74
+
+CIRCUITS ÉLECTRIQUES DE LA CARROSSERIE — Commande électrique de glace
+
+[1)
+{2)
+(3)-1
+
+(3}-2
+
+Vérification de système
+
+{Se reporter à la page EC-4 pour savoir comment pr
+
+Choïsir tout d'abord lé point auquel se rapporte la panne dans la colonne PANNE du tableau de
+nage et chercher ensuite les codes qui s'y rapportent dans la colonne ORDRE DE VÉRIFICAT
+
+Se servir du tableau de vérification pour vérifier le premier point indiqué dans la colonne ORD) :
+VÉRIFICATION.
+
+Si le résultat des vérifications est satisfaisant, passer au point de dépannage suivant. Quand il n'ex
+plus d'autres codes, passer à l'opération (4).
+
+Si le résultat des vérifications n'est pas satisfaisant, vérifier le point de dépannage mentionné 2
+la colonne ORIGINE POSSIBLE du tableau de vérification. Quand les vérifications sont terminées, À
+fier encore une fois le fonctionnément du système. Si le résultat des vérifications n’est toujours
+
+satisfaisant, vérifier le point de dépannage suivant.
+(4) Si tous les points.de vérification donnent satisfaction, vérifier le point de vérification qui s'y rappel
+
+dans la colonne ORIGINE POSSIBLE du tableau de dépannage.
+
+[Tableau de dépannage!
+
+PANNE vÉRRAR DE, ORIGINE POSSIBLE
+
+Aucune glace ne fonctionne K— Détaillonce du circuit de source d'alimentat
+La glace côté conducteur ne réagit pas ABC DFE —
+
+FTGH TJ — | pétaitance du circuit de commande de
+Le glace cété conducteur no 50 roléve pas CG 4H — moteur
+Ls glace cèté conducteur ne s'abaisse pas Et) —
+Lo glace côté condubteur he se relève pas automatiquement D Défaillance du relols de-commiande
+La gloco côté conducteur ne s'abaisse pes automatiquement F — électrique de glace
+
+Le glace côté pnasager né réagit pas
+
+Li N;=10
+
+La glace arrière gauche ne réagit pss
+
+PQ—f «+ S —
+
+La glace arrière droite ne réagit pas
+
+Tv -Ww -
+
+Défailance du cireuit de commande sur pocs
+Défaillance de cieuit de commande de
+
+[Implantation des organes et schéma du bloc raccord de câblage]
+
+:
+
+Commande principale
+

@@ -1,0 +1,79 @@
+ENSEMBLE BOITE DE VITESSES
+BA-8 AUTOMATIQUE ET PONT AVANT — Dépannage
+
+Vérifications préliminaires
+
+1. CONTRÔLE DE NIVEAU D'HUILE
+
+N.B: Le véhicule doit avoir routé suffisamment longtemps
+
+pour que le moteur et la boîte de vitesses aient atteint leur
+
+température normale de fonctionnement. (Température de
+
+l'huile: 70 — 80°C)
+
+(8) Ranger ie véhicule sur une surface parfaitement à
+niveau et serrer le frein de stationnement.
+
+AT7803 (b) Alors que le moteur tourne au régime ralenti, engs-
+ger le levier sélecteur des vitesses sur chacune des
+positions, de la gamme P à la gamme L et revenir en
+
+Normal si l'huile est chaude gamme P.
+{c) Sortir la jauge de niveau d'huile de boîte de vitesses
+SEXAONE et l'essuyer proprement.
+dt (d) La réintroduire complètement dans son conduit.
+cool (e} La sortir à nouveau et vérifier si le niveau de l'huile
+
+se situe dans la zone HOT, Si je niveau se situe dans
+la partie basse de chaque section de mesure,
+
+Faire l'appoint d'huile en cas d'insuffisance.
+Type d'huile: ATF DEXRON® I
+MESURE DE PRÉCAUTION: Ne pas trop remplir.
+
+2. VÉRIFIER L'ÉTAT DE L'HUILE
+Remplacer l'huile si elle sent le brûlé ou si elle est noire.
+
+3. VIDANGE DU LIQUIDE ATF
+MESURE DE PRÉCAUTION: Ne pas trop remplir.
+
+(8) Retirer le bouchon de vidange et laisser l'huile s‘écou-
+ler en se servant de l'outil spécial SST.
+
+SST 09043-38100
+
+(b) Revisser et serrer fermement le bouchon de vidange
+en se servant de l'outil spécial SST.
+
+SST 09043-38100
+
+{c) Verser de l'huile neuve dans la boîte de vitesses par
+le conduit de jauge de niveau d'huile.
+
+Type d'huile: ATF DEXRON? 1
+Contenance: 5,5 litres
+Volume de vidange et remplissage: 2,5 litres
+
+(d) Mettre le moteur an marche et placer le levier sélec-
+AT 9 teur des vitesses sur chacüne des positions, de P à
+L puis revenir en position P.
+
+(8) Contrôler le niveau d'huile alors que le moteur tourne
+
+Rajouter de l'huile à chaud
+
+àT2802
+
+Normal si l'huile est chaude au régime ralenti. Faire l'appoint d'huile quand le
+niveau indiqué sur la jauge se situe dans la zone COOL.
+p SEXRONE {fl} Contrôler le niveau de l'huile quand celui-ci a une tem-
+not pérature normale (70 — 80°C) et faire l'appoint si
+Root. nécessaire.
+
+MESURE DE PRÉCAUTION: Ne pas trop remplir.
+
+Rajouter de l'huile à chaud
+AT2804
+

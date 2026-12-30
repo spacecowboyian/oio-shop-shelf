@@ -1,0 +1,78 @@
+CIRCUITS ÉLECTRIQUES DE LA CARROSSERIE — Combiné de bord
+
+q—
+
+il
+il
+
+Système de voyant de frein
+
+fét217
+Au ‘epos
+=)
+ r— FExcité
+J D ar
+Conduite à gsuche
+Au r8pos
+
+8£1792
+
+320904
+
+BEO4Z4
+
+VÉRIFIER LE FONCTIONNEMENT DU VOYANT DE
+
+(8) Débrancher le bloc raccord de câblage du contae:
+de voyant de niveau de liquide de frein et de conts
+teur de frein de stationnement.
+
+{Bb} Débrancher le bloc raccord de cäblage du contac
+de dépression. (Série CE)
+
+{c) Relier les bornes côté faisceau de fils électriques
+bloc raccord de câblage de contacteur du voyant
+niveau de liquide de frein.
+
+(d) Placer le contacteur d'allumage en position ON pe
+vérifier que le Voyant s'allume.
+
+Si le voyant ne s'allume pas, retirer et Inspecter la la
+
+VÉRIFIER LE FONCTIONNEMENT DES CONTACTEURS
+(Contacteur de voyant de niveau de liquide de frein)
+
+(a) Aucune continuité ne doit être relevée entre les
+nes quand le contacteur est en position de repos |
+teur en position haute}.
+
+(b) Une continuité doit être relevée entre les bornes q
+le contacteur est excité (flotteur en position ba
+
+Remplacer le contacteur én cas de défaillance.
+
+(Contacteur de frein de stationnement)
+
+{al Une continuité doit être relevée entre la borne &
+l'écrou d'assemblage du contacteur quand la goupille
+de contacteur est libérée (quand le levier du frein 1
+stationnement est tiré).
+
+(Bb) Aucune continuité ne doit être relevée entre ta borne
+et l’écrou d'assemblage du contacteur quand la gous
+pille de contacteur est enclenchée (quand le levier di
+frein de stationnement est libéré).
+
+Remplacer le contacteur en cas de défaillance.
+
+(Contacteur de dépression: série CE)
+
+(a) Une continuité doit être relevée entre la borne du con
+tacteur et son boîtier en l'absence de dépression,
+
+{b) Appliquer une dépression de 200 + 40 mmHg (26,7
++ 5,3 kPa) et vérifier qu'il y a continuité entre la borne
+du contacteur et son boîtier.
+
+Remplacer le contacteur en cas de défaillance.
+

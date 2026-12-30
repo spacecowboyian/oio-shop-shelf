@@ -1,0 +1,35 @@
+CL-1
+CIRCUIT DE
+CLIMATISATION
+Page
+DESCRIPTION GÉNÉRALE ne CL-2
+SCHÉMA DE CIRCUIT DE CLIMATISATION CL-4
+ORGANES CONSTITUTIFS DU CIRCUIT CL-9
+MESURES DE PRÉCAUTION ss CL-10
+OUTILS SPÉCIAUX ET ÉQUIPEMENT CL-10
+DÉPANNAGE suit rerestetée CL-11
+Vérification du circuit de réfrigération avec un
+manomèêtre de collecteur CL-12
+VÉRIFICATION SUR LE VÉHICULE scissss CL-13
+CIRCUIT DE RÉFRIGÉRATION CL-14
+Vérification de la charge du réfrigérant CL-14
+Mise en place du bloc de manomètres de
+CONBCTBUT escroc nispssensstsds ice does eee CL-14
+Vidange du circuit de réfrigération ................... CL-15
+Vidange et recharge du circuit de réfrigération … CL-15
+COMPRESSEUR :smmrmmersaceunmeseeensseceesennse CL-16
+RÉCEPTEUR nn enenenneenenernnneee CL-19
+CONDENSEUR TS N Née 38e CL-20
+BLOC DE REFROIDISSEMENT CL-21
+EVAPOTMEUT: cnrs CL-23
+CANALISATIONS DE RÉFRIGÉRANT CL-24
+CONTACTEUR DE CLIMATISEUR ….….................... CL-25
+MOTEUR DE VENTILATEUR DE CONDENSEUR CL-25
+PRESSOSTAT srorsrccesrecsssesistecesenueseresse CL-27
+CAPTEUR DE TEMPÉRATURE D'EAU CL-27
+RELAIS DE CLIMATISEUR ........sssesrsness CL-27
+THERMISTANCE 5:52: ina Nes CL-28
+AMPLIFICATEUR DE CLIMATISEUR CL-29
+
+SOUPAPE DE COMMUTATION À DÉPRESSION …. CL-32
+

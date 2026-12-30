@@ -1,0 +1,85 @@
+CA-102 CARROSSERIE — Cotes de carrosserie
+
+COTES DE CARROSSERIE
+
+Renseignements généraux
+
+1. COTES DE RÉFÉRENCE
+
+(a) Les schémas indiquent deux sortes de cote,
+(Distance tridimensionnelle}
+
++ La distance entre-axe en ligne droite entre les cet
+tres des deux points à mesurer.
+
+Distance Distancu
+tridimansionnelle entré-axe en
+ligne droite
+
+800077
+
+(Distance bidimensionnelle)
+
+Distancé Distance éntre-axé dans
+Didimenaionneite vi 6 dus L * La distance dans le plan horizontal et le sens long
+tudinal de deux points à mesurer.
+— + La hauteur de la ligne de référence imaginaire.
+Er: ts TT {(b) Quand une seule cote est indiquée, les cotes gauch#
+po et droite sont symétriques.
+Distance verticale Distance verticale (ec) Les cotes des schémas ci-après indiquent les distan:
+AS: Cane co ces téelles, Veuillez utiliser ces cotes comm
+Ligna de rétérance imaginaire référence.
+
+1027206
+
+Désserrage de plaque 2. RELEVÉ
+
+) Geseurrene fe corossare = (a) En principe, tous les relevés doivent être réalisés avec
+une jauge de coque-et de caisse, Se servir d'un mètre
+ë mesurer aux endroits où il est impossible de faire
+le relevé avec la jauge.
+
+{(b) Se servir uniquement d'une jauge de coque et de
+caisse sans jeu de tige, des plaques de relevé ou des
+piges.
+
+Pige =
+
+Jeuge de coque
+
+Accessoire de caisse hedhbere)
+
+Anomalie 1. La hauteur des piges gauche et droite doit être
+identique,
+
+Normal
+D 2.  Etalonner systématiquement la jauge de coque et de
+caisse avant de faire le relevé où après avoir ajusté
+LT de la hauteur des piges.
+
+pi 3. Faire attention de ne pas laisser tomber le jauge de
+qe coque et de caisse ni la soumettre à des chocs quel-
+D conques.
+1 4. Vérifier que les piges sont bien engagées dans les
+trous.
+
+{ci Quand un mètre à mesurer est utilisé, veiller à ne pas
+le torsader ni le plier.
+
+{d) Lors d'un relevé en diagonal du trou interne de sup-
+port de ressort avant au trou de montage supérieur
+de longeron de suspension, mesurer le long de la sur-
+face de la tôle du support de ressort avant.
+
+Trou interme de support de
+\ ressort avant
+
+Le long de la
+surface de la
+coisse
+
+Trou dé montage latéral arrière supérivur
+de longeron dé suspension avant
+
+tozzit
+

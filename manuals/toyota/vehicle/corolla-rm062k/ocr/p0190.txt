@@ -1,0 +1,95 @@
+CIRCUIT DE FREINAGE — Vérifications et réglages FR-7
+
+(a)
+
+L'ELS 2 {b})
+
+ANORMAL
+
+(a}
+
+LLLF I]
+
+(b)
+
+A1? HAS
+
+(a)
+
+(b)
+
+{c}
+
+{d)
+
+En1708 ROGUE
+
+ESSAI DE FONCTIONNEMENT DU SERVOFREIN
+
+N.B.:
+vofrein de frein, s'en servir pour vérifier que le fonction-
+nement du servofrein est normal.
+
+1. VÉRIFICATION DE FONCTIONNEMENT
+
+Quand l'atelier est équipé d'un contrôieur de ser-
+
+Appuyer plusieurs fois sur la pédale de frein alors que
+le moteur est arrêté et s'assurer que la course de
+réserve de la pédale de frein ne varie pas.
+
+Enfoncer la pédale de frein et mettre le moteur an mar-
+che. Le servofrein fonctionne normalement quand la
+pédale dé frein s'enfonce légérement.
+
+2. VÉRIFICATION D'HERMITICITÉ À L'AIR
+
+Mettre le moteur en marche et l'arrêter une où deux
+minutes plus tard. Appuyer plusieurs fois et lentement
+sur la pédale de frein. Si la pédale de frein s'enfonce
+relativement loin sous le première pression, mais
+remonte progressivement après les deuxième et troi-
+sième pressions, c'est l'indice que le servofrein pos-
+sède une excellenté herméticité à l'air,
+
+Appuver sur la pédale de frein alors que le moteur est
+en marche et arrêter le moteur sans relëcher la pres-
+sion exercée sur la pédale de frein. Si ls course de
+réserve de la pédale dé frein ne varie pas après avoir
+irmmobilisé la pédale dans cette position pendant trente
+secondes, c'est l'indice que le servofrein possède une
+excellente herméticité à l'air.
+
+PURGE DU CIRCUIT DE FREINAGE
+
+N.B.: Furger systématiquement le circuit de freinage à
+chaque fois que des travaux sont effectués sur le circuit
+ir ou si l'on suspecte une présence d'air dans les canalisa-
+tions de frein.
+
+MESURE DE PRÉCAUTION: Ne laisser aucune trace de
+liquide de frein subsister sur les peintures. Laver immédia-
+tement.
+
+1. REMPLIR LE RÉSERVOIR DE LIQUIDE DE FREIN
+
+Ÿ ù Vérifier le niveau du réservoir de liquide de frein après avoir
+\ effectué la purge des cylindres récepteurs de roue. Au
+besoin, faire l'appoint.
+
+2. PURGER LE MAÎTRE-CYLINDRE
+
+N.B: Purger le maître-cylindre s’il a été démonté ou si le
+réservoir de liquide de frein est vide.
+
+Débrancher les conduites flexibles de frein aboutis-
+sant au maître-cylindre.
+
+Appuyer sur la pédale de frein et l'immobiliser en pasi-
+tion basse.
+
+Obturer l'oritice de sortie du doigt et relächer la pédale
+de frein.
+
+Répéter les opérations décrites aux alinéas (b) et (c)
+trois ou quatre fois.

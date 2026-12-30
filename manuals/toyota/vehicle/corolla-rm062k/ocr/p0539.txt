@@ -1,0 +1,62 @@
+CIRCUIT DE CLIMATISATION — Moteur de ventilateur de condenseur
+
+VÉRIFICATION DES MOTEURS DE VENTILATEUR
+
+1. VÉRIFIER LE FONCTIONNEMENT DES MOTEURS DE VEN:
+TILATEUR
+
+N.B: Les moteurs sorit étudiés pour fonctionner à deu
+vitesses en fonction de la température de l‘eau et de la posi-
+tion du contacteur de climatiseur.
+
+[Contacteur| Accou- Vitesse du
+de clime- | plement Température de l'eau moteur de
+tiseur magnétique ventilateur
+
+Sur OFF 90°C ou #n-dessous Arrâté
+ou Sur OFF
+sur ON 90°C ou au-dessus Elevée
+
+90°C ou en-dessous Réduite
+
+30°C ou au-dessus ou ls
+pression du réfrigérant se
+citue aux environs de
+15,5 kg/om? (1,520 kPa}
+ou plus.
+
+(Exemple) Contacteur de climatiseur: sur ON Accouplement magnétique: sur ON Températures d'eau: 90°C où
+en-dessous
+Vitesse du moteur de ventilateur: réduite
+
+Relais principal
+de moteur
+
+FL CDS
+FAN 30 À Moteur de ventilateur
+
+de condenseur
+
++
+
+Relais No. 2 de
+
+Relais de ventilateur de climatiseur
+ventilateur
+
+de redisteur a
+
+Rélais No, 3 de
+\ Préssostat ventilateur de climatiseur
+
+Moteur de
+ventilateur
+de radiateur
+
+heute pression
+»fcomprsseur
+
+Captaur de température d'eau
+
+L
+

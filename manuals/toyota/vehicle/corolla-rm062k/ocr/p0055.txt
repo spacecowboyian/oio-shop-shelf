@@ -1,0 +1,85 @@
+—
+
+eM36 ENSEMBLE BOITE DE VITESSES MANUELLE ET PONT AVANT — POÎES de vitesses
+
+C140 et C150
+
+[
+
+CM006#
+
+CMOGS CMOORS
+
+24.
+
+25.
+
+26.
+
+27.
+
+28.
+
+DÉPOSER L'ANNEAU ÉLASTIQUE, LE MANCHON BALA-
+DEUR NO. 2 COMPLET, LE PIGNON DE TROISIÈME, LA
+BAGUE DE SYNCHRONISATION ET LES ROULEMENTS À
+GALETS CYLINDRIQUES
+
+la) Se munir de deux tourneviset d’un marteau pour déga-
+ger l'anneau élastiquée en le chassant.
+
+{b) Déposer le manchon baladeur No: 2, le pignon de troi-
+sième, le bague de synchronisation et les roulements
+à galets cylindriques en se servant de l'outil spécial
+SST et d'une presse.
+
+SST 09950-00020
+
+DÉPOSER LE ROULEMENT À BILLES RADIAL, LE PIGNON
+MENÉ DE QUATRIÈME ET L'ENTRETOISE DE L'ARBRE DE
+SORTIE
+
+(&} Déposer le roulement à billes radial et le pignon mené
+de quatrième à l'aide d'une presse et de l'outil spé-
+cial SST.
+
+SST 09950-00020
+{b) Déposer l'entretoise.
+
+DÉPOSER LE PIGNON MENÉ DE TROISIÈME, LE PIGNON
+DE SECONDE, LE ROULEMENT À GALETS CYLINDRIQUES
+ET LA BAGUE DE SYNCHRONISATION
+
+{a) Engager le manchon baladeur No. 1 dans le pignon
+de première.
+
+(b) Déposer le pignon mené de troisième et le pignon de
+seconde à l’aide d'une presse et de l'outil spécial SST.
+
+SST 09950-00020
+
+{c) Déposer le roulement à galets cylindriques et la bague
+de synchronisation.
+
+DÉPOSER L'ANNEAU ÉLASTIQUE, LE MANCHON BALA-
+DEUR NO. 1 COMPLET, LE PIGNON DE PREMIÈRE, LA
+BAGUE DE SYNCHRONISATION, LE ROULEMENT À
+GALETS CYLINDRIQUES, LA RONDELLE DE BUTÉE ET LA
+BILLE DE BLOCAGE
+
+(8) Se munir de deux tournevis et d'un marteau pour déga-
+ger l'anneau élastique en le chsssant,
+
+{b) Déposer le manchon baladeur No. 1, le pignon de pre-
+mière et la bague de synchronisation à l’aide d'üne
+presse.
+
+{c) Déposer le roulement à galets cylindriques, la rondelle
+de butée et la bille de blocage.
+
+DÉMONTER L'ENSEMBLE DE LEVIER SÉLECTEUR ET DE
+CHANGEMENT DE VITESSE
+
+(a) Déposer la bague ouverte, le ressort de compression
+et la ouvette de ressort.
+

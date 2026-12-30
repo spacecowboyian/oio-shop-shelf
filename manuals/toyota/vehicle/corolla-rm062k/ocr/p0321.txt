@@ -1,0 +1,62 @@
+Implantation des organes
+CIRCUITS ÉLECTRIQUES DE LA CARROSSERIE — électriques de la carrosserie EC-11
+
+IMPLANTATION DES ORGANES ÉLECTRIQUES DE LA
+CARROSSERIE (Suite)
+
+Bloc de fusible et relais No. 1
+SR : Fusibles
+1. STOP 15 A
+2. ENGINE 7,5 A
+de 3. IGN 10 À
+4. GAUGE 7,5 A
+5. RADIO 7,5 A
+6. WIPER 20 A
+ES 7. TAIL 15 À
+TAIL.RH 10 A (Uniquement en Allemagne
+1h f B A de l'Ouest)
+HE 8, TURN 7,5 À
+u 9, ECU-B 10 A
+È 10. CIG 15 A
+fl 11. FOG LP 15 A
+É 19 ï É TAIL. LH 10 A {Uniquement en Allemagne
+de l'Ouest)
+12. SUN ROOF 30 A
+13. SEAT HEATER 20 A {Uniquement en Suède et
+Norvège)
+14, DEF 30 À (conduite à droite)
+15, ECU-1G 15A
+Bloc de fusible et relais No. 2
+Fusibles
+f E 1. HEAD (LH) 15 A
+“| 2. HEAD (RH) 15 À
+3. CMH 30 À
+Fs] EFI 15 A
+F-HTR 15 À (Uniquement Diesel)
+è FF 4. HAZ-HORN 15 À
+5 DOME 10 À
+0 CG 6. RTA 30 A (Modèle Coupé)
+an | EH 7. CHAGE 7,5 A
+8. FAN-/UP 7,5 À
+F Ë 9. FAN 30 A
+RAY Relais
+A. Relais No, 1 FAN D. Relais HEADLIGHT
+B. Relais ENGIN MAIN CONTROL
+C. Relais CMH E. Relais HORN
+Relais EF
+Bloc de fusible et relais No. 5
+(Type avec air conditionné]
+Fusibles
+1. HEAD (LH-LWR) 10 A
+2. HEAD (RHAWR) 10 A
+3. HEAD (LH-UPR) 10 A
+4, HEAD (RH-UPA) 10 A
+6. CDS FAN 30 A
+Relais
+A. Relais DIMMER
+B. Relais No. 1 DIM-DIP (uniquement Royaume-Uni)
+C. Relais d'accouplement magnétique de climatiseur
+D. Relais No. 2 A/C FAN
+1 E. Relais No. 3 A/C FAN
+CE1724 81728
+

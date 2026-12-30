@@ -1,0 +1,50 @@
+CIRCUITS ÉLECTRIQUES DE LA CARROSSERIE — Commande électrique de glace EC-75
+
+de vérification]
+du relais de commande électrique de glace)
+
+= BRANCHEMENT CONDITIONS DE VÉRIFICATION ÉTAT SPÉCIFIE ORIGINE POSSIBLE
+Contacteur d'allumage placé an | Tension de ta PAPER =
+2 — Mosse position ON Yattnes Défaillance du circuit de borne 2
+
+Défailance du circuit de born 2, défait
+
+4 EM = Chaupuke lance du cirœuit de masse de ls carrosserie
+BG Pression de UP" de le Tonsion de 1m Défuillance dé lo commande princi-
+commande manuelle battarin pale, du circuit de borne 5
+6 — Messe Pression de ‘UP de la Tension de la Défaillance de ln commande princi.
+commande automatique batterio pale, de cirouit de borne 6
+= 9 — Masse Pression de DOWN’ de 1a Tension de ln Défaillance de lo commande
+Commande. manuetñte bauere principale, de éwauit de borne 9
+€ did Pression de ‘'DOWN'' de ln Tension de la Défaillance de la commande
+commande sy1omatique batterie principale, de circuit de borne 8
+& 1 Miéë Pression de “UP” de le commande Tonsion de ta Défaillance du circuit de commathe
+marmillé ou Li commande automatique batterie électrique de gince
+. Pression de ‘UP
+:h 4 — Missd ression te “UP! de ls commande Se ralève
+
+manuelle où \à commande automatique
+Pression de “OOWMN" de la commande Tension de ta
+
+4 #— Masse manuulle ou la commandé automatique bitiéri
+
+s | 1 Messe ra où commode mine | S'2baisse
+
+nes de l& commande principale)
+
+r i ut doi dit , Au rl
+
+k 12 — Mousse Rohsqnu d'allumage placé en pese de le ge cmd du “ de. chape fe
+L 10 (141 — Mosse ae aie Ces PER rs dé la Commande principale défectueuse
+| N 11113) — Messe - Continuité
+
+Lo) 10114) — Masse — Continuité
+
+R 14 110) — Masse - Continuité
+
+S 13111) — Masse E Continuité
+
+V 81 6) — Masse - Continuité
+
+W 91 5) — Masse _ Cantinuité
+

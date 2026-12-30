@@ -1,0 +1,25 @@
+DIRECTION — Colonne de direction (Colonne de direction basculante) DR-13
+
+REMONTAGE DE LA COLONNE DE DIRECTION
+BASCULANTE
+
+{Se reporter à la page DR-8)
+1.  ENDUIRE TOUTES LES PIÈCES IDENTIFIÉES CI-DESSOUS
+
+DE GRAISSE DE BISULFURE DE MOLYBDÈNE À BASE DE
+SAVON DE LITHIUM:
+
+522850
+
+REPOSER LA PLATINE DE FIXATION DE DIRECTION
+
+Reposer la platine de fixation et la maintenir en place avec
+les trois boulons de fixation.
+
+Couple de serrage: 195 cm.kg (19 Nm)
+
+REPOSER L'ARBRE PRINCIPAL
+
+(a) Se servir d'une paire de pinces à anneau élastique pour
+reposer l'anneau élastique.
+

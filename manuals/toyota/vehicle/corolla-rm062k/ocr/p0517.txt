@@ -1,0 +1,70 @@
+CL-2 CIRCUIT DE CLIMATISATION — Description générale
+
+Lumiéro dé refouiament Lumière d'aspiration DESCRI PTION G EN É RALE
+CYCLE DE RÉFRIGÉRATION
+
+c 1. Le compresseur refoule le liquide réfrigérant à haute tem
+H pérature et haute pression qui retient la chaleur absorbés
+f par l'évaporateur ainsi que la chaleur produite par le com
+5 presseur pendant la course de refoulement.
+
+BR | ;
+
+Ascastaui dsésicatece 2. Ce liquide réfrigérant à l'état gazeux circule dans le con
+
+denseur. À l'intérieur du condenseur, le liquide réfrigérant
+à l'état gazeux se transforme en liquide réfrigérant.
+
+3. Ce liquide réfrigérant ciroule dans le récepteur qui le stocke
+et le filtre jusqu'4 ce que l’évaporateur ait besoin d'en
+recevoir.
+
+4. La soupape de détente fait que le liquide réfrigérant se transforme en mélange gazeux à basse tempéra-
+ture et basse pression.
+
+5. Ce liquide réfrigérant froid et trouble circule dans l'évaporateur. La vaporisation du liquide dans l'éve-
+porateur fait que la chaleur du courant d'air chaud circulant dans le serpentin d'évaporateur est trans-
+mise au liquide réfrigérant. La totalité du liquide réfrigérant se transforme en réfrigérant à l'état gazeux
+dans l'évaporateur et seul le liquide réfrigérant à l'état gazeux éliminé de sa chaleur est aspiré dans
+le compresseur. Le processus se répète à nouveau.
+
+- "i Vers l'ouïe RE je
+mt L dt ESS A
+
+: 7 Vers
+Moteur de soufflerie — Le | | + = 3 TT les jambes
+a" —
+3 PS NE
+FE +
+(OL'ÉVAPORATEUR à l'intérieur +
+duquel lo liquidé réfrigérant se Vers (LA SOUPAPE DE DÉTENTE
+dilote et circule dans tes tubes [L, la visage dos lo liquide réfrigérant dans
+d'évaporateur, 11: élimine 71 À 5 le sutpentin de l'évaporateur,
+ensuite la chaleur de l'air pulsé ce Qui provoqué une chuto de
+sr yes ARSAS des Pression donc une chute de
+puits it s'évaporeé de sorte température,
+que la température intétieure
+de ta voiture diminun progres- :
+LL wivsmünt, À 5 4} % à
+= =—— Moteur de
+| soufflerie !
+
+(LE COMPRESSEUR aspire lo
+liquide réfrigérant à l'état
+gazeux et lé comprime. Coci
+provoque une chute rapide de
+la température et de la pres-
+sion du goz do réfrigérant.
+
+(LE RÉCEPTEUR élimine l'huru.
+dité de l'air at filere los solotés
+totonues dans lo système. I
+
+sert également de réservoir de
+técupération du bete rfi
+(LE CONDENSEUR par quel le liquide réfrigérant à l'état gazeux nt ax hpdrs igé-
+cireule supprime le chulour de l'air de rofroidissement du
+moteur.
+
+AC1107
+

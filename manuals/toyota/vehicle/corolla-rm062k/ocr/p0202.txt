@@ -1,0 +1,53 @@
+CIRCUIT DE FREINAGE — Servofrein FR-19
+
+D2bi0 0281!
+
+6.
+
+SÉPARER LA TIGE D'ACTIONNEMENT DU CORPS DE
+SOUPAPE
+
+(a) Faire levier sur l'anneau circulaire avec un tournevis,
+{b) Sortir la tige d'actionnement avec sés trois éléments,
+
+SÉPARER LE DISQUE DE RÉACTION DU CORPS DE
+SOUPAPE
+
+DÉPOSER L'ANNEAU CIRCULAIRE ET LE JOINT D'ÉTAN-
+CHÉITÉ DE CORPS DE SOUPAPE DU CARTER ANTÉRIEUR
+
+INSPECTION DU SERVOFREIN
+
+VÉRIFIER LE FONCTIONNEMENT DU CLAPET DE RETENUE
+{Se reporter aux pages FR-15 et 16)
+
+REMONTAGE DU SERVOFREIN
+(Se reporter à la page FR-18)
+
++:
+
+ENDUIRE LES SURFACES DES PIÈCES REPRÉSENTÉES
+SUR LA FIGURE CI-DESSOUS DE GRAISSE À BASE DE
+SILICONE
+
+Surface de coulissement de la
+tige de poussée et du joint
+
+- d'étanchéité de carter antérieur
+
+Surface de contact de membrane
+
+et de carter
+
+Surface de coulissement de la tige
+d'éctionnéement #t du corps de soupape
+
+Toute la surface du
+disque de réaction
+
+Ke ‘+ CUITT
+
+Surface de coulissement dû joint
+d'étanchéité de carter postérieur et de
+corps de soupape
+

@@ -1,0 +1,74 @@
+__ Pressostat, Capteur de température d'eau,
+SIRCUIT DE CLIMATISATION — Rojis de climatiseur CL-27
+
+Contacteur de ——— PRESSOSTAT
+
+(Se reporter à la page CL-9.)
+VÉRIFICATION SUR LE VÉHICULE
+
+1. DÉBRANCHER LE BLOC RACCORD DE CÂBLAGE DU
+PRESSOSTAT
+
+2. VÉRIFIER LE PRESSOSTAT
+(a) Brancher les conduites flexibles du bloc de marnomè-
+tres de collecteur.
+{b) Observer les pressions indiquées par les manomètres.
+{ci Vérifier la continuité entre les deux bornes du pres-
+sostat comme représenté sur l'illustration ci-dessous.
+
+Contasteur de double pressostat Fressostat Haute pression
+2,1 kglom? 1206 kPa) 27 kg/lom? (2.648 kPa) 2:8/NQIeNr (RAR: APN) Arrêté
+En service x En service (Sans cantinuité)
+(cartinuité} {continuité}
+Continuité)
+Arrêté —# '
+Z35 san 21 kofom? Arrêté . En service }
+Sans: continuité| 1230 kPal 12.068 «Pal |Sans continuité] 15,5 kg/em? {1.520 kPa) AGI331 ACIAS
+
+Remplacer le préssostat si aucune continuité n'est relevée.
+
+3. REBRANCHER LE BLOC RACCORD DE CÂBLAGE DU
+PRESSOSTAT
+
+AGE are) CAPTEUR DE TEMPÉRATURE D'EAU
+
+Quand la température de l'eau atteint la température indi-
+quée dans la colonne B du tableau, il y a rupture de con-
+tinuité.
+
+Vérifier que la continuité est établie quand la température
+de l'eau atteint la température indiquée dans la colonne À
+
+Continuité
+
+du tableau.
+Sans continuité
+actù Moteur ÂÀ B
+ns 4AF. 83°C environ 90°C environ
+| | | Retais d'accouplament
+® magnétique de climatiseur 2€ 78°C environ 85°C environ
+\ ne s
+x À LA Rolnls de vantitat
+on LÀ de pers rar + Remplacer le capteur quand la continuité n'est pas con-
+de climatiseur æNo. 2 forme aux spécifications.
+No 3 IR &
+= | 1% AC RELAIS DE CLIMATISEUR
+\ J SF |= | Avant
+=24-Siel cl VÉRIFICATION DES RELAIS
+VÉRIFIER LA CONTINUITÉ DU RELAIS
+Se cute,
+
+(Relais d'accouplement magnétique et relais de ventilateur de
+climatiseur No. 2)
+
+Sp SP |
+À Borne
+
+ÆN3 Conditions de vérification
+
+Appliquer la tension de la bat: © O
+terie entre les bornes 1 at 3
+
+Gttnes ME 187 Remplacer le relais concerné quand la continuité n'est pas
+conforme sux spécifications,
+

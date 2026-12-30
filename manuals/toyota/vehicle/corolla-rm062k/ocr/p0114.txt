@@ -1,0 +1,94 @@
+ENSEMBLE BOITE DE VITESSES
+AUTOMATIQUE ET PONT AVANT — Dépannage BA-9
+
+Gaine en caoutchouc Gaine de:câble
+
+D— 1 mm
+
+à — m8
+
+a ——
+
+NZ
+Métoir de câble
+
+marque de peinture)
+Ecrous de régiage
+
+ATr221
+
+ATIRZS
+
+Trait de
+base de
+point mort
+
+$4070
+
+4.
+
+INSPECTER ET RÉGLER LE CÂBLE D'ACCÉLÉRATION
+
+(a) Enfoncer le pédale d'accélérateur jusqu'au plancher
+
+et vérifier que le papillon des gaz s'ouvre complè-
+tement.
+
+N.B.:  Ajuster la longueur de la biellette d'accélérateur si
+le papillon des gaz ne s'ouvre pas complètement.
+
+{b}  Enfoncer la pédale d'accélérateur jusqu'au plancher.
+(c) Desserrer les écrous de réglage.
+
+(d) Régler la position de la gaine dü câble pour que la dis-
+tance entre l'extrémité de la gaine en caoutchouc et
+l'arrêtoir du câble se situe dans les limites prescrites.
+
+Distance standard de la gaine en caoutchouc à l’arrétoir
+de cêble: O0 — 1 mm
+
+(e) Resserrer les écrous de réglage.
+{f) Vérifier une seconde fois les réglages.
+
+RÉGLER LE CÂBLE DE COMMANDE
+
+(a) Desserrer l'écrou du levier de commande manuelle de
+boîte.
+
+{(b) Repousser complètement le levier de commande
+manuelle vers la droite du véhicule.
+
+{c)  Ramener le levier de deux crans vers la position POINT
+MORT.
+
+(d) Placer le levier sélecteur des vitesses en position N.
+
+{ei Tout en immobilisant le levier légèrement vers la
+gamme À, bloquer l'écrou.
+
+RÊGLER LE CONTACTEUR DE POINT MORT
+
+Le réglage de position du contacteur est à faire quand le
+moteur démarre sur n'importe quelle gamme autre que la
+gamme N ou P.
+
+(a) Desserrer les boulons de fixation du contacteur de
+
+point mort et placer le levier sélecteur des vitesses
+en gamme N,
+
+{b) Faire coïncider la gorge et le trait de base de point
+mort.
+
+{cl Maintenir l'ensemble dans cette position et bloquer
+lës boulons.
+
+Couple de serrage: 55 cm.kg (5.4 N:m)
+
+VÉRIFIER LE RÉGIME RALENTI (EN GAMME N)
+
+Régime ralenti:
+Moteur 2E 850 tr/mn
+Moteur 4A-F sans direction assistée 800 tr/mn
+Moteur 4A-F avec une direction assistée 900 tr/mn
+

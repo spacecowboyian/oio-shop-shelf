@@ -1,0 +1,66 @@
+CIRCUITS ÉLECTRIQUES DE LA CARROSSERIE — Combiné de bord EC-35
+Dépannage
+Anomalies Causes possibles Remèdes Page
+
+Le compte-tours ne Le fusible “GAUGE‘ & sauté Remplacer le fusibie-et vérifier:s'il EC-3
+
+\ fonctionne pas n'y a pss de court circuit
+Le compts-tours 851 en panne Vérifier le éompte-tours EC-49
+Le capteur de vitesse oot défectueux {série CE | Vérifier le capteur de vitesse EC-50
+Câblage où masse défectueuse Effectuer lus réparstions nécessaires
+
+Le jauge de niveau Le fusible ’GAUGE'' à sauté Remplacer le fusible et vérifier s'il EC-3
+
+| d'essence ne n'y » pas de court circuit
+
+Panntionne:pes La jouge do niveau d'essence est défectueuse Vérifier la jauge de niveau d'essence EC-50 ou 51
+L'âämettaur de niveau d'essence est défectueux | Vérifier l'émetteur de nivéuu d'essence EC-52 ou 53
+Câbiage où masses défectueuse Effectuer les réparations nécessaires
+
+Le voyant de niveau Le fusible ‘"GAUGE‘" & sauté Remplacer le fusible er vérifier s'|l EC-3
+
+d'essence ne s’allume n'y à pas do court cireuit
+
+pos, l'overtisseur ne
+
+\retentit pas (madäle La lampé est détruite Rémplacer lu lampe
+
+avec avertisseur) Le comncteur de voytat de nrysau d'essence est défectueux Vérifier le contacteur EC-55
+L'avertisseur st défectueux Vérifier l'avertisseur EC-55
+Câblage ou masse défectueuse Effectuer les réparations nécessaires
+
+Le thermomètre d'eau | Le fusible "GAUGE" à sauté Femptacer le fusible ot véritier s'il EC-3
+
+ne lonctiorne pas n'y à pas de court ciréuit
+Le thérmometre d'eau est défectueux Vérifier le thermomètre EC-56
+L'émetteur de température d'eau est défoctuoux Vérifier l'émetteur d'eau EC-57
+Côblage ou masse défectueuse Effectuer les réparations nécessairés
+
+£e manomètre d'huils | Le fusible ""GAUGE"' « sauté Remplacer le fusible st vérifior s'il EC-3
+
+pe fonctionne pas n'y a pas de court circuit
+Le manométre d'huile est défectueux Véritier le manomètre EC-59
+L'émetteur de pression d'huile est défectueux Vérifisr l'émetteur d'huile EC-59
+Câblage ou masse défectuvuse EfHectuer les réparations nécessaires
+
+Le voyant de basse Le fusible ‘'GAUGE‘' x sauté Remplacer le fusible et vérifier s'il EC-3
+
+oression d'huile ne n'y # pas de court circuit
+
+E'ume pes La lumpe est détruite Remplacer la lampe
+Lo manocontact d'hulls est défectunux Vérifier le manocontact EC-58
+Câblage ou masse défectueuse Effectuer tes réparations nécessaires
+
+Le voyant de frein ne | Le fusible ‘’GAUGE'‘' a sauté Remplacer le fusible et vérifier s'il EC-3
+
+s'allumé pas n'y à pas de court circuit
+La lampe est détruite Remplacer ls lampe
+Le munocontact de niveau de liquide de frein | Vérifier le manocontact EC-80
+est défectueux
+Le contacteur dé train de stationnement ast détectgux Véntiar le manocontect EC-60
+Le contacteur de dépression eut défectueux (série CE) | Vérifier le manocantact EC-60
+
+Câbiage où mssse défectueuse
+
+Effectuer les réparations nécessaires
+

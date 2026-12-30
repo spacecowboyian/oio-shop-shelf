@@ -1,0 +1,40 @@
+CL-12
+
+CIRCUIT DE CLIMATISATION — Dépannage
+
+DÉPANNAGE (Suite)
+
+Anomalies Couses possibles Ramèdes Page
+Refroidissement Encrassement du condenseur Vérilier le condunseur CL-20
+inauffisant Patinage de |n courroie d'entrainement Vbrifinr où mmglace la carole d'entrainement CL-13
+
+Accouplement magnétique défectueux Vérifier l'accouplament magnétique | CL-16
+Compresseur défectueux Vérifier l8 compresseur CL-16
+Soupape de détente déféctueise Värifier ln soupape de détente C1-21
+Thermistance défectueuse Vérifier la thormintance CL-28
+Amplificeteur de climatiseur défectueux Vérifier l'amplificateur CL-29 5 31
+insuffisance ou excès de réfngérant Vérifier le quentité de réfrigérant CL-12. 14
+Présence d'air bu dxcés d'hulle dé comprésaion durs ke cireuit Vidanger ét recharger le circuit CL-15
+Encrassement de récepteur Vériher le récepteur CL-19
+Mauvus réglage du Câble de commande do noupäpis d'eau Régler correctement le côbie de EC-66
+commando de le soupape d'eau
+Débit d'air froid Encrassement où gel de l'évaporatuur Nettoyor les alléttes et tas lrres de l'évanormu | CL-23
+métier = + ce Fuites d'air du bioc de réfrigération où du conduit d'air Ettectuer les réparations nécessaires
+Obstruction d'admission d'air EHectuer les réparations nécessaires
+Moreur de souffleris défectueux Remplacer le moteur de souffiérie EC-67
+Amplificoteur de climatiseur défectueux Vérifier l'amplificateur CL-23 à 31
+Lo voyant du Patinage de k courroie d'entrainement Véritier ou rmalècw ls coutrole d'entrainement CL-13
+contacteur de GIF Capteur de vitesse dé rotation de compresseur Vérifier le captour CL-16
+matiseur cignote défectueux luvec lu direction assistéel
+Arnplificuteur de climatiseur défectueux Vérifier l'amplificuteur CL-28 à 31
+
+“FL: élément-fusible
+
+Vérification du circuit de réfrigération
+avec un manomètre de collecteur
+
+(Se reporter au manugl de connaissances fondamentales sur la
+climatisation et les réparations:
+
+Pub. No. 36950E)
+

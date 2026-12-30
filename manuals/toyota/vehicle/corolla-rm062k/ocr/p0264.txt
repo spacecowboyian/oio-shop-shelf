@@ -1,0 +1,64 @@
+DIRECTION — Direction assistée (Vérifications sur le véhicule)
+
+Moteur 4A-GE Pompe de direction
+
+assistés
+
+Vérifications sur le véhicule
+
+VÉRIFIER LA TENSION DES COURROIES
+D'ENTRAINEMENT
+
+Mesurer la tension de courroie d'entraînement.
+
+Tension de courroie d'entraînément:
+sous une pression de 10 kg (98 N)
+
+[Moteur 4A-GE]
+Courroie neuve: 6 8 mm
+
+Courroie usée: 8
+
+Moteur 4A-F
+4 Pompe de direction assistée
+
+[Moteur 4A-F]
+Courroie neuve: 5
+Courroie usée: 6
+
+[Moteur 2E]
+Courroie neuve: 5 — 6 mm
+Courroie usée: 11 — 13 mm
+
+[Moteur 1C]
+Courroie neuve: 11 — 14 mm
+Courroie usée: 15 — 18 mm
+
+N.B.:
+
+\ Pompe de
+
+direction
+assistée
+
++ Une ‘courroie neuve’ se réfère à une courroie qui est
+installée sur le moteur en marche depuis moins de 5
+minutes.
+
++ Une ‘‘courroie usée'' se réfère à une courroie qui est ins-
+tallée sur le moteur en marche depuis plus de 5 minutes.
+
+Moteur 1C
+
+Pompe de direction assistée
+
+]
+
+Mauvais Mauvais
+
+CHOOUT
+
++ Après avoir reposé une courroie d'entraînement, vérifier
+que |8 dentelure est bien engagée dans la dentelure cor-
+respondante de l8 poulie.
+

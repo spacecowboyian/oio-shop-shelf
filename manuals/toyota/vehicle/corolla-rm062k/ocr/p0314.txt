@@ -1,0 +1,80 @@
+EC-4
+
+CIRCUITS ELECTRIQUES DE LA CARROSSERIE — Informations Générales
+
+Mème valeur d'ampérage
+
+— LE
+
+CAE:
+
+Extracteur
+
+BE 1360
+
+D En RS Fusible ATR
+
+S£ | Fusible et bioc relais No. 2
+
+mE1719
+
+MESURE DE PRÉCAUTION:
+
+1. Avant d'effectuer le remplacement d'un fusible es
+d'un élément-fusible, arrêter tous les accessoires &
+triques du véhicule et couper le contact du moteë
+Ne jamais dépasser l'ampérage nominal du fusible
+de l'élément-fusible à remplacer.
+
+2. Se servir systématiquement de l'extracteur de
+ble pour déposer ou reposer un fusible. Dégager
+reposer en tirant ou en enfonçant tout droit et sai
+imprimer de torsion au fusible. Une torsion im
+au fusible risque d’écarter excessivement les
+qui le reçoivent et de ne pas favoriser un bon con
+
+Quand un fusible où un élément-fusible saute régulière
+ilést fort probable qu'il existe Un court-circuit quelque rt
+Auquel cas, il faut faire vérifier le circuit par un spéciali
+
+en électricité automobile.
+
+PRENDRE TOUTES LES PRÉCAUTIONS NÉCES-"
+SAIRES LORS DE LA VÉRIFICATION DU CIR-
+CUIT DE COMMANDE DES PROJECTEURS
+(Coupé)
+
+AVERTISSEMENT: Débrancher le fusible ‘’RTR'’ (30
+avant d'entreprendre le moindre travail et après avoir pl
+la commande des projecteurs en position d'arrêt.
+
+PROCÉDÉ DE VÉRIFICATION DU SYSTÈME
+
+Ce procédé de vérification est une méthode de dépannage sim
+plifiée qui peut être entreprise sur le véhicule pendant le fon
+tionnement du système concerné; il a été conçu en prévisiom\
+de panne des organes électriques (à l'exception des câbles
+des blocs raccord de câblage, etc.i.
+
+{! faut toujours évaluer la gravité d'une panne en tenant compté
+des considérations suivantes.
+
++ Défaillance de mise à la masse
+
+* Coupure ou court-circuit au niveau des faisceaux de fils élec”
+triques
+
+* Branchement anormal de bloc raccord de câblage où de borné
++ Défaillance de fusible ou d'élément-fusible
+
+Précautions à prendre:
+
+1. s'agit ici de vérifications sur le véhicule pendant le fonc:
+tionnement du système à vérifier. En conséquence, ls
+dépannage doit être effectué en tenant compte des mesu:
+res de sécurité à appliquer en pareil ces.
+
+2. Quand une tension de batterie est appliquée directement,
+faire attention de ne pas provoquer de court-circuit et choi-
+sir la tension appropriée.
+

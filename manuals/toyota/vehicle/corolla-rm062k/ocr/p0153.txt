@@ -1,0 +1,64 @@
+SUSPENSION ET ESSIEU — Demi-arbres de roue avant SE-17
+
+02#73
+
+Mro1a
+
+AT\188
+
+10.
+
+11.
+
+(Moteurs 4A-GE, 1C)
+DÉPOSER L'AXE DES PIGNONS PLANÉTAIRES DE LA
+
+BOÎTE-PONT
+
+(3) La repose de l’axe des pignons planétaires s'effectue
+en repoussant l'axe Vers le différentiel. Mesurer et rele-
+ver la distance comprise entre le carter de boîte-pont
+et l'axe des pignons planétaires.
+
+{b) Dégager l'axe des pignons planétaires avec l'outil spé-
+cial SST.
+
+SST 09520-32012
+
+AU BESOIN, REMPLACER LE JOINT D'ÉTANCHÉITÉ
+D'HUILE D'AXE DES PIGNONS PLANÉTAIRES
+
+{a) Chasser le joint d'étanchéité d'huile à l'aide de l'outil
+spécial SST.
+
+SST 09308-00010
+
+(b)  Emmancher un joint d'étanchéité d'huile neuf à l'aide
+de l'outil spécial SST et d'un marteau.
+
+SST 8M
+(C40, C50, C52, C140, C150) — Gauche
+BA
+(A132L) — Gauche et droit
+
+09350-32013 (09351-32111, 09351-32130)
+
+N.B.: Enduire la lèvre du joint d'étanchéité d'huile de
+graisse MP.
+
+SST BM
+(C40, C50, C52, C140, C150) — Droit
+BA
+(A131L) — Gauche et droit
+
+09350-32013 (09351-32130, 09351-32150)
+
+N.B.: Enduire la lôvre du joint d'étanchéité d'huile de
+graisse MP.
+
+SST BM (550) — Gauche et droit
+09316-60010 (09316-00010)
+
+NB: Enduire la lèvre du joint d'étanchéité d'huile de
+graisse MP.
+

@@ -1,0 +1,58 @@
+CIRCUIT DE CLIMATISATION — Circuit de réfrigération
+
+AC 1215
+
+CIRCUIT DE RÉFRIGÉRATION
+Vérification de la charge du
+
+réfrigérant
+
+1. LAISSER TOURNER LE MOTEUR AUX ENVIRONS DE
+
+2.000 tr/mn
+
+2.  LAISSER FONCTIONNER LE CLIMATISEUR EN REFROIDIS:
+SEMENT MAXIMUM PENDANT QUELQUES MINUTES
+
+VÉRIFIER LA QUANTITÉ DE RÉFRIGÉRANT
+
+Observer le regard de contrôle du récepteur.
+
+[Point de
+
+Vérification Phénomène Quentité de réfrigérant Remèdo
+: ; Vérifier si des luites de se produisent
+i Bulles visibles dans le ragatd de contrôle | Insuffisance de réfrigérant | Je d'un contbleu, de folies à pr
+Aucune bufle visible dans le regard de | Absence ni excès de rétriné- L
+2 contrôle dd rant dans le circuit | Se reporter aux points 3 et 4
+3 Aueune différunce de 1#mpératuré à Le cirouit est vide ou sur la Vidanger et charger le circuit. Procé-
+l'antrée et à ln sortie du compresseur point de l'être der ensuite & une vérification do fuites
+avoc le contrôleur de fuites à gar
+à La témpérature entre l'entrée et là sor. | Quantité sutlisante où Se réporter aux points 5 et 6
+tie du compresseur est franchement excessive de réfrigérant
+différente
+6 Le réfrigérant visible dans le regard de | Excès de réfrigérant Eliminer l'excédent de réfrigérant pour
+contrôle reste clair juste prés avoir ramener $ la quantité normale
+srrêté le climatiseur
+] Le réfrigérant mousse puis s'éclairoit Quantité suffisante de
+quand le climatiseur est arrèté téfrigérant
+AV de fe pobinet de charge| Mise en place du bloc de manomètres
+Fer = basse pressio
+re (A ges. | de collecteur
+/ Se \/ À
+A , We. | = 1. FERMER LES DEUX ROBINETS MANUELS DU BLOC DE
+d# y | wi MANOMÈTRES DE COLLECTEUR
+L Va | ; ) / TS &
+f PE SZ €! 2. BRANCHER LES CONDUITES FLEXIBLES DE CHARGE PRO-
+# f A VENANT DÙ BLOC DE MANOMÈTRES AUX ROBINETS DE
+F* fe SERVICE
+Ec PERTE Brancher la conduite flexible basse pression au robinet de
+
+service de charge basse pression et la conduite flexible
+haute pression au robinet de service de charge haute pres-
+sion. Ensuite, serrer les écrous de conduite flexible à la
+rain,
+
+N.8. Ne pas enduire le siège du raccord de branchement
+d'huile de compresseur.
+

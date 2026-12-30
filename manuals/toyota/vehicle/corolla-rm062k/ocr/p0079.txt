@@ -1,0 +1,75 @@
+BM-60 ENSEMBLE BOITE DE VITESSES MANUELLE ET PONT AVANT — Boîte de vitesses S50
+
+SMOOAA SOA 1
+
+25730
+
+SMOUHS 2669
+
+RS. = À =
+
+27.
+
+28.
+
+29,
+
+MESURER LE JEU LATÉRAL DE CHACUN DES PIGNONS
+ET LE JEU DE GRAISSAGE
+
+(a) Mesurer le jeu latéral à l'aide d'un jeu de cales
+
+d'épaisseur.
+Jeu nominal:
+Pignon de 1ère 0,10 — 0,29 mm
+Pignon de 2ème 0,20 — 0,44 mm
+Pignon de 3ème 0,10 — 0,25 mm
+Pignon de 4ème 0,20 — 0,45 mm
+Jeu maximum:
+Pignon de 1ère 0,35 mm
+Pignon de 2ème et de 4ème 0,50 mm
+Pignon de 3ème 0,30 mm
+
+{b) Se servir d'un comparateur à cadran pour mesurer le
+jeu de graissage entre le pignon et l'arbre moteur où
+l'arbre de sortie quand le roulement 8 galets cylin-
+driques est en place.
+
+Jeu nominal:
+Pignons de 1ère, 2ème, 3ème et 4ème
+0,009 — 0,053 mm
+Pignon de 5ème
+0,009 — 0,050 mm
+
+Limite de jeu: 0,070 mm
+
+Rernplacer le pignon, le roulement à galets cylindriques ou
+l'axe.
+
+DÉPOSER L'ANNNEAU ÉLASTIQUE, LE ROULEMENT À
+BILLES RADIAL, LE PIGNON DE QUATRIÈME, LES ROU-
+LEMENTS À GALETS CYLINDRIQUES, LA BAGUE DE
+SYNCHRONISATION ET L'ENTRETOISE DE L'ARBRE
+MOTEUR
+
+(a) Se servir de deux tournevis et d'un marteau pour chas-
+ser l'anneau élastique.
+
+{b} Déposer le roulement à billes radial et le pignon de que-
+trième à l'aide d'une presse,
+
+{cl Déposer les roulements à galets cylindriques, la bague
+de synchronisation et l'entretoise.
+
+DÉPOSER L'ANNEAU ÉLASTIQUE, LE MANCHON BALA-
+DEUR NO.2, LE PIGNON DE TROISIÈME, LA BAGUE DE
+SYNCHRONISATION ET LES ROULEMENTS À GALETS
+CYLINDRIQUES
+
+{8) Se servir d'une paire de pince à anneau élastique pour
+déposer l'anneau élastique.
+
+(b) Déposer le manchon baladeur No.2, le pignon de
+3ème, la bague de synchronisation et les roulements
+à galets cylindriques à l'aide d'une presse.
+

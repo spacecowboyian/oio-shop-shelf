@@ -1,0 +1,57 @@
+EC-32
+
+CIRCUITS ÉLECTRIQUES DE LA CARROSSERIE — Essuie-glaces et Lave-glaces
+
+F2
+
+BE1162
+
+NE1183
+
+&
+
+L'ART]
+
+2.
+
+VÉRIFICATION DES MOTEURS
+(Moteur d'essuie-glace avant/fonctionnement en essu
+lent)
+
+Raccorder le câble positif (+) de la batterie 8 la bor
+et le câble négatif (—} de la batterie au boîtier du m
+pour vérifier que le fonctionnement du moteur est nor
+en essuyage lent.
+
+Remptacer le moteur si les résultats ne sont pas con
+mes aux spécifications.
+
+(Moteur d'essuie-glace avant/fonctionnement en ess
+rapide)
+
+Räccorder le câble positif (+) de la batterie à la borne
+et le câble négatif (—) de la batterie au boîtier du motes
+pour vérifier que le fonctionnement du moteur est nor
+en essuyage rapide.
+
+Remplacer le moteur si les résultats ne sont pas 00
+mes aux spécifications.
+
+{Moteur d'essuie-glace avant/fonctionnemet, arrêt en
+tion d'arrêt)
+
+(a) Mettre le moteur en fonction en position d'essuy:
+lent et l'arrêter sur n'importe quelle posi
+d'essuyage à l'exception de la position d'arrêt
+débranchant la borne 2.
+
+{b) Relier les bornes 2 et 3,
+
+{c) Brancher le câble positif (+) de la batterie 8 la bo:
+4 et le câble négatif (—] au boîtier du moteur pour v
+fiër que le moteur s'arrête bien à la position d'arré
+dès qu'il a été remis en marche,
+
+Remplacer le moteur si les résultats ne sont pas conf:
+mes aux spécifications.
+

@@ -1,0 +1,83 @@
+DIRECTION — Boîtier de direction mécanique
+
+——
+
+| Pignon de
+direction
+
+_] Crémaillère _
+
+Longueur de
+pivotemeant
+/
+
+SA1334
+
+3.
+
+REPOSER LE PIGNON DE DIRECTION DANS LE BOÎTIER
+DE DIRECTION
+
+S'assurer que l'extrémité du pignon de direction est b1em
+engagée dans le roulement inférieur.
+
+REMONTER LA VIS DE RÉGLAGE DU ROULEMENT DE
+PIGNON
+
+la) Enduire de l'étanchéifiant liquide sur 2 ou 3 filets ds
+la vis de réglage.
+
+Etanchéifiant:
+Pièce No. 08833-00080, THREE BOND 1344, LOC:
+
+TITE 242 ou un produit équivalent
+
+{b} Reposer la vis de réglage de roulement de pignon és
+crémaillère à l’aide de l'outil spécial SST.
+
+SST 09612-24013 (09616-10020)
+
+RÉGLER LA PRÉCHARGE DU PIGNON
+
+(a) Faire coïncider l'évidement de la crémaillère avec In
+pignon de crémaillère.
+
+{(b) Serrer la vis de réglage de roulement de pignon à l'aide
+de l'outil spécial SST jusqu'à ce que le couple de tor-
+sion soit de 3,7 cm.kg (0,4 N+m)
+
+SST 09612-24013 (09616-10010, 09616-10020)
+
+{c) Desserrer la vis de réglage de roulement de pignon &
+l'aide de l'outil spécial SST jusqu'à ce que te couple
+de torsion se situe entre 2,3 et 3,3 om.kg (0,2 et 0,3
+N:m)
+
+SST 09612-24013 (09616-10010, 09616-10020)
+
+Précharge (en rotation): 2,3 — 3,3 cm.kg
+(0,2 — 0,3 N:m)
+
+REPOSER LE CONTRE-ÉCROU DE LA VIS DE RÉGLAGE DU
+ROULEMENT DE PIGNON
+
+(a) Enduire de l’étanchéifiant liquide sur 2 où 3 filets du
+contre-écrou.
+
+Etanchéifiant:
+Pièce No. 08833-00080, THREE BOND 1344, LOC-
+TITE 242 ou un produit équivalent
+
+{b) Reposer le contre-écrou à l'aide de l'outil spécial SST.
+SST 09612-10093 (09617-10010, 09616-10020)
+Couple de serrage: 930 cm.kg (91 N:m)
+
+N.8.: Utiliser une clé dynamométrique dont ls longueur
+de pivotemment est de 42,5 om.
+
+(c) Contre-vérifier le réglage de la précharge.
+Le ré-ajuster si la valeur est inexacte.
+
+Précharge (en rotation): 2,3 — 3,3 cm.kg
+(0,2 — 0,3 N:m)
+

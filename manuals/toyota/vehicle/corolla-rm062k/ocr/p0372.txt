@@ -1,0 +1,75 @@
+EC-62 CIRCUITS ÉLECTRIQUES DE LA CARROSSERIE — Combiné de bord
+
+Voyant Système de voyant d'ouverture de porte
+D 1. VÉRIFIER LE FONCTIONNEMENT DU VOYANT
+Contacteur (2) Débrancher le bloc raccord de câblage du conts
+| dames de plafonnier sur porte.
+{b) Placer le contacteur d'allumage en position ONM
+[ Batterie vérifier que le voyant s'allume.
+[ Si le voyant ne s'allume pas, retirer et inspecter ls la
+: er
+l 2. VÉRIFIER LE FONCTIONNEMENT DU CONTACTEL
+; PLAFONNIER
+Pêne de (Commerciale: Hayon)
+serrure N
+dk pote = (ai Une continuité doit être relevée entre les bornes q
+| g UV le contacteur est excité. (Péne de serrure de £
+
+libéré).
+
+(b) Aucune continuité ne doit étre relevée entré les:
+nes quand le contacteur est au repos, (Pêne des
+rure de porte enclenché).
+
+dt Tab G:2 2
+
+(Autres)
+
+(8) Une continuité doit être relevée entre la borne el
+boîtier du contacteur quand ce dernier est exo
+(Goupille de contacteur libérée.)
+
+{b) Aucune continuité ne doit être relevée entré la bots
+et le boîtier du contacteur quand ce dernier est
+repos. (Goupille de contacteur enclenchée.)
+
+Remplacer le contacteur en cas de défaillance.
+
+Mi1288 311428
+
+Système de contrôle d'éclairage de combiné de!
+bord
+
+VÉRIFIER LE FONCTIONNEMENT DU RHÉOSTAT DE CONTRÔLE
+D'ÉCLAIRAGE
+(Coupé)
+
+(a) Relier le câble positif (+) de la batterie à la borne #
+et le câble négatif (—) à la borne 2,
+
+{(b) Rellerles bornes 1 et 4 en passant par l'intermédiaire
+# Lumineux 8 + d'une lampe de contrôle de 3,4 W.
+
+| {ce} Tourner progressivement la molette du rhéôstat da 8
+| position d'éclairage minimum à la position d’éclairagé
+| maximum pour vérifier que la luminosité de la la
+|
+|
+
+DETTE HE 14) |
+
+3,48 1,70 de contrôle devient progressivement lumineuse.
+5,18 D à , on Remplacer le rhéostat quand le fonctionnement n'est p
+| G ÿ ( conforme aux spécifications.
+| \ # {Except. Coupé)
+| = Tourner progressivement la molette du rhéostat de |a posk
+
+tion d'éclairage maximum à la position d'éclairage minimum
+
+= 1 pour vérifier que la résistance entre les bornes augmente
+el de O à 5,1 (.
+nn
+QG sioÿss| Remplacer le rhéostat quand le fonctionnement n'est pas
+
+conforme aux spécifications.
+

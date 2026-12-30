@@ -1,0 +1,63 @@
+ENSEMBLE BOITE DE VITESSES F
+AUTOMATIQUE ET PONT AVANT — Réparations sur le véhicule
+
+BA-23
+
+oh0G2S
+
+AT2819
+
+Rajouter si l'hulle est chaude
+
+ATI802
+
+AT2824
+
+9.
+
+10,
+
+à P
+
+REPOSER LE BOUCHON DE VIDANGE ET LE MUNIR D'UN
+JOINT NEUF
+
+Reposer le bouchon de vidange avec un joint neuf à l'aide
+de l'outil spécial SST et serrer au couple prescrit,
+
+Couple de serrage: 500 cm.kg (49 N-m)
+SST 08043-38100
+
+REMPLIR LA BOÎTE-PONT DE LIQUIDE ATF
+
+Ne verser qu'environ deux litres de liquide ATF.
+MESURE DE PRÉCAUTION: Ne pes trop remplir.
+Type de liquide: ATF DEXRON® I
+
+CONTRÔLER LE NIVEAU D'HUILE
+
+Câble d'accélérateur
+DÉPOSE DU CÂBLE D'ACCÉLÉRATEUR
+
+4
+
+DÉSACCOUPLER LE CÂBLE D'ACCÉLÉRATEUR DU
+MOTEUR
+
+Débrancher le câble de la tringlerie d'accélération.
+
+DÉPOSER LE CONTACTEUR DE DÉMARRAGE AU POINT
+MORT
+
+la) Débrancher le câble de commande de la transmission
+au niveau du levier d'axe de commande de change-
+ment de vitesse.
+
+{bj Déposer le levier d’axe de commande de changement
+de vitesse.
+
+{c) Déposer le contacteur de démarrage au point mort,
+
+DÉPOSER DISTRIBUTEUR HYDRAULIQUE
+{Se reporter à la page BA-19)
+

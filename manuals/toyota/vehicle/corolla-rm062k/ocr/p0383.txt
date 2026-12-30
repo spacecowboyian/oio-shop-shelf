@@ -1,0 +1,68 @@
+CIRCUITS ÉLECTRIQUES DE LA CARROSSERIE — Commande électrique de glace EC-73
+
+que le contacteur d'allumage est placé en position ON, le relais principal entre en fonction et permet
+courant de circuler de la batterie à la borne 12 de la commande principale, la borne 3 de la commande
+porte-at la borne 2 du relais de commande électrique de glace.
+
+exemples de fonctionnement de chaque commande électrique de glace sont indiqués ci-après.
+
+Rélevage manuel de la glace côté conducteur.
+
+Dès que la commande ‘’MANUAL'" de la commande principale est actionnée, le courant circule de la
+façon suivante: borne 12 — borne 4, (1) de la commande principale = borne 5 du relais de commande
+électrique de glace de sorte que le relais de commande électrique de glace entre en fonction.
+Ensuite, le courant circule de la façon suivante: borne 2 = borne 1 du moteur de commande électri-
+que de glace — borne 4 — borne 3 du relais de commande électrique de glace = masse de la carrosse-
+rie de sorte que le moteur entre en fonction et relève la glace.
+
+Dès que la commande est relächée quand la glace est relevée, le courant est coupé et la glace s'immobilisé.
+{L'abaissement commandé manuellement fait que le courant cireule dans le sens inverse parce que les
+bornes par lesquelles il passe sont différontes.)
+
+Relevage automatique de la glace côté conducteur.
+
+Dès que la commande ‘AUTO UP'" de la commande principale est actionnée, lé courant circule de la
+façon suivante: borne 12 = borne 2, (3) et 4, (1) de la commande principale — borne 6, 5 du relais
+de commande électrique de glace de sorte que le relais de commande électrique de glace entre en fonction.
+Les autres types de fonctionnement du moteur sont identiques à ceux mentionnés dans le paragraphe
+de relevage manuel. Dès que la glace est relevée, le relais entre en fonction et le courant d'alimentation
+du moteur est coupé,
+
+Si la commande *’MANUAL DOWN!" est actionnée pendant le relevage de la glace, le courant est alors
+orienté vers la borne 9 du relais de commande électrique de glace pour que le relais puisse couper le
+courant d'alimentation du moteur et que la glace s'immobilise dans cette position.
+
+Relevage automatique de la glace arrière droite à partir de la commande principale.
+
+Dès que la commande ‘’UP'' de la commande principate ést actionnée, le courant circule de la façon
+suivante: borne 12 — borne 9, (5) de la commande principale borne 4 borne 5 de la commande
+sur porte — borne 2 + borne 1 du moteur de commande électrique de glace borne 1 = borne 2
+de la commande sur porte — borne 8, (8) = borne 7 de la commande principale = masse de la carros-
+serie de sorte que lé moteur entre en fonction pour que la glace soit relevée.
+
+Dès que la commande est relèchée pendant le relevage de la glace, le courant est alors coupé pour
+que la glace s'immobilise dans cette position.
+
+Quand la commande de verrouillage de glace est placée an position LOCK, le circuit de masse est ouvert
+et la glace est immobilisée.
+
+{Avec l'abaissement, le courant circule dans le sens inverse parce que les bornes par lesquelles il passe
+sont différentes. La commande des glaces des autres portes est identique.)
+
+4. Relevage automatique de Ia glace arrière gauche à partir de la commande principale.
+
+Dès que la commande "UP" de la commande principale est actionnée, le courant circule de la façon
+suivante: borné 3 — borne 5 de la commaride sur porte —> borne 2 —-borne 1 du moteur de com-
+mande électrique de glace — borne 1 + borne 2 de commande sur porte — borne 14, (10) — borne
+7 de l8 commande principale —> masse de la carrosserie de sorte que le moteur entre en fonction pour
+que la glace soit relevés.
+
+Dès que 13 commande est relächée pendant le relevage de la glace, le courant est alors coupé pour
+que la glace s’immobilise dans cette position.
+
+Quand la commande de verrouillage de glace est placée en position LOCK, le circuit de masse est ouvert
+et la glace est immobilisée,
+
+(Avec l'abaissement, le courant circule dans le sens inverse paroe que les bornes par lesquelles il passe
+sont différentes. La commande des glaces des autres portes est identique.)
+

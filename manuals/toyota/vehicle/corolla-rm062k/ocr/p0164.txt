@@ -1,0 +1,67 @@
+SE-28
+
+SUSPENSION ET ESSIEU — Suspension avant
+
+Vers
+l'extérieur
+
+Partie saillante
+07129
+
+FAO?
+
+BAOQES
+
+REPOSE DE L'AMORTISSEUR AVANT ASSEMB
+" |
+
+REPOSER LA BUTÉE DE TALONNAGE, LE RESS
+HÉLICOÏDAL, LE JOINT D'ÉTANCHÉITÉ, LA CUVETTE
+RESSORT ET LA BAGUE PARE-POUSSIÈRE
+
+(a)  Reposer la butée sur la tige de piston.
+
+(b) Comprimer le ressort hélicoïdal à l'aide de l'outil)
+SST 09727-22032
+
+(c) Reposer le joint d'étanchéité inférieur.
+
+(d) Faire coïncider la spire finale du ressort hélicoïdal av
+la partie creuse de la cuvette inférieure et reposer“
+
+(e) Reposer le joint d'étanchéité supérieur.
+
+{f)  Diriger la marque ‘’OUT"" de la cuvette de ressort ver
+l'extérieur du véhicule et reposer.
+
+(g) Réposèr la bague pare-poussière sufl ; cuvette de
+ressort,
+
+{h)  Reposer le support de suspension.
+
+£
+{ih  Reposer et serrer un écrou de support de suspension
+neuf au couple prescrit.
+
+SST 09729-22031
+Couple de serrage: 475 cm.kg (47 N-m)
+
+REPOSER L'AMORTISSEUR SUR LA CARROSSERIE
+
+Reposer les trois écrous immobitisant l’amortisseur sur la
+carrosserie. Serrer les écrous au couple prescrit.
+
+Couple de serrage: 400 cm.kg (39 N:m)
+
+MESURE DE PRÉCAUTION: Veiller à ne pas endommager
+le soufflet de protection de l'arbre de roue avant.
+
+ACCOUPLER LA FUSÉE D'ESSIEU À L'AMORTISSEUR
+
+(a) Accoupler la fusée d'essieu au support inférieur
+d'amortisseur,
+
+{b) introduire les boulons par l'arrière.
+(c) Reposer et serrer les écrous au couple prescrit.
+Couple de serrage: 2.680 cm.kg (263 N:m)
+

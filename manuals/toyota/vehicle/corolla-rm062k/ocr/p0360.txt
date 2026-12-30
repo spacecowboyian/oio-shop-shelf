@@ -1,0 +1,73 @@
+CIRCUITS ÉLECTRIQUES DE LA CARROSSERIE — Combiné de bord
+
+tt:700
+
+2. VÉRIFIER LE CAPTEUR
+Mesurer la résistance entre les bornes 1 et 2.
+Résistance: 730 { environ
+
+Remplacer le capteur si l'indication de résistance n’est
+conforme aux spécifications.
+
+Système de voltmètre
+
+VÉRIFIER LE FONCTIONNEMENT DU RÉCEPTEUR DE JA
+Mesurer la résistance entre les bornes.
+Résistance: 460 (1 environ
+
+Remplacer le voltmétre si l'indication de résistance n°
+pas conforme aux spécifications.
+
+Conduite à gauche Conduite 8 droite
+LE, V4 LS —, ST Ed
+er — ei. 7 Es
+FF Ÿ SX re NS
+
+C£
+
+Hé 1474 BE
+
++ = ———,
+
+Contacteur
+
+d'allumage Jauge de
+niveau
+d'essence
+
+Be r0e
+
+BE +208 441€
+
+Système de jauge de niveau d'essence
+
+1-1. (Sans compte-tours)
+VÉRIFIER LE RÉCEPTEUR DE JAUGE DE NIVEAU
+D'ESSENCE
+(Fonctionnement)
+
+{81 Débrancher le bloc raccord de cäblage de la sonde
+émettrice de niveau d'essence.
+
+Placer le contacteur d'allumage sur ON et vérifier que
+l'aiguille de la jauge oscille et parvient jusqu'à la posi-
+tion de réservoir vide.
+
+Relier les bornes 3 et 4 du bloc raccord de câblage.
+côté faisceau de fils électriques en passant par l'inter-
+médiaire d'une lampe de contrôle de 3,4 W.
+
+Placer l& contacteur d'allumage en position ON et véri-
+fier que la lampe s'allume et que l'aiguille du récep-.
+teur de jauge oscille vers la position de réservoir plein
+Vérifier la résistance de l'émetteur de jauge et le réguls=.
+
+teur de tension quand le fonctionnement n'est pas con
+forme aux spécifications.
+
+{b)
+
+{c)
+
+(d)
+

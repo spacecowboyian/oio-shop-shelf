@@ -1,0 +1,94 @@
+EC-56
+
+CIRCUITS ÉLECTRIQUES DE LA CARROSSERIE — Combiné de bord
+
+Voyant jaune
+falimentation)
+
+8 Los
+Circuit du |Contac-
+contrôleur [teur à
+Econodrive |dépres-
+
+mt —2 © —
+
+! Voyant vert sion
+sien TT]
+MEo72t
+
+O
+00%
+
+BE0t49
+
+Thermomètre d'eau
+
+|Contacteur L RÉ
+
+Sonde
+émettrice
+de jauge
+
+LAIT
+
+Lampe de contrôle de 3,4 W
+
+Système de contrôleur Econodrive
+
+4
+
+Système de thermomètre d'eau
+
+LE
+
+VÉRIFIER LE FONCTIONNEMENT DU VOYANT
+
+{al Placer le contacteur d'allumage en position ON pa
+vérifier que le voyant jaune (alimentation) s'all
+
+Vérifier le contacteur de dépression si le voyant ne s'allur
+pas.
+
+{b} Débrancher le bloc raccord de câblage du contacte
+de dépression et vérifier que le voyant vert (éco
+mie) s'allume.
+
+Remplacer le compte-tours ou la sonde émettrice de jaues
+dé niveau d'essence quand le fonctionnement n'est
+conforme aux spécifications.
+
+VÉRIFIER LE FONCTIONNEMENT DU CONTACTEUR À
+DÉPRESSION
+
+(a) Une continuité doit étre relevée entre la borne et
+boîtier du contacteur en l'absence de dépression.
+
+{b) Appliquer une dépression de 100 + 25 mmbHg (134
++ 3,3 kPa) et vérifier qu'il n'y a pas de continuité e:
+la borne du contacteur et son boîtier.
+
+Remplacer le contacteur quand le fonctionnement n'est 53
+conforme aux spécifications.
+
+VÉRIFIER LE FONCTIONNEMENT DU RÉCEPTEUR DE
+THERMOMÈTRE D'EAU
+(Fonctionnement)
+
+(a) Débrancher le bloc raccord de câblage de la son 5
+émettrice de jauge.
+
+{b) Placer le contacteur d'allumage sur ON et vérifier ques
+l'aiguille de la jauge va se placer sur la position de
+liquide froid.
+
+{c) Mettre la borne du bloc raccord de câblage de fais
+ceau de fils électriques à la masse en passant pæ
+l'intermédiaire d'une lampe de contrôle de 3,4 W.
+
+(d) Placer le contacteur d'allumage sur ON pour vérifier
+que ls lampe s'allume et que l'aiguille de la jauge væ
+se placer sur la position de liquide chaud.
+
+Si le fonctionnement n'est pas satisfaisant, effectuer un#
+mesure de résistance de la soride émettrice de jauge.
+

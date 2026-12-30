@@ -1,0 +1,76 @@
+CIRCUITS ÉLECTRIQUES DE LA CARROSSERIE — Essuie-glaces et Lave-glaces EC-31
+
+Lise ni
+
+(Essuyage intermittent/fonctionnement)
+(a) Placer la commande d'essuie-glace en position INT.
+
+(b) Placer la commande de contrôle temporel intermittent
+en position FAST, (Modèle à vitesse variable)
+
+{c) Brancher te câble positif (+) de la batterie à la borne
+18 et brancher le câble négatif (—) de la batterie à
+la borne 16.
+
+(d) Appliquer la pointe de touche positive [+] d'un voit-
+mètre à la borne 7 et la pointe de touche négative (—)
+du voltrnètre à la borne 16 pour vérifier que le voit-
+mètre indique la tension de ta batterie appropriée.
+
+(e) Après avoir relié la borne 4 à la borne 18, ls relier à
+la borne 16.
+
+Ensuite, vérifier que le voltmètre indique un accrois-
+sement de tension de O volt à la tension de la batterie
+dans les limites de temps indiquées dans le tableau
+ci-dessous.
+
+Position de là com-
+mande et contrôle tem- Tension
+porel un mode INT
+
+Environ 1,8 sec.
+
+Tonsion de la
+
+FAST Î——+ batterie
+O voit
+Environ 10,7 + es" ad dt
+ension de la
+sLow ef  battérie
+0 volt
+Environ 3,3 + 1 sec. Lonsion de ta
+ension de
+one vitesse non 1  Escète
+0 voit
+
+Remplacer la commande d'essuie-glace et de lave-glace si
+les temps de fonctionnement né sont pas conformes aux
+spécifications.
+
+(Type de lave-glace interconnecté/fonctionnement)
+
+(3) Brancher le câble positif (+) de la batterie à la borne
+18 et brancher le câble négatif (—} de la batterie à
+le borne 16.
+
+{b) Appliquer la pointe de touche positive (+ } d'un volt-
+mètre à le borne 7 et lé pointe de touche négative (—)
+du voltmètre à la borne 16.
+
+(ce) Vérifier que la tension varie dans les proportions indi-
+quées dans le tableau ci-dessous en appuyant sur la
+commande de lave-glace.
+
+Commande de En
+lava-glace fonction
+Arrét —_————
+Environ 0,5 sec. Environ 2,5 sec.
+Tension de
+le batterie
+© voit st
+
+Remplacer la commande d'essuie-glace et de lave-glace si
+les temps de fonctionnement ne sont pas conformes aux
+spécifications.
+

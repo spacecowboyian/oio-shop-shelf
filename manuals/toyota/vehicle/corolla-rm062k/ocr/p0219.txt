@@ -1,0 +1,52 @@
+CIRCUIT DE FREINAGE — Freins arrière
+
+AO 760 8094f
+
+0825 AGSI1
+
+VÉRIFIER LE FONCTIONNEMENT DU MÉCANISME DE
+RATTRAPAGE AUTOMATIQUE DE JEU
+
+(a) Vérifier si le tendeur réagit normalement quand le levisi
+du frein de stationnement commandant la mâächoir®
+de frein arrière est manoeuvré d'avant en arrière. Véni
+fier aussi que le boulon de réglage tourne librement
+
+Si le boulon ne tourne pas, vérifier si les freins arrière ont
+été remontés correctement.
+
+Régler la longueur du tendeur pour qu'elle soit la plus
+courte possible,
+
+Reposer le tambour de frein.
+
+Tirer sur le levier de frein de stationnement au max
+mum jusqu'au dernier cran.
+
+. VÉRIFIER L'ÉCARTEMENT ENTRE LES MÂCHOIRES DE
+
+FREIN ET LE TAMBOUR
+(a) Déposer le tambour de frein.
+
+(Ib) Mesurer le disrnètre intérieur du tambour de frein et
+le diamètre extérieur des mâchoires de frein. Vérifier
+que la différence obtenue entre les deux diamètres cor-
+respond exactement à l'écartement spécifié
+mâchoires-tambour.
+
+Ecartement des mâchoires: 0,6 mm
+
+Vérifier les mécanismes du frein de stationnement si l'écar-
+tement est anormal.
+
+. REPOSER LE TAMBOUR DE FREIN ET LA ROUE ARRIÈRE
+
+. REMPLIR LE RÉSERVOIR DE LIQUIDE DE FREIN ET PUR-
+
+GER LE CIRCUIT DE FREINAGE
+{Se reporter à la page FR-7)
+
+. VÉRIFIER QU'AUCUNE FUITE DE LIQUIDE DE FREIN N'A
+
+LIEU
+

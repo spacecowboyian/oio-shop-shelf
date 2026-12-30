@@ -1,0 +1,67 @@
+CIRCUIT DE FREINAGE — Freins avant
+
+{d) Reposer et serrer les deux boulons d'assemblage ="
+couple prescrit.
+
+Couple de serrage: 255 cm.kg (25 N:m)
+REPOSER LA ROUE AVANT
+
+VÉRIFIER QUE LE NIVEAU DU LIQUIDE DE FREIN SE S
+À LA HAUTEUR DU TRAIT ‘’MAX‘
+
+DÉPOSE DU CYLINDRE RÉCEPTEUR DE ROUE
+{Se reporter à la page FR-26)
+
+DÉPOSER LE CYLINDRE RÉCEPTEUR DE ROUE
+
+(8) Déposer le boulon de raccord et débrancher la co
+duite flexible de frein, Se munir d'un récipient appro
+prié pour récupérer le liquide de frein.
+
+(b) Retirer les deux boulons d'assemblage du cylindres
+récepteur et déposer le cylindre récepteur de roue:
+
+DÉMONTAGE DU CYLINDRE RÉCEPTEUR DE ROUE
+(Se reporter à la page FR-26)
+
+1. DÉPOSER LES ÉLÉMENTS SUIVANTS:
+
+ve)
+
++ Les deux manchons coulissants de cylindre
+
++ Les quatre bagues pare-poussière
+* Les deux colliers de fixation
+RETIRER L'ANNEAU D'ASSEMBLAGE DE LA BAGUE DE.
+
+PROTECTION DE CYLINDRE ET LA BAGUE DE PRO.
+BAL 260 Ah DEEE TECTION
+
+SORTIR LE PISTON DU CYLINDRE RÉCEPTEUR DE ROUE
+
+(a) Disposer un morceau de chiffon ou un élément équi-
+valent entre le piston et le cylindre.
+
+{b} Appliquer de l'air comprimé pour chasser le piston du
+cylindre.
+
+AVERTISSEMENT: Ne pas mettre les doigts devant le pis-
+ton lors de son éjection à l'air comprimé.
+
+LA DÉPOSER LE JOINT D'ÉTANCHÉITÉ DE PISTON DU CYLIN:
+DRE RÉCEPTEUR DE ROUE
+
+INSPECTION ET RÉPARATION DES PIÈCES CONS-
+TITUTIVES DES FREINS AVANT
+
+1. MESURER L'ÉPAISSEUR DES GARNITURES DE PLAQUET-
+TES DE FREIN
+
+Epaisseur nominale: 10,0 mm
+Epaisseur minimum: 1,0 mm
+
+Remplacer les plaquettes de frain quand l'épaisseur est infé-
+rieure à la limite minimum (quand la fente de 1,0 mm n'est
+plus visible) ou si des signes évidents d'usure irrégulière
+sont relevés.
+

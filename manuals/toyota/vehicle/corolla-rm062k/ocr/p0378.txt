@@ -1,0 +1,72 @@
+EC-68 CIRCUITS ÉLECTRIQUES DE LA CARROSSERIE — Chauffage
+
+5
+[o
+
+70°C: En fonction
+Continuité
+
+A
+ARE
+
+()
+
+FR 470C: Autepos
+Aucune continuité neraos
+
+2. VÉRIFIER LA SOUPAPE DE COMMUTATION
+
+C
+If
+AB
+&
+000000
+AC 1244
+€ _
+=
+Î 8
+A
+(3 æe
+
+000000
+
+Système de ralenti accéléré de
+chauffage
+
+{Uniquement pour le moteur de série 1C)
+
+VÉRIFICATION SUR LE VÉHICULE
+
+Vérifier que le régime du moteur augmente quand le
+mostat d'éau et ls commande de soufflerie sont en fo:
+
+Régime de ralenti accéléré nominal: 850 — 950 tr L
+
+Vérification de dispositif
+
+1... VÉRIFIER LE THERMOSTAT D'EAU
+
+Dès que ls température de l'eau environne 77°C, la can
+nuité est interrompue. Vérifier que la continuité est à
+veau établie quand la température de l'eau des
+en-dessous de 70°C.
+
+Remplacer le thermostat quand la continuité n'est pas
+forme aux spécifications.
+
+DÉPRESSION
+(a) Appliquer la tension de la batterie entre les bo
+
+{b)  Soauffler dans le conduit ‘’A'' et vérifier que l'air
+normalement du conduit ‘‘B’' mais ne sort pas du
+tre ‘C7.
+
+{c) Débrancher les câbles de la batterie des bornes.
+
+(b} Souffler dans le conduit "A!" et vérifier que l'air sort
+normalement du filtre ‘’C'" mais ne sort pas du con”
+duit ""B°".
+
+Remplacer la soupape de commutation de dépression si les
+résultats ne Sont pas conformes aux spécifications.
+

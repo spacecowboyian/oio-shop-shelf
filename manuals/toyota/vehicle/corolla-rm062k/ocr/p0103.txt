@@ -1,0 +1,53 @@
+8m-84 ENSEMBLE BOITE DE VITESSES MANUELLE ET PONT AVANT — Différentiel (Boîtes de
+
+vitesses C140 et C150)
+
+REMPLACEMENT DES PIÈCES CONSTITUTIVES
+DU DIFFÉRENTIEL
+{Se reporter à ls page BM-5)
+
+É
+
+REMPLACEMENT DE ROULEMENT LATÉRAL
+
+(a) Monter l'outil spécial SST sous le roulement et sur les
+évidements du pignon d'entraînement de l'indicateur
+de vitesse.
+
+Extraire le roulement du carter.
+
+SST 09502-10012
+
+(b})  Emmancher un roulement latéral neuf sur le carter de
+différentiel à l'aide de l’outil spécial SST et d'une
+presse:
+
+SST 09350-32013 (09351-32090, 09351-32120)
+
+REMPLACEMENT DE LA COURONNE
+(8) Déposer les six boulons.
+
+{b) A l'aide d'un maillet en cuivre, frapper la couronne de
+façon à la séparer du carter.
+
+{c) Nettoyer soigneusernent le surface de contact du car-
+ter de différentiel.
+
+(d}  Réchauffer la couronne pour la porter jusqu'à une tem-
+pérature d'environ 100°C dans un bain d'huile.
+
+MESURES DE PRÉCAUTION: La température de la cou-
+ronne ne doit pas dépasser 110°C.
+
+(8e) Nettoyer soigneusement la surface de contact de la
+Gouronne à l'aide d'un solvant de dégraissage.
+
+{f)  Reposer au plus vite la couronne sur le carter de dif-
+férentiel.
+
+(g}  Reposer les boulons d'assemblage neufs.
+Serrer uniformément et progressivement les boulons
+d'assemblage au couple de serrage prescrit,
+
+Couple de serrage: 1.260 cm.kg [124 N:m)
+

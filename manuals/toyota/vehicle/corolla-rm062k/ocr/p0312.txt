@@ -1,0 +1,83 @@
+EC-2 CIRCUITS ÉLECTRIQUES DE LA CARROSSERIE — Informations Générales
+Exemple: INFORMATIONS GÉNÉRALES
+CODE DE COULEUR DE CÂBLAGE
+R € _8
+
+Î
+Rouge
+
+Rouge Ver
+011253
+(——
+(11213) PF3/[211
+ss) ET)
+Femelle Mäle
+
+HECS:12
+
+NE0833
+
+La couleur des fils est indiquée à l'aide d’un code alpha
+bétique.
+
+B = Noir L = Bjeu clair R = Rouge
+
+BR = Brun LG = Vert clair V = Violet
+
+G = Vert  O = Grange W = Blanc
+
+GR = Gris P = Rose Y = Jaune
+La première lettre indique la couleur de base du fil tandtæ
+que la seconde, la couleur de la rayure.
+
+BLOC RACCORD DE CÂBLAGE
+
+1. NUMÉRO DE BROCHE DE BLOC RACCORD DE CÂBLAGE
+FEMELLE
+
+Les chiffres apparaissent dens l'ordre suivant:
+gauche à inférieur droit.
+
+2. NUMÉRO DE BROCHE DE BLOC RACCORD DE CÂBLAGE
+
+MÂLE
+
+Les chiffres apparaissent dans l'ordre suivant:
+droit à inférieur gauche.
+
+supérieu
+
+supérieur
+
+3.  DIFFFÉRENCE ENTRE LES BLOCS RACCORD DE CÂBLAGE
+
+MÂLE ET FEMELLE
+
+La différence entre les blocs raccord de câblage mâle 2
+
+fernelle réside dans la forme de leurs broches incorporées
+
+fa) Tous les blocs raccord de câblage sont représentés
+de leur face ouverte, ergot de verrouillage placé en
+heut.
+
+{b) La séparation des blocs raccord de câblage s'effecs
+tue en saisissant les deux blocs et non pas les fils,
+
+N.B.: Avant d'effectuer réellement un débranchement, 8
+
+convient de s'assurer de quel type de bloc raccord dé
+
+câblage il s'agit.
+
+Tirer vérs le haut
+
+Ÿ LS
+S,
+Nr Appuyer à PER Appuyer
+Q
+
+Tirer vers le haut
+
+LAPS
+

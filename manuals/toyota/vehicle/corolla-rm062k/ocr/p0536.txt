@@ -1,0 +1,76 @@
+CIRCUIT DE CLIMATISATION — Bloc de refroidissement CL-23
+
+Evaporateur
+
+VÉRIFICATION DE L'ÉVAPORATEUR
+
+1. VÉRIFIER LE DEGRÉ D'ENDOMMAGEMENT ET D‘OBS-
+TRUCTION DES AILETTES D'ÉVAPORATEUR
+Les nettoyer à l'air comprimé si elles sont encrassées.
+MESURE DE PRÉCAUTION: Ne jamais nettoyer les ailet-
+tes de l'évaporateur en projetant de l'eau dessus.
+
+2. VÉRIFIER SI LES RACCORDS SONT FISSURÉS OÙ
+ENTAILLÉS
+Au besoin, effectuer les réparations nécessaires.
+
+REMONTAGE DU BLOC DE REFROIDISSEMENT
+
+REPOSER LES ORGANES CONSTITUTIFS SUR L'ÉVAPO-
+RATEUR
+(a)  Rebrancher la soupape de détente au raccord d'arri-
+vée sur l'évaporateur, Serrer l'écrou au couple prescrit,
+Couple de serrage: 230 cm.kg (23 N:m)
+NB: Vérifier que les joints toriques sont bien en place
+sur le raccord de canalisation.
+{b) Reposer le support sur la canalisation d'aspiration avec
+AC\178 la canalisation thermostatique.
+(c) Rebrancherla canalisation de liquide au raccord de sor-
+tie de la soupape de détente. Serrer l'écrou au cou-
+
+ple prescrit.
+Couple de serrage: 140 cm.kg (14 N-m)
+= 4 Soupape de (d) Reposer le demi-carénage inférieur sur l'évaporateur.
+détente (e) Reposer la thermistance sur l'évaporateur.,
+
+{f)  Reposer le dami-carénage supérieur,
+
+(g) Reposer les cinq vis de fixation.
+
+(h} Reposer les trois agrafes de fixation.
+
+{i)  Reposer le faisceau de fils électriques.
+(j}  Rebrancher les blocs raccord de câblage.
+
+x] REPOSE DU BLOC DE REFROIDISSEMENT
+
+1. REPOSER LE BLOC DE REFROIDISSEMENT
+Remonter le bloc de refroidissement 4 l'aide des trois écrous
+et des quatre boulons de fixation.
+
+2. REBRANCHER LES BLOCS RACCORD DE CÂBLAGE
+3. REPOSER LA BOÎTE À GANTS ET LE RENFORT
+
++. REPOSER LES RONDELLES ISOLANTES SUR LES RAC-
+CORDS DE SORTIE ET D'ARRIVÉE
+
+5. REBRANCHER LA CANALISATION DE LIQUIDE AU RAC-
+CORD D'ARRIVÉE DU BLOC DE REFROIDISSEMENT
+Serrer l'écrou au couple prescrit.
+
+Couple de serrage: 140 cm.kg (14 N-m)
+
+Done 6. REBRANCHER LA CONDUITE FLEXIBLE D'ASPIRATION AU
+
+ndelle isolante RACCORD DE SORTIE DU BLOC DE REFROIDISSEMENT
+\ / EL = Serrer l'écrou au couple prescrit.
+TL Couple de serrage: 330 cm.kg (32 N:m)
+26 AU À 7. Si L'ÉVAPORATEUR À ÊTÉ REMPLACÉ, VERSER DE
+Conduite lexible RS EN D, L'HUILE DE COMPRESSEUR DANS LE COMPRESSEUR
+«d'aspiration > ite exit
+Sens Conduite llexible. lg. REBRANCHER LE CÂBLE NÉGATIF À LA BATTERIE
+#4 A 11 NS 9. FAIRE LE VIDE, CHARGER ET FAIRE UN ESSAI DE FONC-
+Acrax TIONNEMENT DU CIRCUIT DE RÉFRIGÉRATION
+
+{Se reporter à la page CL-15.)
+

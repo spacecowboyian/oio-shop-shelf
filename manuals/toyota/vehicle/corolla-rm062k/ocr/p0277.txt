@@ -1,0 +1,44 @@
+DIRECTION — Direction assistée (Pompe de direction assistée)
+
+=
+
+œ NO
+Air comprimé CEA
+Repère
+d'alignament
+Repère
+d'alignement
+
+8A0555
+
+{b) Vérifier si la soupape régulstrice de débit fuit.
+
+Obturer l'un des trous et appliquer de l'air comprit
+14 à 5 kg/orn*? (392 à 490 kPa)] par l'autre trou
+vérifier que l'air ne s'échappe pas par l'orifice &
+extrémité.
+
+Au besoin, remplacer la soupape possédant la même:
+tre que celle gravée sur le logement avant.
+
+Marque gravée: A, B, C. D, EouF
+
+VÉRIFIER L'ÉTAT DU RESSORT DE LA SOUPAPE RÉ
+LATRICE DE DÉBIT
+
+Mesurer la longueur du ressort sans charge à l'aide d'
+règle graduée.
+
+Longueur libre du ressort: 36 — 38 mm
+
+Remplacer le ressort si sa longueur ne se situe pas dane!
+les limites prescrites.
+
+AU BESOIN, REMPLACER LE JOINT D'ÉTANCHÉITÉ.
+D'HUILE
+
+(a) Faire levier sur le joint d'étanchéité d'huile et le dépo-
+ser à l'aide d'un tournevis.
+
+{b}  Emmancher un joint d'étanchéité d'huile neuf à l'aide
+d'une clé à tube ét d'un marteau.

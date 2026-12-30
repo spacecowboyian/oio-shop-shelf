@@ -1,0 +1,49 @@
+EC-42 CIRCUITS ÉLECTRIQUES DE LA CARROSSERIE — Combiné de bord
+
+Except. Coupé: conduite à gauche (GT:-i)
+
+Bloc raccortt Bloc raccord Bioc raccord Bloc raccord
+de câblage A" de câblage ‘’B'" de câblage ‘"C‘" de câblage ‘D
+10876 8 432 Gr rl 876 6 . mi SX
+à 0000
+a 209
+ui (e]
+aëis
+Cteur de Ghsess No Sur bloc raccord de câblage
+LS,
+PAT) —0 85 2 | ECU de TCCs
+3 | Fusible ENGINE
+Fran] B4 4 | Borne 1 de contacteur de rappel de nivoau de liquide de
+Econodrive À frein et contacteur de frein de stationnement
+Dénernbueur. d de 6 | Contacteur de plafonnier sur porte
+unotte arr . NE
+D5 OO ere de fe dot 6 Jauge âmertrice de pression d'huile
+c7 route A 9 | Fusiblg DOME
+S Vorant de chpnotant mia 10 | Fusible CIG
+L29— Vorant de Eotant 1 | Fusible CHARGE
+cs O—1 Voyant de proces | 4 | Contrôleur Ecanodrive de contacteur de dépression
+b3 0— anubrouillard arrière | 6 | Mosse
+Voyant dé décharge 8 7 | Borne 3 de sonde émettrice de niveau d'essunce
+AS O wo 841 8 | Masse
+A 9 | Some 2 de sonde émettrice du niveau d'essence
+£ à
+810 0—| noms $ —0 C2 10 | Fusible GAUGE
+HE © B-17 1 M
+Thermomètre ENT) Ga 2 | Allumèur ou IA
+O p41 Les 6 | Borne 28 de commande combinée
+Voyant de niveau 7 | Borne 23 de commande combinée
+d'hssencs $ —0 89 8 | Bome 25 de commande comtinée
+V de fréi 3
+Vase O 44 1 “
+du moteur A2 2 | Sonde émettrice de thermomätre d'eau
+de ue Ouverture 3 | Some 10 de contacteur de projecteurs antibrouillard arrière
+M O AS 5 | Borne 10 de contacteur de désembueur de lunette arrière
+69 Voyant d'éctarage 0 D:6 D 6 | Masse {sans rhéostat de réglage d'éclairage)
+1 ‘éthai
+a Mie Médnié Borne 1 de rhéostat de réglage d'éclairage
+Re 1 favec un rhévstat de réglage d'éclairage)
+moe er 9 | Fusible TAIL
+212) 12 | Unit dé régulation de vitesse
+Eye de tsession d'hüllé Ô A6
+pET2e8
+

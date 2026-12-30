@@ -1,0 +1,30 @@
+CIRCUIT DE FREINAGE — Compensateur asservi à la charge FR-47
+
+COMPENSATEUR ASSERVI À LA
+CHARGE
+
+PIÈCES CONSTITUTIVES
+
+[280251 | on
+
+VÉRIFICATION ET RÉGLAGE DE LA PRESSION DU
+LIQUIDE DE FREIN
+
+1. RÉGLER LA CHARGE SUR L'ESSIEU ARRIÈRE
+(a) Vérifier que le véhicule est bien déchargé.
+
+(b) Placer une charge de 100 kg (980 N) juste au-dessus
+de l’essieu arrière.
+
+Charge sur essieu arrière: 100 kg (980 N})
+
+Bm1558
+
+INSTALLER LE MANOMÈTRE (OUTIL SPÉCIAL SST) SUR
+LE COMPENSATEUR ASSERVI À LA CHARGE ET PURGER
+LE CIRCUIT DE FREINAGE
+
+SST 08709-29017
+
+m1550
+

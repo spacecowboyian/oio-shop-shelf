@@ -1,0 +1,80 @@
+EC-16 CIRCUITS ÉLECTRIQUES DE LA CARROSSERIE — Dispositifs d'éclairage
+
+Niias d'éclabege toux de
+Outecruidamernt Mu À
+
+Müiacteus (paoctiei
+
+7 2
+a mn 4
+Réthig d'iri 1 Cite “
+E Er TT. y ml] x À NS
+5 2 1 _— LAN
+fl 3 4}{a Croisembnc dia Ca)
+5 è 2 u 3 Dress de ones
+3 ë - 3 ; 3 Fatüoe do 2 _e
+FE fl Commande de Ps Salaasalt
+: Diajetaurn
+È j à D 10axE Xi 3 (D
+HE + É T7 ?
+Es
+3 Blu d'éclirage (tue Ü
+9 COTON ENT ENT] » d
+E L 8
+1
+si Dm —<
+T dé |e
+£
+
+* Le courant va de la batterie à la borne 10 du relais d'inverseur feux de route-croisement. .
++ La tension de la batterie est appliquée à la borne 4 du relais d'inverseur feux de route-croisement.
+Des exernples de fonctionnement de la commande sont indiqués ci-après.
+
+1. CONTACTEUR D'ALLUMAGE EN POSITION ‘’ON'‘ ET COMMANDE D'ÉCLAIRAGE EN POSITION "’TAIL
+Dès que les commandes sont placées sur les positions indiquées, le courant va de la batterie à la borrs
+2 de sorte qu'une continuité est établie entre la borne 8 du relais d'éclairage feux de route-croisemef
+et la masse de la carrosserie et entre la borne 3 du relais de commande de feux de position arrière €
+la masse de la carrosserie.
++ Cecil fait que le relais de commande de feux de position arrière est mis en fonction de sorte que
+
+feux de position arrière s’allument.
+° Ceci fait également qu'étant donné qu'une continuité est établie entre la borne 11 du relais d'écle
+
+rage feux de route-croisement et la masse de la carrosserie, le relais de commandé de projecte rs
+est mis en fonction.
+
+Ensuite, le courant suit le circuit suivant: borne 3 du relais de commande de projecteurs — borne
+4 du relais — borne 4 du relais d’inverseur feux de route-croisement — borne 1 du relais -+ projee
+teur droit (croisement) — projecteur gauche {éroisement) — borne 4 du relais H'éciaege feux
+route-croisement No. 1 — borne 2 du relais — et masse de la Carrosserie, de sorte que les projee*
+teurs s'allument en faux de croisement.
+
+COMMANDE D'ÉCLAIRAGE EN POSITION ‘’HEAD' |
+Dès que la commande d'éclairage est placée sur la position indiquée, une continuité est établie entr
+la borne 3 du relais d'éclairage feux de route-croisement et la masse de le carrosserie. Par ailleurs, comm
+Une continuité est établie an permanence entre la borne 11 et la masse de la carrosserie, et entre |&
+borne 7 et la masse de la carrosserie du relais d'éclairage feux de route-croisement, le relais de com
+mande de projecteurs, le relais d'éclairage feux de roùte-croisement No. 1 et lé relais d'éclairage feux
+de route-croisement No. 2 sont mis en fonction.
+
+Ceci fait que le courant circule de la batterie en parallèle côté feux de croisement des projecteurs pour
+que ceux-ci s'allument normalement.
+
+NB: Quand l'inverseur feux de route-croisement est placé en position ‘’HIGH!', une continuité est
+établie entre la borne 5 du relais d'éclairage feux de route-croisement et la masse de la carrosseries
+D'autre part, étant donné qu'une continuité est établie entre la borne 13 du relais d'éclairage feux de
+route-croisement et la masse de la carrosserie, le relais d'inverseur feux de route-croisement entre en
+fonction. Ceci fait que les projecteurs ‘sont réglés en position de feux de route.
+
+INVERSEUR FEUX DE ROUTE-CROISEMENT EN POSITION ‘’FLASH'”
+
+Dès que la commande est placée sur la position indiquée, une continuité est établie entre la borne 5
+et la masse de la carrosserie et entre la borne 9 et la masse de la carrosserie du relais d'éclairage feux
+de route-croisement. Par ailleurs, Une continuité est également établie entre la borne 7 et la masse de
+la carrosserie et entre la borne 11 et la masse de la carrosserie et entre la borne 13 du relais d'éclairage
+feux de route-croisement et la masse de la carrosserie de sorte que les projecteurs clignotent.
+CONTACTEUR D'ALLUMAGE EN POSITION ‘’LOCK'' OU ‘ACC’
+
+Les dispositifs d'éclairage s'allument en fonction de la position de ls commande d'éclairage ou de l'inver-
+seur feux de route-croisement.
+

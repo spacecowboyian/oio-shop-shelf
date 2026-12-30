@@ -1,0 +1,51 @@
+DIRECTION — Direction assistée (Boîtier de direction)
+
+DR-61
+
+25616
+
+Repères d'alignement
+
+sao417
+
+_
+ha
+
+Longueur de
+
+R2258
+
+16.
+
+17.
+
+(b) Reposer les soufflets de protection.
+NB: Veiller à ne pas endommager ni froisser les soufflets.
+{c) Remonter les colliers.
+
+(td)  Reposer les attaches en orientant leur extrémité vers
+l'extérieur.
+
+REPOSER LES BARRES D'ACCOUPLEMENT
+
+(a)  Visser les contre-écrous et les barres d'accouplement
+sur les embouts de crémaillère jusqu'à faire coïncider
+les repères d’alignement préalablement tracés.
+
+{(b) Bloquer lës contre-écrous au couple prescrit après
+avoir réglé le pincement des roues avant.
+
+Couple de serrage: 570 cm.kg (56 N-m)
+
+REPOSER LES CONDUITES FLEXIBLES DE BRAQUAGE
+DROIT ET GAUCHE
+
+Reposer et serrer les conduites flexibles au couple pres-
+crit à l'aide de l'outil spécial SST.
+
+SST 09633-00020
+Couple de serrage: 200 cm.kg (20 N:m)
+
+NB. Se servir d'une clé dynamométrique dont la longueur
+de pivotement est de 30 cm.
+

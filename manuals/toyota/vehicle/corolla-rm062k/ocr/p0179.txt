@@ -1,0 +1,68 @@
+SUSPENSION ET ESsiEu — Moyeu d'essieu arrière et arbre
+
+(Type rigide à ressort à lames) SE-43
+
+(TYPE RIGIDE À RESSORT À LAMES)
+MOYEU D'ESSIEU ARRIÈRE ET ARBRE
+PIÈCES CONSTITUTIVES
+
+Flateau d'appui
+
+Joint d'étanchéité d'huile
+Roulement intérieur
+
+: Couple de serrage indiqué
+Pièce non-réutilsable
+
+Tambour de frein
+Roulement extérieur
+Contre-écrou
+
+d'y © Goupille fendue
+
+Chapesu de contre-écrou + C Chapeau
+SA0020
+
+HAU447 HAO4E2
+
+BADO21
+
+K@302 K494)
+
+DÉMONTAGE DE MOYEU D’ESSIEU ARRIÈRE
+ET TAMBOUR
+1.  DÉPOSER LE MOYEU D'ESSIEU ARRIÈRE ET LE TAMBOUR
+
+{al Déposer le chapeau, la goupille fendue, le contre-écrou
+et l'écrou.
+
+{b) Déposer le moyeu d'essieu avec le roulement exté-
+rieur et la bague de butée.
+
+2. DÉPOSER LE ROULEMENT INTÉRIEUR ET LE JOINT
+D'ÉTANCHÉITÉ D'HUILE
+
+(a) Déposer le joint d'étanchéité d'huile en faisant levier
+dessus avec un tournevis.
+{b) Séparer le roulement intérieur du disque.
+
+VÉRIFICATION ET REMISE EN ÉTAT DU MOYEU
+D'ESSIEU ARRIÈRE
+
+VÉRIFICATION DE ROULEMENT
+Nettoyer les roulements et les Cages extérieures et véri-
+fier leur usure et leur degré d'endommagement.
+REMPLACEMENT DE CAGE EXTÉRIEURE
+
+{ai Déposer la cage extérieure de roulernent à l'aide d'un
+mandrin en laiton et d'un marteau.
+
+Emmancher délicatement ls cage de roulement en se
+servant de l'outil spécial SST,
+
+{b}
+
+SST 09608-30022
+Roulement intérieur (09550-00050, 09608-05010)
+Roulement extérieur (09608-05040, 09608-05010)
+

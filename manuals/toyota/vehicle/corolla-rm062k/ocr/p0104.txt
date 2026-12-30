@@ -1,0 +1,41 @@
+ENSEMBLE BOITE DE VITESSES MANUELLE ET PONT AVANT — Différentiel (Boites de
+
+vitesses C 140 et C150) BM-85
+
+MrocSo MTo0Ns
+
+RÉGLAGE DU JEU RÉACTIF DE DENTURE
+{Se reporter à la page BM-5)
+
+1. VÉRIFIER LE JEU RÉACTIF DE DENTURE DE PIGNON
+PLANETAIRE
+
+Mesurer le jeu réactif de denture d'un pignon planétaire tout
+en repoussant un des pignons vers le carter,
+
+Jeu réactif de denture nominal: 0,05 — 0,20 mm
+Remonter une bague de butée d'épaisseur appropriée sur
+les pignons planétaires quand le jeu réactif de denture ne
+se situe pas dans les limites spécifiées.
+
+2. DÉMONTER LE CARTER DE DIFFÉRENTIEL
+
+(a) Chasser la goupille d'arrêt de l'axe de pignon en
+procédant du côté où la couronne est installée.
+
+{b) Extraire l'axe de pignon du carter.
+
+(co) Extraire les deux pignons satellites et les deux pignons
+planétaires avec les quatre bagues de butée du carter.
+
+3. REMONTAGE DU CARTER DE DIFFÉRENTIEL
+
+{a) Reposer les bagues de butée qui ont été déposées sur
+les pignons planétaires.
+
+{b) Reposer les pignons planétaires avec leurs bagues de
+butée, les bagues de butée de pignons satellites et les
+pignons satellites.
+
+{c) Reposer l'axe des pignons satellites.
+

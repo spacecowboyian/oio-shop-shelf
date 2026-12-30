@@ -1,0 +1,55 @@
+CIRCUITS ÉLECTRIQUES DE LA CARROSSERIE — Dispositifs d'éclairage EC-13
+LA
+’
+DISPOSITIFS D'ÉCLAIRAGE
+Dépannage
+Anomalles Cause possible Remèdes Page
+seul dispositif Lampe grillée Remplacer la lampe
+Peloirage:s'allume Doullie, til ou masse défoctuouse Effectuer les mparations nécessaires
+es projecteurs ne Destruction d'élément fusible Rempiaser l'élément tusibie EC-3
+ sias-m Destruotion du fusible HEAD Rémplioer fé fusible et vérifier s'il ya | EC-3
+court-circuit
+Relais de commande de projectours déloctueux Vérifier le soluis EC-23
+Commande d'éclattngn/invarsaur feux de route- Vérifier la commande EC-23
+croisement défectugux
+Rolais d'éclairage de conduite du jour défoctuoux Vérifier lo retais EC:25
+INorvége et Suëde)
+Relais d'invorseur feux de route-croisemont défoc- | Vérifier le rolais EC:27
+tueux funiquemont Royaume:Lini)
+Câblage où musse défoctuioume Efectuer los réparations nécassalres
+eux de routo ou Commande d'éciairageñinverseur faux de route Vérifier li commande EC-23
+entisseurs lumineux | croisernent détoctueux
+éronts Côblage défectueux Effectuer lès réparations nécessaires
+= faux de position Destruction d'élémaent fusible Rémplacor l'élément-fusible EC-3
+3 tre, les: feux de Lo fusible TAIL à sauté Remplacer le fusible et vérifier s'il y a EC-3
+Stationnement at Ün œviteliquit
+récinrage de plaque
+minéralogique ne Relais de cominande du feux dé nosition arrière Vérifier le relais EC-23
+S'hllument pes détactuuux
+Commande d'écliirage défoctueuse Véritiur la commande ÉC-23
+Relais do commande d'éclairigo de conduite de Vérifier lé relais EC-26
+jour défectueux
+Cablage ou masse défectueuse Efnutuer las réparations nécessaires
+Les fuux stop ne Lo funible-STOP 0 sauté Rémplater le fusitile et vérifier s'i y à EC:3
+nllument paf un court-circuit
+Contactour de foux stop défoctuelix Réparer ou remplacer ls contacteur
+Cäblage où masse déféctuoure ÉHoctuer les réparations nécessaires
+Lés foux stop restant Contoctour de feux stop défectueux Réparer où ramplacer lé contacteur
+Les clignotants ne Contacteur de chgnorents défecrseux Vériliér l& contacteur EC-23
+fonctionnent pas d'un
+&bl
+Eva: du véhicule Cäblage du musse défectueuse Effectuer ls réparations nécéssaires
+Les clignotants ne Le fusible TURN à sauté Remplacor lé fusible et vérifier #3} ÿ à EC:3
+lonclionnent pos un court-cirquit
+Contrale chanotante défectueuse Vérifier le controle clignotante EC-25
+Commande de clignétants défectueuse Véritiur la commande EC-23
+Câbluge où masse défoctueuse Etfoctuar los téparahons nécessaires
+Les loux de détressa Le fusible HAZ-HORN 0 sautè Remplacer le fusiblo et vérifier s'il y n EC-3
+‘ fonctionnent pag un court- circuit
+Centrale clignotanto défectueuse Vérifier la centrale clignotante EC-26
+Commande de faux do détresse déféctunuse Véritier lo commande EC-25
+
+Côblage où masse déféctueuse
+
+Effectuer les réparations nécessaires
+

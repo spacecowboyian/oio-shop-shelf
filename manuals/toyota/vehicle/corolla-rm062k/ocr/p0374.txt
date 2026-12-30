@@ -1,0 +1,96 @@
+EC-64 CIRCUITS ÉLECTRIQUES DE LA CARROSSERIE — Désembueur de lunette arrière
+
+Aucentre Ÿ
+
+(Coupure de fil de résistance)
+(8) Placer le contacteur d'allumage en position ONN
+
+(b) Basculer le contacteur de désembueur de turs
+arrière sur la position ON.
+
+{c) Mesurer la tension au centre de chaque fil de
+tance en procédant comme représenté sur |a fi@
+
+Tension Critère de jugemänt
+
+Environ 5 V Bon état
+
+upure de résists
+
+Environ 10 V ou O0 V Coupure de résistance
+
+Plusieurs
+Q volt volts
+
+FI de É
+résistance
+sectionné
+
+F
+
+BED: 2e
+
+Point de remise en état
+
+Fil de
+résistance
+sectionné
+
+Ruban de masquage
+
+0160
+
+NT CIEL
+
+N.B.: Sils tension relevée est de 10 V, c'est l'indiceæs
+la résistance est sectionnée entre son centre et l'exträm
+positive (+). Sile courant ne passe pas, c'est la pres
+que la résistance est sectionnée entre son centre EM
+masse.
+
+(Point de rupture de fil de résistance}
+
+(a) Appliquer la pointe de touche positive | +) du voltms
+tre contre la borne positive (+) du désembueur
+lunette arrière.
+
+{b) Appliquer la pointe de touche négative (—) du vos
+mètre enrobée de [a feuille d'étain contre le fil de rés
+tance au niveau de la borne positive (+114
+désembueur de lunette arrière et la déplacer!
+l'extrémité négative (—).
+
+{c) Le point de rupture du fil de résistance est identif
+au moment où l'aiguille du voltmètre oscille de zée
+à quelques volts.
+
+NB: Si le fil de résistance n'est pas sectionné, le vols
+mètre indiquera 0 V à l'extrémité positive {+} du fil résis
+tance, mais elle augmentera progressivement jusqu'aus
+environs de 12 volts au fur et à mesure que la pointe
+touche du voltmètre sera déplacée vers l'extrémité négæ”
+tive {—).
+
+REMISE EN ÉTAT DES FILS DE RÉSISTANCE SECTIONNÉS
+DU DÉSEMBUEUR DE LUNETTE ARRIÈRE
+
+(a) Nettoyer soigneusement l'extrémité du fil de résis”
+tance seclionné avec un dégraisseur perméttant ds
+retirer la graisse, le cire et le silicone.
+
+{(b) Coller un morceau de ruban de masquage de chaque
+côté et le long du fil de résistance sectionné à remet
+tre en état.
+
+(c) Rendre le produit de réparation parfaitement homo
+gène (pâte Dupont No. 4817),
+
+(Id) Appliquer une faible quantité du produit sur le partie
+secuonnée à l'aide d'un pinceau fin,
+
+(8e) Attendre quelques minutes avant de décoller le ruban
+de masquage.
+
+if) Attendre au moins 24 heures avant d'utiliser le désem-
+bueur de lunette arrière.
+

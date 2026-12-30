@@ -1,0 +1,399 @@
+slug: toyota-corolla-rm062k
+title: Toyota Corolla chassis and body repair manual — RM062K (May 1987, French)
+taxonomy:
+  make: toyota
+  category: vehicle
+  models:
+  - corolla
+  chassis:
+  - AE92
+printed_chassis:
+- EE90
+- EE97
+- AE92
+- CE90
+publication: RM062K
+source:
+  type: url
+  location: https://github.com/spacecowboyian/oio-shop-shelf/releases/download/manuals-corolla-rm062k/RM062K-searchable.pdf
+  pages: 625
+  sha256: 7c1fba57ec73db1c544d23edcff74ea06cfc90ec8964a528600c05b04337a120
+  original_scan_sha256: a19c8d3d1ae72f5ba3b9f9ea00364087180fedc6ae6bf73e47ac5ec5da1d4e38
+rights: Source manual © Toyota Motor Corporation. Redistribution rights unverified.
+ocr:
+  language: fra
+  force: false
+render:
+  dpi: 250
+  diagram_dpi: 300
+chapters:
+- file: 01-front-matter.md
+  title: Cover, foreword and contents
+  page_start: 1
+  page_end: 3
+- file: 02-introduction.md
+  title: Introduction
+  page_start: 4
+  page_end: 10
+  section_code: IN
+- file: 03-clutch.md
+  title: Clutch
+  page_start: 11
+  page_end: 19
+  section_code: EM
+- file: 04-manual-transaxle.md
+  title: Manual transaxle and front final drive
+  page_start: 20
+  page_end: 105
+  section_code: BM
+- file: 05-automatic-transaxle.md
+  title: Automatic transaxle and front final drive
+  page_start: 106
+  page_end: 135
+  section_code: BA
+- file: 06-suspension-and-axle.md
+  title: Suspension and axle
+  page_start: 136
+  page_end: 183
+  section_code: SE
+- file: 07-brakes.md
+  title: Braking system
+  page_start: 184
+  page_end: 233
+  section_code: FR
+- file: 08-steering.md
+  title: Steering
+  page_start: 234
+  page_end: 310
+  section_code: DR
+- file: 12-body-electrical.md
+  title: Body electrical system
+  page_start: 311
+  page_end: 403
+  section_code: EC
+- file: 13-body.md
+  title: Body
+  page_start: 404
+  page_end: 515
+  section_code: CA
+- file: 14-air-conditioning.md
+  title: Air conditioning (CL-1–16 and CL-19–32)
+  page_start: 516
+  page_end: 545
+  section_code: CL
+- file: 15-service-specifications.md
+  title: Service specifications
+  page_start: 546
+  page_end: 566
+  section_code: A
+- file: 16-standard-torques.md
+  title: Standard tightening torques
+  page_start: 567
+  page_end: 569
+  section_code: B
+- file: 17a-tools-and-materials.md
+  title: Special service tools and materials (C-1–3)
+  page_start: 570
+  page_end: 572
+  section_code: C
+- file: 14b-compressor.md
+  title: Air conditioning — compressor (CL-17–18, filed later in the scan)
+  page_start: 573
+  page_end: 574
+  section_code: CL
+- file: 17b-tools-and-materials.md
+  title: Special service tools and materials (C-4–13)
+  page_start: 575
+  page_end: 584
+  section_code: C
+- file: 18-wiring.md
+  title: Wiring diagrams and system index
+  page_start: 585
+  page_end: 625
+  section_code: D
+diagrams:
+- page: 9
+  file: diagrams/p0009.png
+  kind: chart
+  depth: gray
+  caption: Vehicle jacking and support points
+- page: 14
+  file: diagrams/p0014.png
+  kind: sequence
+  depth: gray
+  caption: Clutch master cylinder — components and removal
+- page: 16
+  file: diagrams/p0016.png
+  kind: sequence
+  depth: gray
+  caption: Clutch release cylinder
+- page: 17
+  file: diagrams/p0017.png
+  kind: sequence
+  depth: gray
+  caption: Clutch assembly — removal and disc inspection
+- page: 23
+  file: diagrams/p0023.png
+  kind: sequence
+  depth: gray
+  caption: Transaxle removal and installation — overview
+- page: 24
+  file: diagrams/p0024.png
+  kind: exploded
+  depth: gray
+  caption: C40, C50 and C52 — transaxle case and differential components
+- page: 25
+  file: diagrams/p0025.png
+  kind: exploded
+  depth: gray
+  caption: C40, C50 and C52 — selector shafts, detents and case covers
+- page: 26
+  file: diagrams/p0026.png
+  kind: exploded
+  depth: gray
+  caption: C40, C50 and C52 — input shaft, output shaft and reverse idler
+- page: 47
+  file: diagrams/p0047.png
+  kind: exploded
+  depth: gray
+  caption: C140 and C150 — transaxle case and differential components
+- page: 48
+  file: diagrams/p0048.png
+  kind: exploded
+  depth: gray
+  caption: C140 and C150 — case covers, levers and shift forks
+- page: 49
+  file: diagrams/p0049.png
+  kind: exploded
+  depth: gray
+  caption: C140 and C150 — shafts, gears and bearings
+- page: 73
+  file: diagrams/p0073.png
+  kind: exploded
+  depth: gray
+  caption: S50 transaxle — case and fifth gear components
+- page: 74
+  file: diagrams/p0074.png
+  kind: exploded
+  depth: gray
+  caption: S50 transaxle — shafts, shift forks and differential
+- page: 75
+  file: diagrams/p0075.png
+  kind: exploded
+  depth: gray
+  caption: S50 — output shaft and shift lever components
+- page: 150
+  file: diagrams/p0150.png
+  kind: exploded
+  depth: gray
+  caption: Front drive shafts — components (SE-14)
+- page: 500
+  file: diagrams/p0500.png
+  kind: exploded
+  depth: gray
+  caption: Seat belts — coupe and commercial with MacPherson rear suspension
+- page: 568
+  file: diagrams/p0568.png
+  kind: chart
+  depth: gray
+  caption: Bolt strength identification
+- page: 573
+  file: diagrams/p0573.png
+  kind: sequence
+  depth: gray
+  caption: Air conditioning — compressor removal (CL-17)
+- page: 587
+  file: diagrams/p0587.png
+  kind: wiring
+  depth: gray
+  caption: Power supply and starting
+- page: 588
+  file: diagrams/p0588.png
+  kind: wiring
+  depth: gray
+  caption: Starting continuation and electronic fuel injection
+- page: 589
+  file: diagrams/p0589.png
+  kind: wiring
+  depth: gray
+  caption: Electronic fuel injection
+- page: 590
+  file: diagrams/p0590.png
+  kind: wiring
+  depth: gray
+  caption: Electronic fuel injection — oxygen-sensor circuit continues onto PDF 591
+- page: 591
+  file: diagrams/p0591.png
+  kind: wiring
+  depth: gray
+  caption: Electronic fuel injection — 4A-GE with oxygen sensor
+- page: 592
+  file: diagrams/p0592.png
+  kind: wiring
+  depth: gray
+  caption: Charging and engine main relay
+- page: 593
+  file: diagrams/p0593.png
+  kind: wiring
+  depth: gray
+  caption: Charging continuation and ignition
+- page: 594
+  file: diagrams/p0594.png
+  kind: wiring
+  depth: gray
+  caption: Ignition — integrated and separate layouts
+- page: 595
+  file: diagrams/p0595.png
+  kind: wiring
+  depth: gray
+  caption: Ignition continuation and glow plugs
+- page: 596
+  file: diagrams/p0596.png
+  kind: wiring
+  depth: gray
+  caption: Glow plugs and fast idle
+- page: 597
+  file: diagrams/p0597.png
+  kind: wiring
+  depth: gray
+  caption: Emissions control without oxygen sensor; beginning of the next variant
+- page: 598
+  file: diagrams/p0598.png
+  kind: wiring
+  depth: gray
+  caption: Emissions control — 2E with oxygen sensor
+- page: 599
+  file: diagrams/p0599.png
+  kind: wiring
+  depth: gray
+  caption: 4A-F emissions control with oxygen sensor; radiator fan
+- page: 600
+  file: diagrams/p0600.png
+  kind: wiring
+  depth: gray
+  caption: Wiring sheet 3 — radiator fan and air conditioning
+- page: 601
+  file: diagrams/p0601.png
+  kind: wiring
+  depth: gray
+  caption: Air conditioning and heating — left-hand drive
+- page: 602
+  file: diagrams/p0602.png
+  kind: wiring
+  depth: gray
+  caption: Air conditioning and heating — right-hand-drive circuit, first part
+- page: 603
+  file: diagrams/p0603.png
+  kind: wiring
+  depth: gray
+  caption: Air conditioning and heating — right-hand drive
+- page: 604
+  file: diagrams/p0604.png
+  kind: wiring
+  depth: gray
+  caption: Instrument-cluster warning lights
+- page: 605
+  file: diagrams/p0605.png
+  kind: wiring
+  depth: gray
+  caption: Instrument cluster — gauges and senders
+- page: 606
+  file: diagrams/p0606.png
+  kind: wiring
+  depth: gray
+  caption: Instrument-cluster continuation and reversing lights
+- page: 607
+  file: diagrams/p0607.png
+  kind: wiring
+  depth: gray
+  caption: Rear window defogger and windshield wiper
+- page: 608
+  file: diagrams/p0608.png
+  kind: wiring
+  depth: gray
+  caption: Windshield and rear wipers and washers; headlight washers
+- page: 609
+  file: diagrams/p0609.png
+  kind: wiring
+  depth: gray
+  caption: Sunroof and beginning of power windows
+- page: 610
+  file: diagrams/p0610.png
+  kind: wiring
+  depth: gray
+  caption: Power windows
+- page: 611
+  file: diagrams/p0611.png
+  kind: wiring
+  depth: gray
+  caption: Door locks
+- page: 612
+  file: diagrams/p0612.png
+  kind: wiring
+  depth: gray
+  caption: Tail, parking and license-plate lights
+- page: 613
+  file: diagrams/p0613.png
+  kind: wiring
+  depth: gray
+  caption: Tail lights and illumination
+- page: 614
+  file: diagrams/p0614.png
+  kind: wiring
+  depth: gray
+  caption: Instrument illumination and lighting switch
+- page: 615
+  file: diagrams/p0615.png
+  kind: wiring
+  depth: gray
+  caption: Headlights; beginning of market-specific headlight wiring
+- page: 616
+  file: diagrams/p0616.png
+  kind: wiring
+  depth: gray
+  caption: Headlights — West Germany, Norway, Sweden and Finland
+- page: 617
+  file: diagrams/p0617.png
+  kind: wiring
+  depth: gray
+  caption: Headlights — United Kingdom
+- page: 618
+  file: diagrams/p0618.png
+  kind: wiring
+  depth: gray
+  caption: Retractable headlights
+- page: 619
+  file: diagrams/p0619.png
+  kind: wiring
+  depth: gray
+  caption: Retractable-headlamp continuation; turn signals and hazards
+- page: 620
+  file: diagrams/p0620.png
+  kind: wiring
+  depth: gray
+  caption: Horn and brake lights
+- page: 621
+  file: diagrams/p0621.png
+  kind: wiring
+  depth: gray
+  caption: Brake lights, rear fog lights and seat heaters
+- page: 622
+  file: diagrams/p0622.png
+  kind: wiring
+  depth: gray
+  caption: Cigarette lighter, clock and seat-belt warning
+- page: 623
+  file: diagrams/p0623.png
+  kind: wiring
+  depth: gray
+  caption: Seat-belt warning continuation and interior lamps
+- page: 624
+  file: diagrams/p0624.png
+  kind: wiring
+  depth: gray
+  caption: Radio and stereo cassette player; beginning of heated power mirrors
+- page: 625
+  file: diagrams/p0625.png
+  kind: wiring
+  depth: gray
+  caption: Heated power mirrors — sheet 8, columns 5 and 6

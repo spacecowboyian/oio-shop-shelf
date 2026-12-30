@@ -1,0 +1,26 @@
+CIRCUITS ÉLECTRIQUES DE LA CARROSSERIE — Montre de bord EC-93
+
+Modèle analogique MONTRE DE BORD
+
+Dépannage
+ACC eh Aro La Comme représenté sur l'illustration, les circuits et le rac-
+cordemenit y sont indiqués. Vérifier chaque borne comme
+Soürce d'éiméritation opération de dépannage,
+B (de commande de systémel
+Boms Conditions de vérifications méttés
+iLL Source d'alimentation
+ld'éclairage} 4 B En permanence
+3 ACC Plocer le contacteur d'allumage mur ON perds
+Ë Masse 2 | LL | Régler la commande d'éctoirège sur marche
+1 E En permianbnce Continuité
+
+Tolérance d'avance ou de retard: + 1,5 seconde par jour
+
+Bloc raccord
+de câblage
+côté moritre
+de bord
+
+DE 1847
+Ma2
+

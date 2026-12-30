@@ -1,0 +1,67 @@
+CIRCUIT DE FREINAGE — Compensateur asservi à la charge
+
+NRI748
+
+3.
+
+AUGMENTER LA PRESSION SUR LES FREINS AVANT
+JUSQU'À 80 kg/crn? (7.845 kPa) ET VÉRIFIER LA PRES-
+SION SUR LES FREINS ARRIÈRE
+
+Pression sur les freins arrière:
+
++10 +380
+45,4 2 kg/om* (4.452 7 294 kPa)
+N.6.: Ne pas appuyer deux fois sur la pédale de frein, nm
+la relächer lors de la mise à la pression spécifiée. Interprés
+ter la valeur de pression sur les freins arrière indiquée pen
+dant deux secondes après avoir équilibré la pression d&
+liquide de frein.
+
+AUGMENTER LA PRESSION SUR LES FREINS AVANT
+JUSQU'À 100 kg/cm? (9.807 kPa) ET VÉRIFIER LA PRES-
+SION SUR LES FREINS ARRIÈRE
+
+Pression sur les freins arrière:
+
+52,7 * 1° kg/em* (5.168 53e kPa)
+
+Ajuster la pression du liquide de frein si la pression spéct
+fiée n'est pas obtenue sur les freins arrière.
+
+AU BESOIN, AJUSTER LA PRESSION DU LIQUIDE DE
+FREIN
+
+(a)  Ajuster la pression du liquide de frein en modifiant la
+longueur du ressort.
+
+Pression basse — raccourcir A
+Haute pression — allonger À
+
+Réglage initial de longueur: 124,4 mm
+
+NB: Un changement de longueur de ressort de 1 mm fait
+varier la pression du liquide d'environ 1,0 kg/em? (98
+kPa).
+
+{b) Serrer les écrous au couple prescrit.
+
+Couple de serrage: 260 cm.kg (25 N-m)
+
+Si la pression ne peut être ajustée correctement, remple-
+cer le compenseteur.
+
+DÉPOSE DU COMPENSATEUR ASSERVI À
+LA CHARGE
+
+{Se reporter à la page FR-47)
+
+1.
+
+DÉSACCOUPLER LES CONDUITES FLEXIBLES DE FREIN
+
+Débrancher les canalisations de frein pour les séparer du
+corps de compensateur à l'aide de l'outil spécial SST.
+
+SST 09751-36011
+

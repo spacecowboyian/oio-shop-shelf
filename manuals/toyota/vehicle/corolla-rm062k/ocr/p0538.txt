@@ -1,0 +1,113 @@
+CIRCUIT DE CLIMATISATION — Contacteur de climatiseur,
+
+CL-25
+
+Moteur de vantilateur de condenseur
+
+e climatiseur” ÎT)
+
+Panneau central
+PL 0
+
+Contacteur d
+LL #4
+
+AC1327
+
+ACOSJ7!
+
+IModéte sans chauftage|
+Refroid,
+Aurôt maxi, 3kn
+ps
+
+‘
+'
+N
+
+3 ;
+E2k94 !
+E É
+8 H
+21 kf !
+0 L
+
+Arrêt Rofroid.
+
+max},
+Position du réglage
+CCRET
+
+OT
+
+3
+&
+=
+G
+
+Bloc raccord de
+câblage 2 broches Ventilateur
+
+de condensuur ACtY20
+
+CONTACTEUR DE CLIMATISEUR
+
+1.  DÉPOSER LE CONTACTEUR DE CLIMATISEUR
+(a) Débrancher le câble négatif de la batterie.
+{b) Déposer le panneau central,
+{c) Déposer le contacteur de climatiseur.
+2. VÉRIFIER LA CONTINUITÉ DU CONTACTEUR DE CLIMA-
+TISEUR
+Vérifier la continuité entre chaque borne.
+(Modèle avec chauffage: avec une commande ECONO)
+
+Borne
+
+; 5 6 3 2 L 4
+Pouition du contacteur
+
+OFF
+ECONO © ©—$-0
+AIC O0 ——0
+
+(Modèle avec chauffage: sans commande ECONO)
+
+Borne
+
+5 6 2 1 4
+Position du contacteur
+OFF
+
+AIC oo | ° Ÿ°
+
+Remplacer le contacteur de climatiseur quand la continuité
+n'est pas conforme aux spécifications.
+
+(Modèle avec chauffage)
+
+Vérifier la résistance entre les deux bornes indiquées dans
+le tableau ci-dessus à l'aide d'un ohmmèétre.
+
+Remplacer ls contacteur de climatiseur quand la continuité
+n'est pas conforme aux spécifications.
+3. REPOSER LE CONTACTEUR DE CLIMATISEUR
+(a) Reposer lé contacteur de climatiseur.
+{b) Déposer le panneau central.
+{c) Rebrancher le câble négatif à la batterie.
+
+MOTEUR DE VENTILATEUR DE
+CONDENSEUR
+
+(a)  Débrancher le bloc raccord de câblage à 2 broches du
+moteur de ventilateur,
+
+{b) Tout en se servant du faisceau de fils électriques,
+appliquer le tension de la batterie au bloc raccord de
+céblage.
+
+(ce) Vérifier que la rotation du moteur est régulière dans
+les limites d'intensité spécifiées.
+
+Intensité nominale: 6,7 + 0,7 À
+Remplacer le moteur s'il est défectueux.
+

@@ -1,0 +1,20 @@
+EC-12 CIRCUITS ÉLECTRIQUES DE LA CARROSSERIE — Contacteur d'allumage
+
+CONTACTEUR D'ALLUMAGE
+Vérification du dispositif
+
+a CES d 1. VÉRIFIER LE CONTACTEUR D'ALLUMAGE
+(Op LE Borne
+bd A Position du contacteur) * | 3 | 2 |1 8 7
+LOCK
+ACC O0
+Et à ON oto to oo
+4
+4 3 2 L START — -O | ©
+8 7 5 Remplacer le contacteur d'allumage si la continuité n'e
+
+pas conforme aux spécifications.
+
+1t9800
+M8:
+

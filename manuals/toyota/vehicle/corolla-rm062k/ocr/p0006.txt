@@ -1,0 +1,75 @@
+INTRODUCTION — Mode d'emploi de ce manuel IN-3
+
+Illustration:
+ce qu'il faut faire et où il faut le faire
+
+Les méthodes de travail sont communiquées progressivement,
+à savoir:
+
++ L'illustration indique ce qu'il faut faire et où il faut le faire.
+* Le sous-titre indique le travail à effectuer.
+
++ Le texte détaillé décrit la facon d'exécuter le travail tout en
+fournissant d'autres informations telles que les caractéristi-
+ques et les avertissements.
+
+Exemple:
+ous-titre: travail à effectuer
+
+21. VÉRIFICATION DE LA COURSE DU PISTON DE FREIN DE
+SURMULTIPLICATEUR
+
+(a) Installer l'outil spécial SST et le comparateur à cadran
+Sur le piston du frein de surmultiplicateur en procé-
+dant de la façon représentée sur la figure.
+
+SST 09350-30020 (09350-06120)
+No’ de pièce de jeu No. de‘pièce de composant
+Description détaillée: méthode de travail
+
+Ib) Mesurer la course du piston en appliquant et en libé-
+rant successivement l'air comprimé {4 — 8 kg/em?,
+392 — 785 kPa), comme indiqué sur la figure.
+
+Course du piston: 1,40 — 1,70 mm
+
+te RES
+
+Cette présentation permettra aux mécaniciens confirmés de SUI-
+VRE RAPIDEMENT le déroulement des opérations. En effet, ils
+peuvent se contenter de consulter les sous- titres et de ne lire
+le texte qu'en cas de besoin, Les caractéristiques techniques
+importantes et les avertissements sont toujours indiqués en
+caractéres gras.
+
+REPORTS
+
+Le nombre des reports est aussi réduit que possible. Cependant
+lorsqu'un report s'impose, la page à laquelle il convient de se
+reporter est mentionnée.
+
+CARACTÉRISTIQUES TECHNIQUES
+
+Les caractéristiques techniques sont indiquées tout au long des
+explications, au moment opportun et en caractères gras. Cette
+disposition vous évite de quitter les explications pour consulter
+le tableau récapitulatif des caractéristiques techniques. Ces der-
+nières apparaissent à l'Annexe À servant ainsi de moyen de con-
+sultation rapide.
+
+AVERTISSEMENTS, MESURES DE PRÉCAUTION,
+NOTES (N.B.:):
+
++ Les AVERTISSEMENTS apparaissent en caractères gras et
+Signalent un risqué d'accident corporel à l'endroit du méca-
+nicien comme à celui des personnes proches.
+
++ Les MESURES DE PRÉCAUTION apparaissent également en
+caractères gras et signalent un risque d'endommagement des
+Organes sous réparation.
+
+* Les NOTES (N.B.:) sont dégagées du texte, mais n'apparais-
+sent pas en caractères gras. Elles procurent des informations
+complémentaires assurant une meilleure efficacité dans la réa-
+lisation des travaux,
+

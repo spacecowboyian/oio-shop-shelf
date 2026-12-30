@@ -1,0 +1,59 @@
+EC-88 CIRCUITS ÉLECTRIQUES DE LA CARROSSERIE — Système audio
+
+ESSAI 3
+Les haut-parleurs sont-Us branchés Oui Brancher provisoirement un Remplocer le heu
+correctémunt ? outre haut-parleur, parleur concurné.
+Non Non
+Y a+-il une continuité dans ts Remplacer l'autorgdi
+Effectuer les branche- f Qui
+( ments correctement. )——— Hs tr AREUIQUeS 8 aug de
+Sans lectour de
+son cassette stéréo L”
+Vérifier et réparer le fniscesu de Effectuer l'essai 1 ie
+lis électriques des haut-parleurs. l'alinéa quivant.
+
+(b) Le lecteur de cassette stéréo fonctionne normalement, mais la réception radio AM ou FM
+
+impossible.
+Causes possibles:
++ Débranchement de l'antenne * Panne de l'autoradio ou du lecteur de cassé
++ Branchement incomplet de la fiche stéréo
+d'antenne + Destruction du fusible RADIO
++ Panne de l'antenne + Court-cirouit ou coupure de fil dans le fai
++ Câble d'antenne défectueux de fils électriques d'alimentation auxiliæ
+ESSAI 1
+L'autéradio est-il doté de ta | Qui La récenti MourM | Oul _.-
+fonction d'exploration ——  —— ception en AM ou [ — "| Passer à l'essai 2
+électronique = bonne ?
+| Non | Non
+[ Passer à l'essui à |— |
+ESSAI 2
+sta de = : Le courant d'alimentation auxiliaire eut-il
+Vérifier l'état du fusible L_Normal_ résent aux prises situées à l'arrière de LL, à Pasuer à l'essai 3.
+RADIO Noa, 1, autoradio ?
+Non Non
+
+Vérifier et remettré én état le fais-
+À sauté (( ceeu de fils électriques d'allmen: |
+tation auxiliaire. .
+
+="
+
+mm, ù
+{ Remplacer lo fusible. y” porn —— — { 5} Bon sw D
+
+Seute encore
+l
+
+Vérifier s'il y a un court-circuit
+dans is faisceau de lis électriques Bon état —— { Hemnluner
+
+d'alimentation auxiliaire. | l'autoradio, D.
+Court-circuit NB: L'alimentation auxiliaire se réfère au courant stocké
+aui sert aux opérations d'aocord de stations préaccordées.
+
+Vérifier et remettre en état le fais- ) Ce courant est toujours appliqué même lorsque le contac-
+
+ceau de fils électriques d'aliments x iti
+nnlies ; teur d'allumage se trouve en position OFF.
+

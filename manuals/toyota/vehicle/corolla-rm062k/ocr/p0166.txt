@@ -1,0 +1,80 @@
+| SE-30 SUSPENSION ET ESSIEU — Suspension avant
+
+2. VÉRIFIER LES CONDITIONS DE ROTATION DES ROTU
+SPHÉRIQUES
+
+(a) Déposer la rotule sphérique. (Se reporter à la p
+SE-7)
+
+(Ib) Cornme représenté sur l'illustration, agiter 5 fois
+pivot de la rotule sphérique d'avant en arrière avan
+de remonter l'écrou.
+
+{c) Tourner l'écrou sans interruption en accordant à ch
+cun des tours 2 à 4 secondes en se servant d'une clés
+
+dynamométrique et interpréter la valeur de couple
+obtenue après le cinquième tour.
+
+Couple (de rotation}: 10 — 35 cm.kg (1,0 — 3,4 N-mb
+$# PUY | Remplacer ls rotule si la valeur relevée ne se situe pas dans:
+
+[E m7 2: »)) les limites spécifiées.
+TRS ë SE PS} (d) Reposer la rotule. (Se reporter à la page SE-10)
+HS Bras inférieur de suspension
+
+| DÉPOSER LE BRAS INFÉRIEUR DE SUSPENSION
+
+D. ŸY + RE | (Se reporter à la page SE-25)
+\ #
+
+\ list TExGept. BA (côté gauche)]
+1.  DÉSACCOUPLER LA ROTULE INFÉRIEURE DE LA FUSÉE
+| D'ESSIEU
+
+| | é Déposer le boulon et les deux écrous immobilisant la rotule
+# d sphérique sur le bras inférieur.
+
+2. DÉPOSER LA BARRE STABILISATRICE DU BRAS
+INFÉRIEUR
+
+(Except. moteur 4A-GE) |
+Déposer l'écrou retenant la barre stabilisatrice sur le bras
+inférieur de suspension et désaccoupler la barre stabili-
+Z sattice.
+SE (Moteur 4A-GE)
+Déposer l'écrou inférieur retenant la biellette de connexion
+de barre stabilisatrice et désaccoupler la biellette de con-
+nexion du bras inférieur de suspension.
+
+3. DÉPOSER LE BRAS INFÉRIEUR DE SUSPENSION
+
+(a) Déposer les boulons et l'écrou retenant le support
+arrière du bras inférieur de suspension.
+
+{b) Déposer le boulon avant du bras inférieur de sus-
+pension.
+
+{c) Déposer le support arrière et le support de barre sta-
+bilisetrice.
+
+{d) Déposer le bras Inférieur de suspension.
+
+IBA (côté gauche)]
+
+1, DÉSACCOUPLER LES BRAS INFÉRIEURS DE SUSPENSION
+GAUCHE ET DROIT DES FUSÉES D'ESSIEU
+
+2. DÉPOSER LA BARRE STABILISATRICE DU BRAS
+INFÉRIEUR ‘
+
+Déposer les écrous gauche et droit de barre stabilisatrice
+Es immobilisant la barre stabilisatrice Sur le bras inférieur de
+| suspension puis désaccoupler la barre stabilisatrice.
+
+K1347
+
+LA
+
+L l à lA1243
+

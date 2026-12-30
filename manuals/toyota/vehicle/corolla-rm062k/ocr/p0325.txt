@@ -1,0 +1,95 @@
+CIRCUITS ÉLECTRIQUES DE LA CARROSSERIE — Dispositifs d'éclairage EC-15
+
+Système d'éclairage de conduite de jour (Norvège et Suède)
+
+Bettune
+
+Ralnio du Sommande
+GW {eu din, potitiher
+tite
+
+eIME
+HEAO
+
+Pois du positioe ? 5 tré
+Coéntarctmut 4 £310
+aline 5 à
+F | RE
+9, ON! Cmrunando du srgécimre —
+
+antibroul| et
+
+Big Mirrontemur feuin
+du bouté-creisenipnt
+
+Meta d'écitinngo
+
++ tte conduite ty jus
++
+0
+
+Eu - :
+
+L 4 De i
+Fotain An bougie
+Re grésheullège Mvurmie fleucs dur £
+
+tou <rosnernent
+
+BE 1402
+
+Le courant va de la batterie à |a borne Q du relais d'éclairage de conduite de jour.
+Des sxemples de fonctionnement de ls commande sont indiqués ci-après.
+
+‘1
+
+CONTACTEUR D'ALLUMAGE EN POSITION ‘‘ON'’ ET COMMANDE D'ÉCLAIRAGE EN POSITION ‘’OFF"*
+Dès que les commandes sont placées sur les positions indiquées, le courant va de la batterie à la borne
+6 du relais d'éclairage de conduite de jour. Par ailleurs, comme une continuité est établie entre la bome
+2 du relais et la masse de la carrosserie, et le borne 4 êt la masse de la carrosserie du relais d'éclairage
+de conduite de jour, le relais de commande de feux de position arrière et le relais de commande des
+projecteurs entrent en fonction.
+Ceci fait que les feux de position arrière et les projecteurs s'allüment.
+
+La borne 7 du relais d'éclairage de conduite de jour n'étant pas mise à la masse en permanence,
+le relais d'inverseur feux de route-croisement est au repos, ce qui permet äux projecteurs de s'allumer
+en position de feux de croisement.
+
+COMMANDE D'ÉCLAIRAGE EN POSITION ‘’TAIL'"
+
+Dès que la commande d'éclairage est placée sur la position indiquée, une continuité entre la borne 5
+du relais d'éclairage de conduite de jour et la masse de la carrosserie est établie, Par ailleurs, une conti-
+nulté est établie en permanence entre la borne 4 du relais d'éclairage de conduite de jour et la masse
+de la carrosserie, de sorte que les feux de position arrière entrent en fonction.
+
+COMMANDE D'ÉCLAIRAGE EN POSITION “HEAD"’
+
+Dès que la commande d'éclairage est placée sur la position indiquée, une continuité est établie entre
+la borne 3 et la masse de |a carrosserie et entre la borne 5 et la masse de la carrosserie du relais d'éclai-
+rage de conduite de jour, Par ailleurs, une continuité est également établie en permanence entre la borne
+2 et la masse de la carrosserie et entre la borne 4 du relais d'éclairage de conduite de jour et la masse
+de la carrosserie, de sorte que les foux de position arrière at les projecteurs s'allument.
+N.B.: Quand l'inverseur feux de route-croisement est placé en position ‘’HIGH'', une continuité est
+établie entre la borne 8 du relais d'éclairage de conduite de jour et l8 masse de la carrosserie. D'autre
+art, étant donné qu'une continuité est établie entre la borne 7 du relais d'éclairage de conduite de
+Ne et la masse de la carrosserie, le relais d'inverseur feux de route-croisement entre en fonction. Ceci
+fait que les projecteurs sont réglés en position de feux de route.
+
+INVERSEUR FEUX DE ROUTE-CROÏSEMENT EN POSITION ‘‘FLASH""
+
+Dès que la commande est placée sur la position indiquée, une continuité est établie entre la borne 1
+et la masse de la carrosserie et entre la borne B et la masse de la carrosserie du relais d'éclairage de
+conduite de jour. Par ailleurs, une continuité est égaiement établie entre la borne 2 et la masse de la
+Carrosserie et entre la borne 7 du relais d'éclairage dé conduite de jour et l& masse de la carrosserie,
+de sorte que les projecteurs clignotent,
+
+CONTACTEUR D'ALLUMAGE EN POSITION ‘START’ OÙ BOUGIES DE PRÉCHAUFFAGE EN FONC-
+TION QUAND LA COMMANDE D'ÉCLAIRAGE EST EN POSITION "OFF"
+
+Par ailleurs, comme le courant va de la batterie aux bornes 12 où 13 du relais d'éclairage de conduite
+de jour, les bornes 2 et 4 ne sont pas mises à la masse, Ceci fait que les feux de position arrière et
+les projecteurs s’éteignent.
+
+«8.5 Quand la commande d'éclairage est placée en position "TAIL’" où ‘"HEAD”’, les dispositifs d'éclai-
+rage s'éteignent,
+

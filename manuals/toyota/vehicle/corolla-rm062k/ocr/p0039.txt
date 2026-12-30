@@ -1,0 +1,75 @@
+Boîtes de vitesses
+BM-20 ENSEMBLE BOITE DE VITESSES MANUELLE ET PONT AVANT — C40, C50 et C52
+
+€3658
+
+n2654
+
+CM6o10
+
+MT0013
+
+16.
+F7
+
+18.
+
+REPOSER L'AIMANT
+
+REPOSER LE RÉCUPÉRATEUR D'HUILE
+
+Reposer le récupérateur d'huile à l’aide des deux boulons
+d'assemblage.
+
+MESURER LA PRÉCONTRAINTE DU ROULEMENT LATÉ.-
+RAL DE DIFFÉRENTIEL
+
+(3)  Reposer la cale d'épaisseur la plus mince dans le car-
+ter de boite de vitesses.
+
+{b) Emmancher une cage extérieure de roulement latéral
+neuve en se servant de l'outil spécial SST.
+
+SST 09608-20012 (08608-03020, 09608-03090)
+
+(c) Reposer le différentiel sur le carter de boîte-pont.
+
+ld) Reposer le carter de boîte de vitesses.
+
+(e) Reposer et serrer les boulons de carter au couple de
+serrage prescrit,
+
+Couple de serrage: 300 cm.kg (29 N:m)
+
+(f) Mesurer la précontrainte à l'aide de l'outil spécial SST
+et d'un couplemètre.
+
+SST 08564-32011
+
+Précontrainte (départ):
+Roulement neuf 8 — 16 cm.kg (0,8 — 1,6 N:m)
+Roulement réutilisé 5 — 10 cm.kg (0,5 — 1,0 N-m)
+
+Déposer la cage dé retenue latérale du carter de boîte de
+vitesses du roulement latéral à l’aide de l'outil spécial SST
+si la précontrainte ne se situe pas dans les limites spécifiées.
+
+{Se reporter à l'opération 10 de la page BM-16)
+Choisir une autre cale d'épaisseur.
+
+N.B,: La précontrainte change par palier de 3 à 4 cm.kg
+(0,3 à 0,4 N-m) d'une épaisseur de cale d'épaisseur à
+l'autre.
+
+Repère | Epaisseur en mm | Repère | Epaisseur en mm
+A 2,10 L 2,60
+8 2,15 M 2,65
+[el 2,20 N 2,70
+D 2,25 P 2,75
+E 2,30 a 2,80
+F 2,35 R 2,85
+G 2,40 S 2,90
+H 2,45 T 2,95
+J 2,50 U 3,00
+K 2:55
+

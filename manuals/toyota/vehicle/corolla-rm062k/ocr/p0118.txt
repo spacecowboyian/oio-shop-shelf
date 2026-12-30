@@ -1,0 +1,36 @@
+ENSEMBLE BOITE DE VITESSES |
+AUTOMATIQUE ET PONT AVANT — Dépannage BA-13
+
+MESURER LA PRESSION DE RÉGULATEUR
+{a] Laisser l'huile de boîte de vitesses atteindre sa température normale dé fonctionnement.
+
+{b) Retirer le bouchon d'essai du carter de boîte de vitesses et brancher le manomètre d'huile à la place
+(outil spécial SST).
+
+SST 09392-00094
+
+MESURE DE PRÉCAUTION: Cet essai doit être effectué quand l'huile de boîte de vitesses a atteint
+sa température normale de fonctionnement (50 — 80°C).
+
+{) Vérifier que le frein de stationnement est bien libéré.
+(d) Mettre le moteur en marche.
+
+le) Passer en gamme D et mesurer les pressions de régulateur aux régimes prescrits dans le tableau
+ci-dessous.
+
+ESTIMATION
+
+Si la pression de régulateur est anormale:
++ La pression de canalisation est anormale
++ Des fuites d'huile se produisent dans le circuit de pression de régulateur
++ La soupape de régulateur ne fonctionne pas normalement
+
+Pignon menant Vitesse du véhicule (valeur de référence)
+
+Pression de régulateur
+
+de Compteur | 41311 (moteur 4A-F)| A132L (moteur 2E) kg/om? (kPa)
+1,000 tr/mn 30 km/h 28 km/h 0.9 — 1,7 (88 — 167)
+1.800 tr/mn 54 km/h 51 km/h 1,4 — 2,2 (137 — 216)
+3.500 tr/mn 105 km/h 99 km/h 3,8 — 4,6 (373 — 451)
+

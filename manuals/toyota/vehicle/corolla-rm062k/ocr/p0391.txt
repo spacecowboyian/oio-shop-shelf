@@ -1,0 +1,26 @@
+CIRCUITS ÉLECTRIQUES DE LA CARROSSERIE — Système de condamnation de porte EC-81
+
+{Solénoïde arrière/fonctionnement)
+
+Raccorder le cäble positif | +) de la batterie à la borne indi-
+quée dans la colonne À et le câble négatif (—) de la batte-
+rie à la borne indiquée dans la colonne B puis vérifier que
+le solénoïde fonctionne comme indiqué dans la colonne C.
+
+BE1747 SE 74N
+
+Borne et fonctionnement c
+Application N
+
+2 Sens de libération (pression)
+4 Sens de condamnation (traction
+4 Sens de libération (pression)
+3 Sens de condamnation (traction)
+
+Excepté ci-dessous
+
+G.C.C.
+
+Remplacer le solénoïde quand son fonctionnement n'est
+pas conforme aux spécifications.
+

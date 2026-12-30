@@ -1,0 +1,79 @@
+SE-22 SUSPENSION ET ESSIEU — Demi-arbres de roue avant
+
+REPOSE DU DEMI-ARBRE DE ROUE AVANT
+{Se reporter à la page SE-14)
+
+1. (Moteurs 4A-GE, 1C)
+REPOSE DE L’ARBRE DES PIGNONS PLANÉTAIRES
+
+{ai Reposer un anneau élastique neuf dans la gorge de
+l'axe des pignons planétaire.
+
+{b)_ Emmancher l'axe des pignons planétaires jusqu'à cs
+qu'il touche l'axe des pignons satellites en se servant
+de l'outil spécial SST.
+
+SST 09520-32012
+
+Axe de pignons N.B.: La façon de savoir si l'axe asgffiorors planétaires
+touche l'axe des pignons satellites perçue par le bruit
+produit lors de l’emmanchement.
+
+SST
+
+élastique
+140074
+
+2. (Moteurs 4A-GE, 1C)
+VÉRIFICATION DE MONTAGE DE L'ARBRE DES PIGNONS
+PLANÉTAIRES
+
+(8) Vérifier que le jeu axial se situe entre 2 et 3 mm.
+
+{b)_ Vérifier que l'axe des pignons planétaires ne se dégage
+pas quand il est tiré à la main vers l'extérieur.
+
+{c) Repousser l'axe des pignons planétaires vers le dif-
+férentiel et mesurer le jeu entre l'axe des pignons pla-
+nétaire et le carter de boîte-pont. Vérifier que la
+distance entre les deux organes est identique au relevé
+qui 4 été fait avant la dépose de l'axe des pignons pla-
+nétaires.
+
+Axe de pignons”
+pianétaires
+
+3. REPOSE DÙ DEMI-ARBRE DE ROUE AVANT
+(Moteurs 4A-GE, 1C)
+
+(a) Reposer le flanc du joint extérieur du derni-arbre de
+roue sur le moyeu d'essieu,
+
+MESURE DE PRÉCAUTION: Veiller à ne pas endomma-
+ger les souffiets de protection.
+
+{lb} Faire coïncider les pions de positionement de couple
+planétaire et les trous correspondants du demi-arbre
+de roue.
+
+(c) Serrer provisoirément les six écrous de fixation immo-
+bilisant le demi-arbre de roue avant sur l'axe des
+pignons planétaires de différentiel à la main.
+
+fA12SS (Except. moteurs 4A-GE, 1C)
+
+(al Enduire la lèvre du joint d'étanchéité d'huile de graisse
+MP.
+
+(b) Introduire le demi-arbre de roue avant 4 l'aide d’un
+mandrin en laiton et d'un marteau jusqu’à ce qu'il tou-
+che l'axe des pignons satellites.
+
+MESURE DE PRÉCAUTION: Veiller à ne pas endomme-
+ger les soufflets de protection.
+
+N.B.:
+
+* Avant de reposer le demi-arbre de roue, orienter la sec-
+tion de coupe de l'anneau élastique vers le bas.
+

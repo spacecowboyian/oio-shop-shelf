@@ -1,0 +1,66 @@
+ENSEMBLE BOITE DE VITESSES MANUELLE ET PONT AVANT — Boîtes de vitesses
+
+C140'et C150 BM-51
+
+82730 2737
+
+CMOU41
+
+82239
+
+CMOXACMATIE
+
+MTIDOBD
+
+35.
+
+36.
+
+37.
+
+{C150) f
+REPOSER L'ANNEAU ÉLASTIQUE
+
+Choisir un anneau élastique favorisant un minimum de jeu
+axial et le monter sur l'arbre.
+
+Repère | Epaisseur en mm | Repère | Epalsseur en mm
+
+A 2,25 E 2,49
+B 2:31 F 2,55
+[ei 2,37 G 2,61
+D 2,43
+
+REPOSER LE CONTRE-ÉCROU
+(a) Engager l'engrenage à double engrènement.
+
+{b) (C140)
+Reposer l'entretoise.
+
+{c) Reposer et serrer l'écrou.
+
+Couple de serrage: 1.200 cm.kg (118 N-m)
+
+ld) Libérer l'engrenage à double engrènement.
+
+(e) Freiner le contre-écrou avec un coup de poinçon.
+
+(C150)
+REPOSER LE BOULON
+
+Couple de serrage: 160 cm.kg (16 N:m)
+
+ASSEMBLER LE LEVIER SÉLECTEUR ET DE CHANG:
+DE VITESSE
+
+{a) Enduire l'arbre de de graisse MP.
+
+{b} Reposer le couvercle de l'axe de commande et le souf-
+flet en caoutchouc.
+
+NB.: Faire en sorte de reposer le soffffet en caoutchouc
+dans le bon sens. Orienter la prisoue purge d'air du souf-
+flet en caoutchouc vers le sol.
+
+(c) Reposer l'anneau élastique et la cuvette de ressort.
+

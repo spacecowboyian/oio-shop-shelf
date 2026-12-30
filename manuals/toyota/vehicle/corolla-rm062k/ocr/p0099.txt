@@ -1,0 +1,48 @@
+0.
+
+ENSEMBLE BOITE DE VITESSES Différentiel (Boîtes de vitesses
+BM-80 MANUELLE ET PONT AVANT  C40, C50, C52 et S50)
+
+TAO0 14
+
+MTO08"
+
+REMPLACEMENT DES PIÈCES CONSTITUTIVES
+DU DIFFÉRENTIEL
+
+Li
+
+REMPLACEMENT DE ROULEMENT LATÉRAL
+{Se reporter à la page BM-79)
+
+(8) Monter l'outil spécial SST soûs le roulernent et sur les
+évidements du pignon d'entraînement de l'indicateur
+de vitesse. Extraire le roulement du carter.
+
+SST 09502-10012
+
+{bi Emmancher un roulement latéral neuf sur le carter de
+différentiel à l'aide de l'outil spécial SST et d'une
+presse.
+
+SST 09350-32013 (09351-32090, 09351-32120)
+
+REMPLACEMENT DE LA COURONNE
+(a) Débloquer la partie freinée des plaquettes d'arrêt,
+{(b) Déposer les huit boulons et les plaquettes d'arrêt.
+
+(c) A l'aide d'un maillet en cuivre, frapper la couronne de
+façon à la séparer du carter.
+
+(4) Nettoyer soigneusement la surface de contact du car-
+ter de différentiel.
+
+(e)  Réchauffer la couronne pour la porter jusqu'à une tem-
+pérature d'environ 100°C dans un bain d’huile.
+
+MESURES DE PRÉCAUTION: La température de la cou-
+ronne ne doit pas dépasser 110°C.
+
+{fl Nettoyer soigneusement la surface de contact de la
+couronne à l'aide d'un solvant de dégraissage.
+

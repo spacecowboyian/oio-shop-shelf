@@ -1,0 +1,68 @@
+BM-44
+
+Boîtes de vitesses
+ENSEMBLE BOITE DE VITESSES MANUELLE ET PONT AVANT — C140 et C150
+
+SM0043
+
+19238
+
+Côté moteur de
+
+CMO00%
+
+10.
+
+REPOSER L'ANNEAU ÉLASTIQUE
+
+Choisir un anneau élastique favorisant un minimum de jeu
+axial et le monter sur l'arbre.
+
+Repère | Epaisseur en mm | Repère | Epaisseur en mm
+A 2,29 D 2,47
+B 2,35 E 2,53
+CG 2,41 F 2,59
+
+MESURER LE JEU AXIAL DU PIGNON DE QUATRIÈME
+
+Mesurer le jeu axial du pignon de quatrième à l'aide d'un
+jeu de cales d'épaisseur.
+
+Jeu nominal: 0,10 — 0,55 mm
+
+SI L'ARBRE DE SORTIE A ÉTÉ REMPLACÉ, EMMANCHER
+LA GOUPILLE ÉLASTIQUE RAINURÉE
+
+Si l'arbre de sortie a été remplacé, emmancher la goupille
+élastique rainurée dans l'arbre sur une profondeur de
+6,0 mm.
+
+INTRODUIRE LE MOYEU D'EMBRAYAGE NO, 1 DANS LE
+MANCHON BALADEUR
+
+{ai Remonter le moyeu d'embrayage et les clavettes de
+sélection sur le manchon baladeur.
+
+(b}) Reposer les ressorts des clavettes de sélection en pre-
+nant soin de les plaçer sous les clavettes de sélection,
+
+MESURE DE PRÉCAUTION: Effectuer le tierçage appro-
+prié des ressorts de clavette de sélection de telle sorte que
+leurs coupes ne se trouvent pas dans le même alignement.
+
+REPOSER L'ENSEMBLE BAGUE DE BUTÉE, PIGNON DE
+PREMIÈRE, ROULEMENT À GALETS CYLINDRIQUES,
+BAGUE DE SYNCHRONISATION ET MANCHON BALA-
+DEUR NO. 1 SUR L'ARBRE DE SORTIE
+
+{al Reposer la bille de blocage dans l'arbre.
+
+(b) Engager correcternent la rainure de |a bague de butée
+sur [8 bille de blocage au moment de reposer la bague
+de butée sur l'arbre.
+
+Enduire les roulements à galets cylindriques d'huile
+pour engrenage.
+
+{c)
+

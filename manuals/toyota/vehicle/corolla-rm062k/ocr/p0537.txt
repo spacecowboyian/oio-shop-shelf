@@ -1,0 +1,38 @@
+CL-24 CIRCUIT DE CLIMATISATION — Canalisations de réfrigérant
+
+CANALISATIONS DE RÉFRIGÉRANT
+
+{Se reporter à la page CL-9.)
+VÉRIFICATION SUR LE VÉHICULE
+
+1. VÉRIFIER Si LES CONDUITES FLEXIBLES ET LES CANA-
+LISATIONS FUIENT
+
+Se servir d'un contrôleur de fuites de gaz. Au besoin, rem-
+placer les éléments défectueux.
+
+2. VÉRIFIER LE SERRAGE DES COLLIERS DE CONDUITES
+FLEXIBLES ET DES CANALISATIONS
+
+Au besoin, resserrer ou remplacer.
+
+REMPLACEMENT DES CANALISATIONS DE
+RÉFRIGÉRANT
+
+1. VIDANGER LE CIRCUIT DE RÉFRIGÉRATION
+{Se reporter à la page CL-15.)
+
+2. REMPLACER LES CANALISATIONS ET CONDUITES
+DÉFECTUEUSES
+
+NB: Obturer immédiatement les raccords pour empêcher
+toute infiltration d'humidité dans (8 circuit de réfrigération. |
+
+3. SERRER AU COUPLE LES RACCORDS À JOINT TORIQUE
+ET BOULONNÉS
+{Se reporter à la page CL-10.)
+
+4. FAIRE LE VIDE, CHARGER ET FAIRE UN ESSAI DE FONC-
+TIONNEMENT DU CIRCUIT DE RÉFRIGÉRATION
+(Se reporter à la page CL-15.)
+

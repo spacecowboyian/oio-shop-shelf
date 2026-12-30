@@ -1,0 +1,29 @@
+DIRECTION — Direction assistée (Boîtier de direction) DR-63
+
+(POINT ESSENTIEL DE DÉPOSE ET REPOSE)
+:
+
+DÉSACCOUPLER LES EMBOUTS DE BARRE D'ACCOU-
+PLEMENT
+
+{a} Retirer les goupillés fendues et les écrous
+d'assemblage.
+
+{b) Désaccoupler les embouts de barres d'accouplement
+des leviers de connexion à l'aide de l'outil spécial SST.
+
+SST 09610-55012
+
+DÉBRANCHER ET REBRANCHER LA CANALISATION
+SOUS PRESSION ET LE TUYAU DE RETOUR
+
+Débrancher et rebrancher ls canalisation sous pression et
+le tuyau de retour du/au boîtier de direction à l'aide de l'outil
+spécial SST.
+
+SST 09631-22020
+Couple de serrage: 200 ém.kg (20 N:m)
+
+VÉRIFIER LE PINCEMENT DES ROUES APRÈS AVOIR
+REPOSÉ LE BOÎTIER DE DIRECTION
+

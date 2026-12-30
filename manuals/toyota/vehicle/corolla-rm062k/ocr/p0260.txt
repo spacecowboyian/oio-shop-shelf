@@ -1,0 +1,64 @@
+DIRECTION — Direction assistée (Description)
+
+DIRECTION ASSISTÉE
+Description
+RINCIPES DE FONCTIONNEMENT DE LA DIRECTION ASSISTÉE
+
+Le direction assistée est une sorte de dispositif hydraulique exploitant la puissance du moteur comme force
+
+Se manoeuvre de |8 direction. De ce fait, le moteur est utilisé pour entraîner la pompe de façon à créer une
+
+Dression de liquide qui pourra agir sur le piston logé dans le vérin d'assistance de façon que le pignon de
+rection puisse prendre en charge une partie des efforts mécaniques de |8 crémaillère. Le taux d'assistance
+#épend bien entendu du niveau de pression agissant sur le piston. On peut donc en conclure que plus les
+#Horts de manoeuvre de la direction sont importants et plus la pression doit être augrnentée. Les variations
+
+Se pression du liquide sont accomnplies par le distributeur hydraulique qui est directement relié à l'arbre prin-
+ipsl de direction.
+
++ POSITION NEUTRE (ROUES EN LIGNE DROITE)
+
+Le liquide provenant de la pompe est orienté vers
+æ distributeur hydraulique. Si le distributeur hydrau-
+Moue se trouve en position neutre, la totalité du
+Muide circule dans le distributeur hydraulique par
+& lumière de décharge et retourne à la pompe. Dès
+get instant, il est difficile que la préssion soit aug- Distributeur —
+mentée et parce que la pression agissant sur le pis- hydraulique ss qe
+
+“on de vérin d'assistance s'équilibre des deux côtés, [Re dcpoag
+
+Pompe
+d'assistance
+
+# piston se trouve dans l'impossibilité de se mou-
+
+“oir dans un sens comme dans l'autre, Lumière de —-
+décharge |
+
+O
+
+f
+
+f VE l
+Vérin d'assistance Piston de vérin
+
+»* QUAND UN BRAQUAGE EST EFFECTUÉ
+
+Dès que l'arbre principal de direction est tourné dans
+“in sens comme dans l'autre, le distributeur hydrau-
+faue se meut également et obture ainsi l'un des pas-
+sages du liquide. L'autre passage est alors grand
+Muvert, ce qui provoque un changement du volume
+ZSirculant de sorte que la pression est ainsi engen-
+drée. || s'ensuit qu'une différence de pression se
+produit des deux côtés du piston, le piston se meut
+
+Sans la direction de la plus faible pression pour que
+% liquide présent dans le vérin d'assistance soit
+“poussé vers la pompe par l'intermédiaire du dis-
+tributeur hydraulique.
+
+Pompe
+d'assistance
+

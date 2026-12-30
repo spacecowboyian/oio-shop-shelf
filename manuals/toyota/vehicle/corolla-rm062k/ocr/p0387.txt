@@ -1,0 +1,70 @@
+CIRCUITS ÉLECTRIQUES DE LA CARROSSERIE — Commande électrique de glace
+
+EC-77
+
+3 H n
+
+Entré 4 à 40
+secondes
+
+AM
+
+A M 11)
+
+En moins de
+60 secondes
+Li _ ——
+LC | — de
+
+M0To3
+
+u#1047
+LALRETELE 7
+
+2.
+
+VÉRIFICATION DU MOTEUR DE COMMANDE ÉLECTRIQUE
+DE GLACE
+
+{Fonctionnement}
+
+Raccorder le câble positif (+) de la batterie à la borne 2
+et le câble négatif (—} de la batterie à la borne 1 puis véri-
+fier que le moteur tourne normalement (que la glace est
+relevée). Ensuite, inverser les branchernents pour vérifier
+que le moteur tourne dans le sens inverse (que la glace est
+abaissée).
+
+Remplacer le moteur quand son fonctionnement n'est pas
+conforme aux spécifications.
+
+{Coupe-cireuit/fonctionnement})
+
+(a) En conservant ls glace complètement relevée, immao-
+bilisér la commande électrique sur la position ‘‘UP"*
+et vérifier que le bruit de fonctionnement du coupe-
+circuit se manifeste dans les 4 à 40 secondes qui
+suivent.
+
+{b) En conservant la glace complétement relevée, immo-
+biliser l8 commande électrique sur la position
+“DOWN” et vérifier que la glace commence à des-
+cendre avant que 60 secondes se soient écoulées.
+
+Remplacer le moteur quand son fonctionnement n'est pas
+conforme aux spécifications.
+
+VÉRIFIER LE RELAIS PRINCIPAL DE COMMANDE
+ÉLECTRIQUE DE GLACE
+
+(Continuité)
+Borne
+2 — 1 2 3 4
+Conditions de vérification
+Le,
+Appliquer la tension de la o
+batterie aux bornes 1 et 3 a
+
+Remplacer le relais si le continuité n'est pas conforme aux
+spécifications.
+

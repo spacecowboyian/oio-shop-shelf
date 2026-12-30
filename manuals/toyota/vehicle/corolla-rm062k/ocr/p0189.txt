@@ -1,0 +1,88 @@
+FR-6 CIRCUIT DE FREINAGE — Vérifications et réglages
+
+Contacteur de feux stop VÉRIFICATIONS ET RÉG LAGES
+
+je Reese VÉRIFICATION ET RÉGLAGE DE LA PÉDALE DE
+FREIN
+
+1. VÉRIFIER QUE LA HAUTEUR DE LA PÉDALE DE FREIN ES
+NORMALE COMME REPRÉSENTÉ SUR L'ILLUSTRATI
+
+Hauteur de la pédale de frein à partir du revêtement
+plancher:
+
+Conduite à gauche 139 — 149 mm
+
+Conduite à droite 135 — 145 mm
+
+2. AU BESOIN, RÉGLER LA HAUTEUR DE LA PÉDALE
+FREIN
+
+(a)  Desserrer suffisamment le contacteur de feux sto
+
+(b) Régler la hauteur de la pédale de frein en tournant}
+tige de poussée de pédale de frein.
+
+{c) Revisser progressivemnent le contacteur de feux stop
+
+lusqu'à ce que son boîtier effleure la butée de la pédale
+de frein,
+
+{d) Après avoir effectué le réglage de hauteur de la pédale
+de frein, vérifier et régler la garde à la pédale de frein,
+
+3. VÉRIFIER QUE LA GARDE À LA PÉDALE DE FREIN EST
+NORMALE COMME REPRÉSENTÉ SUR L'ILLUSTRATION
+
+Tige de poussée de pédale (a) Arrêter le moteur et appuyer plusieurs fois de suite
+Sur la pédale de frein jusqu'à élimination totale de la
+dépression dans le servofrein.
+
+(b) Appuyer sur la pédale de frein jusqu'à ce qu'elle
+oppose une résistance puis mesurer la course de le
+pédale en procédant comme représenté sur l'illus-
+tration.
+
+Garde à ls pédale de frein: 3 — 6 mm
+
+N,B.: La garde à la pédale de frein correspond à la course:
+jusqu'à ce que la soupape de servofrein soit actionnée par
+la tige de poussée de pédale.
+
+os ëla| 4. AU BESOIN, RÉGLER LA GARDE À LA PÉDALE DE FREIN
+pédale
+
+de frein (8) Si la garde à la pédale ne se trouve pas dans les limi-
+3—6 mm tes prescrites, l'y ramener en faisant tourner la tige!
+de poussée de pédale de frein.
+
+{b) Mettre le moteur en marche et vérifier que la garde
+à la pédele de frein est obtenue comme prévue,
+
+(ci Vérifier la hauteur de la pédale de frein après avoir
+effectué lé réglage de |a garde à la pédale.
+
+sn] 5. VÉRIFIER QUE LA COURSE DE RÉSERVE DE LA PÉDALE
+DE FREIN EST NORMALE, COMME REPRÉSENTÉ SUR
+
+Hauteur de
+pédale
+
+MAO?E3
+
+L'ILLUSTRATION
+Libérer le fréin de stationnement.
+… Course de réserve Laisser le moteur en marche et enfoncer la pédale de frein
+, +, de la pédale puis mesurer la course de réserve en procédant comme
+Le Let représenté sur l'illustration.
+KART Course de réserve de pédale sous une charge de 50 kg
+
+(490 N) de la surface du revêtement de plancher:
+AAUNE Type à frein à tambour arrière: plus de 55 mm
+# Type à frein à disque arrière: plus de 60 mm
+
+Effectuer un dépannage du cireuit de frein sile réglage est
+anormal.
+
+BAOTÈS
+

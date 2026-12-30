@@ -1,0 +1,51 @@
+DR-68
+
+DIRECTION — Direction assistée (Boîtier de direction)
+
+0278
+
+«1702
+
+«1704
+
+17285
+
+INSPECTION ET RÉPARATION DES PIÈCES
+CONSTITUTIVES DU BOÎTIER DE DIRECTION
+
+1.  INSPECTION DE LA CRÉMAILLÈRE
+
+(a) Vérifier le cintrage de |s crémaillère et le degré d'u
+ou d'endommagement des dents.
+
+{b} Inspecter également le dos de la crémaillère pour #
+cas où elle serait usée ou endommagée.
+
+Remplacer la crémaillère en cas d'anomalie.
+Limite de cintrage: 0,3 mm
+2. AU BESOIN, REMPLACER LE JOINT D'ÉTANCH
+
+D'HUILE DE BOÎTIER DE DISTRIBUTEUR HYDRAULI
+ET LE ROULEMENT SUPÉRIEUR
+
+(a) Déposer l'anneau élastique à l'aide d'une paire de pi
+ces à anneau élastique.
+
+{b) Faire levier sur le joint d'étanchéité d'huile pour le r
+rer à l'aide d'un tournevis.
+
+MESURE DE PRÉCAUTION: Veiller à ne pas endom
+ger le boîtier du distributeur hydraulique.
+
+{c) Emmancher le roulement supérieur à l’aide de l'outil.
+spécial SST.
+
+SST 09630-24013 (09620-24010) et
+09620-30010 (09631-00020)
+
+(d) Emmancher un roulement supérieur neuf à l'aide de
+l'outil spécial SST.
+
+SST 09630-24013 (09620-24020) et
+09620-30010 (09631-00020)
+

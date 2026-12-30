@@ -1,0 +1,69 @@
+CL-28 CIRCUIT DE CLIMATISATION — Relais de climatiseur, Thermistance
+
+Retsis de Ventilatéur de (Relais No. 3 de ventilateur de climatiseur)
+climatiseur No, 3
+
+Borne
+
+Conditions de vérification
+
+Apolication de te tension de bat- Go
+terie aux bornes 4 L4) et 5 |—)
+
+Le]
+
+Remplacer le relais si la continuité n'est pas conforme
+aux spécifications.
+
+: Bloc de | THERMISTANCE
+
+VÉRIFICATION SUR LE VÉHICULE
+(Se reporter à la page CL-9.)
+
+1. DÉBRANCHER LE CÂBLE NÉGATIF DE LA BATTERIE
+2. DÉPOSER LA BOÎTE À GANTS
+
+Blvë Cod de PAL IOE 2 bréekèl 3, VÉRIFIER LA RÉSISTANCE DE LA THERMISTANCE
+
+AC 1235 Mesurer la résistance entre les bornes.
+Résistance nominale: 1.500 { à 25°C
+Thermomètre Remplacer la thermistance si la résistance n'est pas con-
+
+Giace forme aux spécifications.
+
+DÉPOSER ET VÉRIFICATION DE LA THER-
+
+\\ Es MISTANCE
+n _|
+\ 1.  DÉPOSER ET DÉMONTER LE BLOC DE REFROIDISSEMENT
+Ce (Se reporter à la page CL-21.)
+
+10 om hmmé
+FheMIRaRES Ohmmêtre | 2 SÉPARER LA THERMISTANCE DE L'ÉVAPORATEUR
+
+ACO176
+
+VÉRIFIER LE FONCTIONNEMENT DE LA THERMISTANCE
+(a) Plonger la thermistance dans de l’eau froide. Faire
+
+5.500 varier la température de l'eau et mesurer la résistance
+8 5.000 eu niveau du bloc raccord de câblage et dans ce même
+® temps, mesurer la température de l'eau avec un ther-
+2 4.500}
+£:79N2; momètre.
+3 4.000
+
+{b) Comparer les deux indications sur le diagramme.
+
+il Si le point d'intersection des deux courbes ne se situe pas
+
+Ê dl 1 S + CE, entre les deux lignes, remplacer la thermistance.
+30 32 # 3% 38 40°F °
+
+Température scuxo] REPOSE DE LA THERMISTANCE
+1. REPOSER LA THERMISTANCE SUR L'ÉVAPORATEUR
+
+æ 3.500
+
+2. REMONTER ET REPOSER LE BLOC DE REFROIDISSEMENT
+

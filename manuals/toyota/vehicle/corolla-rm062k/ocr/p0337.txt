@@ -1,0 +1,58 @@
+CIRCUITS ÉLECTRIQUES DE LA CARROSSERIE — Dispositifs d'éclairage
+
+EC-27
+
+(Relais d'éclairage de feux de route-croisement)
+
+é faisceau
+fils Débrancher le bloc taccord de câblage du relais et vérifier
+tiques TE 213 nnE l'état du bloc raccord de câblage côté faisceau de fils élec-
+[rlefshofuliehshe triques d'aprés les indications du tableau ci-dessous.
+PARLE:
+éviter |Monchonent ds ire Conditions de vérification Valeur spécifiée
+Mtinuité Position de l'inverseur | Position feux de croisement Aucune continuité
+2 — Mssse foux de route/leux de ="
+éroisement Feux du route ou clignotement | Continuité
+3 — 14 — Environ 40 {
+8 — Mosse - *Continuité
+Position de l'inverseur Fire RSS Gromement ou | Aucune continuité
+12 — Masse faux du route/feux de _——
+croisement Clignotement Continuité
+Tansion 1 = Méiis Mettre la:bomë 10 à _ Tension de la batterie
+7 — Mosse la masse Mettre la borne 8 à lu inagse | Aucune tension
+à lies Position de la.com- OFF ou TAIL Tension de l8 batterie
+mande d'éciairage HEAD Aucune tension
+Poëtibn: dé li'com: OFF où TAIL Aucune tension
+5 — Masse ‘
+mande d'éclairage on Tension de le batterie
+En permanence Aucune tension
+8 — Masse
+Metrre la borne 10 à ls masse Tension de la battetie
+10 — Masse _- Tension de la batterie
+17 — Masse _ Tension de le batterie
+Position de la:com- OFF Tension de le batterie
+13 — Masse ; :
+mande d'éclairage TAÏL ou HEAD Aucune tension
+
+y » une résistunce parce que ce ciréult est mis à {8 masse par l'intermédiaire de la lampe.
+
+Remplacer le relais si son fonctionnement n'est pas con-
+forme aux spécifications.
+
+aux spécifications.
+
+VÉRIFICATION DE RELAIS
+
+Se reporter à la page EC-23 pour le relais de commande
+de faux de position arrière.
+
+Système de projecteurs antibrouillard arrière
+1. VÉRIFICATION DE LA COMMANDE
+En fonction
+\ Borne
+5(514] 3/2]: - 9 10 11 12
+Tiots [8/7 Position de ls commande
+Arrêt ù
+En fonction ©—+-0 240
+BE 746 SH 12-2 Remplacer la commande si la continuité n'est pas conforme
+

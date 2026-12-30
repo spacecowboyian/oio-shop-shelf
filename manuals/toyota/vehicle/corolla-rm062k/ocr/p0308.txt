@@ -1,0 +1,75 @@
+DIRECTION — Direction assistée (Boîtier de direction) DR-75
+
+Longueur de
+pivotément
+
+LaL 12
+
+13.
+
+14.
+
+15.
+
+(c) Freiner les deux éléments du chapeau de boîtier avec
+üun marteau et Un burin.
+
+REPOSER LE GUIDE DE CRÉMAILLÈRE ET LE RESSORT DE
+GUIDE DE CRÉMAILLÈRE
+
+RÉGLER LA PRÉCHARGE TOTALE
+
+(a) Enduire.de l'étanchéifiant liquide sur 2 ou 3 filets du
+couvercle de ressort de crémaillère.
+
+Etanchéifiant:
+Pièce No. 08833-00080, THREE BOND 1344, LOC-
+TITE 242 ou un produit équivalent
+
+(b) Reposer et serrer le couvercle de ressort à l'aide de
+l'outil spécial SST.
+
+SST 09612-10131
+Couple de serrage: 250 cm.kg (25 N-m)
+
+{c) Réemener le couvercle du ressort de guide de crémail-
+lère sur 12° dans le sens inverse à l’aide de l'outil spé-
+cial SST,
+
+SST 09612-10131
+
+td) Tourner l'axe du distributeur hydraulique vers la droite
+et vers la gauche, une ou deux fois.
+
+(e) Desserrer le couvercle du ressort jusqu'à ce que le res-
+sort de compression de crémaillère n'agisse plus.
+
+(f} Se munir de l'outil spécial SST et d'un indicateur de
+couple, serrer le couvercle du guide de ressort de cré-
+maillère jusqu'à ramener la précharge dans les limi-
+tes prescrites.
+
+SST 09612-10131 et 09616-00010
+
+Précharge (en rotation): 9 — 12 cm.kg (0,9 — 1,2 N-m)
+REPOSER LE CONTRE-ÉCROU DU COUVERCLE DE RES-
+SORT DE GUIDE DE CRÉMAILLÈRE
+
+(a) Enduire de l'étanchéifiant liquide sur 2 où 3 filets du
+contre-écrou.
+
+Etanchéifiant:
+Pièce No. 08833-00080, THREE BOND 1344, LOC-
+TITE 242 ou un produit équivalent
+
+{b) Reposer ie contre-écrou à l'aide de l’outil spécial SST
+et le serrer au couple prescrit.
+
+SST 09612-10131 et 09617-12030
+Couple de serrage: 1.380 cm.kg (135 N-m)
+
+N.B.: Se servir d'une clé dynamométrique dont la longueur
+de pivotement est de 42,5 cm.
+
+{&) Contre-vérifier le réglage de précharge totale.
+

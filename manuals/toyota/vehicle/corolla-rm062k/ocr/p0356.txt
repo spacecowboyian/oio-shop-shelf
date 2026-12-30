@@ -1,0 +1,49 @@
+EC-46 CIRCUITS ÉLECTRIQUES DE LA CARROSSERIE — Combiné de bord
+
+Except. Coupé: conduite à droite, avec un compte-tours (Europe: Except. GT:
+
+Bloc raccord Bloc raccord Bloc raccord
+de céblage ‘A de céblage ‘‘B‘" de céblage ‘’C''
+
+FE
+87654321 Cr qu Gone pre
+
+No. Sur bloc raccord de câblage
+1 | Allumeur ou NA {séries EE, AF)
+bo Voyant de décharge ss Bome | de capteur de vitéssé (uérie CE]
+Voyant de filtre à 3 | Masse (sans rhéostat de réglage d'éctairagel
+nu
+Vos NU 85 Borne 1 de rhéostat de réglage d'éclairage
+SO eees) C3 A lavéc un rhéostat de réglogé d'âciairag)
+Voyant de basse pression £
+d'hulle ds 5 | Fusible TAIL
+& | Sonde émettrice de thermomètre d'eau
+Témoin de préchauffoge
+83 0—4+40- £ 064 3 | Masse
+Voyent da fren O CS 8 | Borne 10 de contacteur de projecteurs antibrouillard arrière
+Jauge de niveau
+A d'Essence —O 82 1 | Mosse
+( D) _ - © B:1 2 | 8orme 3 de sonde émettrice de nivusu d'essence
+(C s Ten Gus 3 | Fusibie GAUGE
+PRES ENTER © A7 î 4 | Temporisateur de préchauffage (série CE)
+‘4 ) © A1 5 | Borne 1 de contacteur de rappel de filtre à nssence
+- 6 | Contrôleur Econodrivé de contacteur de dépression
+Cireu de EN —o 5-6 8 | Fusible CHARGE
+Tone 9 | Fusible ENGINE
+Da de clignotant 1 | Fusible DOME
+7 En de clignotant | 2 | Contaëteur ds plafonnier sur porte
+guuc! k
+ettric ni
+ca ©—(o} VESTE x de © C8 3 | Borne 2 de sonde émettrice de niveau d'essence
+c10 © routé | 4 | Borme 10 de contacteur de désembueur de lunette arrière
+ps moy ra vd 5 | Monocontaot de basse pression d'huile
+c4 0 Oo Voyant do projecteurs | C 6 | Borne 1 de contacteur de rappel de niveau de liquide de frein, contie
+antbroulllart arrière ÿ
+A8 {à Vos d'ODVOrOIS teut de frein de statannemant at contacteur à dâpmesion (série CE)
+ct c D dé morte oc2 7 | Borne 28 de commande combinée
+Voyant d'éclairage 8 | Masse
+A5 © € O'AS 8 | Borne 25 de commande combinée
+10 | Borne 23 de commande combinée
+
+t160)
+

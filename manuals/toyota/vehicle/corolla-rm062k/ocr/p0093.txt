@@ -1,0 +1,86 @@
+—
+
+BM-74 ENSEMBLE BOITE DE VITESSES MANUELLE ET PONT AVANT — Boite de vitesses S50
+
+Côté moteur
+82725 SMOCÉÉ
+
+A0308
+
+62738
+
+SM0Q74
+
+33.
+
+35.
+
+36.
+
+37.
+
+REPOSER L'ENSEMBLE DE MANCHON BALADEUR NO. 3
+AVEC LA FOURCHETTE NO. 3
+
+(a) Faire reposer l'extrémité de l'arbre d'entrée sur une
+cale d'épaisseur ou un élément semblable de façon
+à relever la boîte-pont.
+
+{b} Ermmancher le manchon baladeur No. 3 avec la four-
+chette à l'aide de l'outil spécial SST.
+
+SST 09612-22011
+
+MESURES DE PRÉCAUTION: Prendre soin de faire coïn-
+cider les rainures de bague de synchronisation avec les
+clavettes de sélection.
+
+MESURER LE JEU LATÉRAL DU PIGNON DE CINQUIÈME
+
+Mesurer le jeu axial du pignon de cinquième à l'aide d'un
+comparateur à cadran,
+
+Jeu nominal: 0,20 — 0,40 mm
+
+REPOSER LA PLAQUE DE RETENUE DE CLAVETTE DE
+SÉLECTION ET L'ANNEAU ÉLASTIQUE
+
+(a) Reposer la plaque de retenue.
+
+{b) Choisir un anneau élastique favorisant un minimum
+de jeu axial et le monter sur l'arbre.
+
+Répère | Epaisseur en mm | Repère | Epaisseur en mm
+
+1 1,60 — 1,85 9 2,00 — 2,05
+2 1,65 — 1,70 10 2,05 — 2,10
+3 1,70 — 1,75 11 2.10 — 2,15
+4 1,75 — 1,80 12 2,15 — 2,20
+5 1,80 — 1,85 13 2.20 — 2,25
+6 1,85 — 1,90 14 2,25 — 2,30
+z 1,90 — 1,95 15 2,30 — 2,35
+8 1,95 — 2,00
+
+REPOSER LE CONTRE-ÉCROU
+
+(a) Engager l'engrenage à double engrènement.
+
+{b) Reposer et serrer l'écrou.
+
+Couple de serrage: 1.250 cm.kg (123 N-m)
+
+N.B.: Le contre-écrou possède un pas à gauche.
+
+{c) Libérer l'engrenage à double engrènement.
+
+id) Freiner le contre-écrou avec un coup de poinçon.
+
+REPOSER LE BOULON
+Couple de serrage: 160 cm.kg (16 N-m)
+
+. ASSEMBLER LE LEVIER SÉLECTEUR ET DE CHANGEMENT
+
+DE VITESSE
+(a) Enduire l'arbre de liquide de boîte de vitesses AFT.
+{b) Reposer la bague ouverte.
+

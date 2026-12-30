@@ -1,0 +1,41 @@
+CIRCUIT DE FREINAGE — Maïtre-cylindre FR-9
+MAÎTRE-CYLINDRE
+
+DÉPOSE DU MAÎTRE-CYLINDRE
+
+Conduite à droite
+
+Bloc raccord de câblage
+
+Servofrein
+
+© Joint
+
+en1109
+
+6h70
+
+1. DÉBRANCHER LE BLOC RACCORD DE CÂBLAGE DE CON-
+
+TACTEUR DE NIVEAU
+
+2. EXTRAIRE LE LIQUIDE DE FREIN À L'AIDE D'UNE
+
+SERINGUE
+
+MESURE DE PRÉCAUTION: Ne laisser aucune trace de
+liquide de frein sur les peintures du véhicule. Laver immé-
+diatement.
+
+3. DÉBRANCHER LES CONDUITES FLEXIBLES DE FREIN
+
+Débrancher les conduites flexibles de frein qui aboutissent
+au maître-cylindre à l'aide de l'outil spécial SST.
+
+SST 09751-36011
+
+4. DÉPOSER LE MAÎTRE-CYLINDRE
+
+Déposer les trois écrous d'assemblage et séparer le maître-
+cylindre du servofrein avec le joint.
+

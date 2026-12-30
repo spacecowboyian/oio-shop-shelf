@@ -1,0 +1,81 @@
+CIRCUITS ÉLECTRIQUES DE LA CARROSSERIE — Système de condamnation de porte EC-79
+
+Vérification de système
+{Se reporter à la page EC-4 pour savoir comment procéder)
+
+111 Choisir tout d'abord le point auquel se rapporte la panne dans la colonne PANNE du tableau de dépan-
+nage et chercher ensuite les codes qui s'y rapportent dans ta colonne ORDRE DE VÉRIFICATION.
+
+12) Se servir du tableau de vérification pour vérifier lé premier point indiqué dans la colonne ORDRE DE
+VÉRIFICATION.
+
+13)-1 Sile résultat des vérifications est satisfaisant, passer au point de dépannage sulvant. Quand il n'existe
+plus d'autres codes, passer à l'opération (4).
+
+13)-2 Si le résultat des vérifications n'est pas satislaisant, vérifier le point de dépannage mentionné dans
+la colonne ORIGINE POSSIBLE du tableau de vérification. Quand les vérifications sont terminées, véri-
+fier encore une fois le fonctionnement du système. Si le résultat des vérifications n'est toujours pas
+satisfaisant, vérifier le point de dépannage suivant.
+
+14) Si tous les points de vérification donnent satisfaction, vérifier le point de vérification qui s'y rapporte
+dans la colonne ORIGINE POSSIBLE du tableau de dépannage.
+
+[Tableau de dépannage]
+
+PANNE ORDRE DE VÉRIFICATION ORIGINE POSSIBLE
+
+Aucune serrure ne fonctions A—B-C-0D-+E-+F— | Défaillance relais de commande de
+condamnation de porte
+
+Aucun fonctionnement de contacteur de:serrure
+
+E—F—
+
+Aucune fonctionnement de contacteur de clé
+
+[implantation des organes et schéma du bloc raccord de câblage]
+
+—_——_— Relais de
+
+commande de
+6 â B 2 condamnation
+
+\ \ \ fl | de porte
+( Î
+13 10
+
+PRES
+
+—_—”
+
+[Tableau de vérification]
+
+Code "A, *B:
+
+Débrancher le bloc raccord de câblage de relais de commande de condamnation de porte et vérifier le bloc
+raccord de câblage côté faisceau de fils électriques.
+
+AVERTISSEMENT: Veiller à ne pas court-circuiter la borne 2 pendant ces vérifications parce que le courant
+de la batterie y est actif.
+{Bornes de relais de commande de condamnation de porte)
+
+CODE | BRANCHEMENT | CONDITIONS DE VÉRIFICATION ÉTAT SPÉCIFIÉ ORIGINE POSSIBLE
+
+Ne 5e place pan en posi-
+
+tion de condemnation Défaillanco de cireuit de
+Ne 0e place pas en posi- | Commande de solénoïde
+tion de libération
+
+*A 3 — Massa Relier les bornes 2 et 4
+
+à — Mnase Relier entre les bornes 2 #1 3
+
+2 — Mpsse Tension de la barturie Défaillance du circuit d'alimentation
+
+19 — Masse Continuité Défuslance du cout de masse de Le carrossene
+
+6 — Masse Sn place er poution de condemnonon | Détalllänce de contacteut de con
+däamnation de ports, commande
+18 — Mass $e plooe pas en posbon de Bération | de condamnation de porte
+

@@ -1,0 +1,74 @@
+DR-28 DIRECTION — Direction assistée (Description)
+
+CONSEILS RELATIFS AUX RÉPARATIONS
+
+Les défaillances de la direction assistée concernent sé manifestent plus particulièrement par une duretég
+l8 direction parce que l'assistance nécessaire n’est pas assurée. Par conséquent, avant même d'entrepre
+dre de réparer une direction assistée défaillante, il faut découvrir à quel niveau se situe la panne: le pom
+d'assistance ou le boîtier de direction. Pour ce faire, procéder à des vérifications sur le véhicule en utiliss
+un manomètre.
+
+VÉRIFICATIONS SUR LE VÉHICULE
+
+La direction assistée est un dispositif hydraulique de sorte que les défaillances sont habituellement duss
+une insuffisance de pression de liquide agissant sur le piston. Il arrive parfois que la pompe soit responsai
+car elle ne produit pas la pression de liquide requise ou que le distributeur hydraulique logé dans le bots
+de direction soit défaillant et que la quantité de liquide soit insuffisante pour que la pression de liquide ss
+obtenue comme prévu.
+
+Si la défaillance se situe au niveau de la pornpe, des phénomènes identiques se produiront quand le vois
+est tourné au maximum vers lé droite et vers la gauche. Par ailleurs, si la défaïllance est dû au distribute _
+hydraulique, il se produit habituellement une différence de taux d'assistance quand le volant est tourné vess
+la droite et vers la gauche, ce qui durcit la direction. Cependant, si le joint d'étanchéité d'huile du piste
+du vérin d'assistance est usé, une perte de pression de liquide se produit que le volant soit tourné vers
+gauche comme vers la droite, de sorte que des phénomènes identiques se produisent dans les deux ca
+
+Avant d'effectuer des vérifications sur le véhicule,
+
+ilest indispensable de vérifier qu'il n'y 8 pas d'air à
+enfermé dans le circuit de ta direction assistée. En ] “ 4 =
+.
+
+effet, s'il y 8 de l'air dans le circuit de la direction
+assistée, la quantité d'air varie avec l'accroissement
+de la pression du liquide et ceci fait que la direc-
+tion assistée ne peut fonctionner correctement.
+Pour savoir si de l'air est enfermé dans le circuit de
+la direction assistée, vérifier s'il se produit une dif- Quand un braquage En position neutre
+férence de niveau du liquide dans le réservoir quand est effectué
+
+le volant est braqué vers la droite et vers la gauche.
+
+Précisons aussi que la présence d'air dans le circuit se traduit parfois par un bruit anormal au niveau de &
+pompe ou du boîtier de direction quand le volant est complètement braqué dans une direction ou dans l'autre
+Ces vérifications sur le véhicule ne doivent jamais être omises pour vérifier que le circuit de la direction assistés
+fonctionne normalement après une révision générale ou une réparation de la pompe ou du boîtier de directiot
+
+POMPE À AILETTES
+
+Les principaux éléments constitutifs de la pompe à ailettes tels que la bague de came, le rotor, les ailettes
+et la soupape régulatrice de débit sont des pièces usinées suivant des cotes de très grande précision et dot
+vent en conséquence, être manipulées délicatement. Par ailleurs, parce que la pompe crée une très forte
+pression de liquide, des joints toriques sont montés sur chacune des pièces pour assurer leur étanchéité.
+Remplacer systématiquement les joints toriques lors du remontage de la pompe.
+
+Un clapet de décharge est incorporé à la soupape régulatrice de débit et se charge de contrôler la pression
+maximum de la pompe. Le taux de pression maximum est trèsimportant: en effet, s’ilest trop faible, L'assis-
+tance de la direction est insuffisante et s'il est trop élevé, il a un effet néfaste sur les conduites flexibles
+sous pression, les joints d'étanchéité d'huile, etc. Si la pression maximum dépasse la limite ou si elle est
+trop faible suite à une défaillance du clapet de décharge, ne pas démonter ni essayer de régler le clapet de
+décharge: remplacer la soupape régulatrice de débit dans son ensemble.
+
+L'espace compris entre la soupape régulatrice de Corps de pornpe
+
+débit et le corps de pompe a une importance capi- | re \
+
+\,
+
+tale, Lors du remplacement de la soupape régula- 4°
+
+trice de débit, faire en sorte de remonter une 2 V3
+soupape régulatrice de débit portant une marque TS À : >
+identique à la soupape d'origine pour ne pas modi- PI — sq réguiatrice-
+fier l'espace.
+

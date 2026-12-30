@@ -1,0 +1,45 @@
+CIRCUIT DE FREINAGE — Servofrein FR-13
+
+SERVOFREIN
+DÉPOSE DU SERVOFREIN
+
+155 [155 151)
+
+© cm.kg INemi) | : Couple de serrage indiqué
+æ Pièce non ré-utilisable
+
+UE
+[130 13) = Li
+130 113) Patte de fixation
+
+Axa d'articulation de chape
+
+TT flexible
+i Chape
+5]
+
+Sarvofrein
+Agrafe de
+fixation
+
+BR * Joint
+
+mn1715
+
+DÉPOSER LE MAÎTRE-CYLINDRE ET LE RACCORD À
+TROIS VOIES
+(Se reporter à la page FR-9)
+
+DÉBRANCHER LA CONDUITE FLEXIBLE À DÉPRESSION
+DU SERVOFREIN
+
+DÉPOSER LE SUPPORT DE CARTOUCHE (4A-GE VERSION
+CONDUITE À GAUCHE)
+
+DÉPOSER LE RESSORT DE RAPPEL DE PÉDALE
+
+DÉPOSER L'AGRAFE DE FIXATION ET L'AXE D'ARTICU-
+LATION DE CHAPE
+
+DÉPOSER LE SERVOFREIN, LE JOINT ET LA CHAPE
+

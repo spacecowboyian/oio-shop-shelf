@@ -1,0 +1,57 @@
+CIRCUITS ÉLECTRIQUES DE LA CARROSSERIE — Dispositifs d'éclairage _ EC-25
+==, {Fonctionnement)
+Appliquer le cäble positif (+) de la batterie à la borne 4
+| et le câble négatif (—) 4 la borne 5 puis vérifier que le moteur
+£ fonctionne.
+
+Remplacer le moteur quand le fonctionnement n'est pas
+conforme aux spécifications.
+
+[
+ep—
+
+Système de commande de clignotants et de feux
+de détresse
+
+1. VÉRIFIER LES COMMANDES
+(Commande de clignotants)
+
+Se reporter à l'inverseur feux de route- croisement/coin-
+mande de clignotants, page EC-23.
+
+(Commande de feux de détresse)
+
+L'AELEI
+
+Coupé
+cit 1 3 | a | s | 6 | 11 | 2
+Position de la cominande 2
+Conduite Arrèt O0) 0-0
+è gauche En tanctigrl ho | oo ts | 40
+Conduite Arrèt Lau ma C0
+stsrcssmiss] à droits En lonctonl Las | als Ce»:
+Except. Coupé
+—— 2 15 [8 | 7 | 8 | g | 1
+$ 211 Position de ls commande l
+16/8 [el{s{st sons témoin lArrét Pr & 5
+, rouge En lonction], ©—40 œ S 2 Ge
+é : avec témoin fArrÈt Et 2 S a
+En fanction nirsmaio2l rouge En function] © # - —À- a Les mm 2
+Remplacer la commande quand la continuité n'est pas con-
+forme aux spécifications.
+2. VÉRIFICATION DE LA CENTRALE CLIGNOTANTE
+{ai Appliquer le câbie positif | +) de la batterie à la borne
+12 1 2 et le cèble négatif (—) à la borne 1.
+il t (b} Relier les deux lampes de clignotant en parallèle de
+7 Fr fi l'une à l’autre aux bornes 1 à 3 et vérifier que tes lam-
+fr) pes clignotent,
+3 à © N.B.: Les clignotants doivent clignoter suivant une fré-
+quence de 60 à 120 fois à la minute,
+L de ëll dt wW Le nombre des clignotements dépassera 140 fois à la
+RL T0CN. Ce cipnorats à ) BERG minute si l'une des lampes de clignotants avant ou arrière
+
+révèle une coupure de circuit.
+
+Remplacer la centrale clignotante quand le fonctionnement
+n'est pas conforme aux spécifications,
+

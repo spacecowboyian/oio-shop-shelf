@@ -1,0 +1,78 @@
+BM-68 ENSEMBLE BOITE DE VITESSES MANUELLE ET PONT AVANT — Boîte de vitesses S50
+
+Côté moteur du
+
+CMO00S
+
+CMO10s CMOIGS
+
+10.
+
+REPOSER LA BAGUE DE SYNCHRONISATION, L'EN-
+TRETOISE, LES ROULEMENTS À GALETS CYLINDRIQUES,
+LE PIGNON DE QUATRIÈME ET LE ROULEMENT À BILLES
+RADIAL
+
+(8) Reposer l'enitretoise.
+
+{b}_ Enduire les roulements à galets cylindriques de liquide
+de boîte de vitesses AFT.
+
+{c) Monter la bague de synchronisation sur le pignon et
+faire coïncider les rainures de la bague avec les
+clavettes de sélection.
+
+{d} Reposer le pignon de quatrième et le roulement à billes
+radial à l'aide de l'outil spécial SST.
+
+SST 09608-20012 (09608-03070)
+
+REPOSER L'ANNEAU ÉLASTIQUE
+
+Choisir un anneau élastique favorisant un minimum de jeu
+axial et le monter sur l'arbre,
+
+Repère Epaisseur en mm
+A 2,15 — 2,20
+B 2,20 — 2,25
+€ 2,25 — 2.30
+D 2,30 — 2,35
+E 2,35 — 2,40
+
+MESURER LE JEU AXIAL DU PIGNON DE QUATRIÈME
+
+Mesurer le jeu axial du pignon de quatrième à l'aide d’un
+jeu de cales d'épaisseur.
+
+Jeu nominal: 0,20 — 0,45 mm
+
+INTRODUIRE LE MOYEU D'EMBRAYAGE NO. 1 DANS LE
+MANCHON BALADEUR
+
+(8) Remonter le moyeu d'embrayage et les clavettes de
+sélection sur le manchon baladeur.
+
+(lb) Reposer les ressorts des clavettes de sélection ën
+prenant soin de les placer sous les clavettes de
+sélection.
+
+MESURES DE PRÉCAUTION: Effectuer le tierçage ap-
+proprié des ressorts de clavette de sélection de telle sorte
+que leurs coupes ne se trouvent pas dans le même
+alignement.
+
+REPOSER L'ENSEMBLE BAGUE DE BUTÉE, PIGNON DE
+PREMIÈRE, ROULEMENT À GALETS CYLINDRIQUES,
+BAGUE DE SYNCHRONISATION ET MANCHON
+BALADEUR NO. 1 SUR L'ARBRE DE SORTIE
+
+{a} Enduire les rouiements à galets cylindriques de liquide
+de boîte de vitesses AFT.
+
+{b) Monter la bague de synchronisetion sur le pignon et
+faire coïncider les rainures de la bague avec les
+clavettes de séléction.
+
+{c)  Reposer le pignon de première etie manchon baladeur
+No. 1 à l'aide d’une presse.
+

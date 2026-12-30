@@ -1,0 +1,104 @@
+ENSEMBLE BOITE DE VITESSES
+BA-14 AUTOMATIQUE ET PONT AVANT Dépannage
+
+Essai sur route
+
+Gamme D Complètement
+
+uv
+P ouvert
+R
+à _ [=
+Le) =
+2
+[5
+
+ATIH1S
+
+0-0
+2243)
+
+Patinage ?
+Choc ?
+
+AT2817
+
+Bruit anormal ?
+Vibrations ?
+
+AT2816
+
+1© GG
+
+AT2515
+
+MESURE DE PRÉCAUTION: Cet essai doit être effectué
+quand l'huile de 18 boîte de vitesses a atteint sa tempéra-
+ture normale de fonctionnement (50 — 80°C).
+
+ESSAI EN GAMME D
+
+Passer en gamme D et tout en roulant et conservant là
+pédale d'accélérateur pressée de la même facon pour que
+le papillon des gaz soit complètement ouvert, vérifier les
+points suivants.
+
+{al Vérifier que le passage au rapport supérieur 1-2 et 2-3
+a lieu normalement mais aussi que les seuils de pas-
+sage de rapport sont conformes à ceux représentés
+sur le diagramme de changement automatique de rap-
+port (Se reporter à la page BA-17).
+
+ESTIMATION
+
++ Quand le passage au rapport supérieur 1-2 n'a pas
+lieu:
+La soupape de régulateur est défectueuse
+Le tiroir de passage 1-2 est coincé
+
+* Quand le passage au rapport supérieur 2-3 n’a pas
+lieu:
+Le tiroir de passage 2-3 est coincé
+
++ Si le seuil dé passage est anormal:
+Le oâble d'accélération est déréglé
+Le papillon des gaz, les tiroirs de passage 1-2 et
+2-3, et d'autres pièces sont défectueux
+
+{b) Suivant le même principe, contrôler les chocs et le
+patinage lors du passage au rapport supérieur des
+gammes 1-2 et 2-3,
+
+ESTIMATION
+
++ Sile choc ressenti est brutal:
+La pression de canalisation est trop élevée
+L'sccumulateur est défectueux
+La bille de retenue est défectueuse
+
+(c) Vérifier si des bruits inhabituels et des vibrations anor-
+males se produisent en 3ème de la gamme D.
+
+N.B.: Rechercher minutieusement l’origine des bruits inha-
+bituels et des vibrations anormales car ils peuvent égale-
+ment provenir d'un déséquilibre de l'arbre de transmission,
+du différentiel, des pneumatiques, du convertisseur de cou-
+ple ou d'autres organe.
+
+(d) Tout en roulant en 3ème de la gamme D, vérifier que
+les limites de vitesse de rétrogradaton par kick-down
+des passages 3-1 et 3-2 sont conformes à celles indi-
+quées par les courbes de changement automstique de
+rapport (Se reporter à la page BA-17).
+
+ESTIMATION
+
+» Quand les limites de vitesse de rétrogradation par
+kick-down ne sont pas respectées:
+Le câble d'accélération est déréglé
+Le papillon des gaz, les tiroirs de passage 1-2 et
+2-3, et d'autres pièces sont défectueux
+
+(e} Vérifier si un choc ou un patinage anormal se produit
+lors de l8 rétrogradation par kick-down.
+

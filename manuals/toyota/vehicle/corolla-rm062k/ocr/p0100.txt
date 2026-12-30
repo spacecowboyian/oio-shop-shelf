@@ -1,0 +1,56 @@
+ENSEMBLE BOITE DE VITESSES __ Différentiel (Boîtes de vitesses
+MANUELLE ET PONT AVANT C40, C50, C52 et S50) BM-81
+
+Côté carter de différentiel
+TAGO1G TAOGBT
+
+TAO0tS
+
+T40070
+
+140020
+
+{g) Reposer au plus vite la couronne sur le carter de
+différentiel.
+
+(h)  Reposer des plaquettes d'arrêt et des boulons d'as-
+Semblage neufs. Serrer uniformément et progressive-
+ment les boulons d'assemblage au couple de serrage
+prescrit.
+
+Couple de serrage: 985 cm.kg (97 Nm)
+
+{]  Fréiner les plaquettes d'arrêt à l'aide d'une broche et
+d'un marteau.
+
+N.B.: Fréiner une griffe en la repliant contre une des sur-
+faces de l'écrou. Ne freiner que la moitié de la partie ser-
+rée de la griffe qui est en contact avec la partie saïllante
+de l'écrou.
+
+RÉGLAGE DU JEU RÉACTIF DE DENTURE
+
+1.
+
+VÉRIFIER LE JEU RÉACTIF DE DENTURE DE PIGNON
+PLANÉTAIRE
+
+Mesurer le jeu réactif de denture d'un pignon planétaire tout
+en repoussant un des pignons vers le carter.
+
+Jeu réactif de denture nominal: 0,05 — 0,20 mm
+
+Remonter une bague de butée d'épaisseur appropriée sur
+les pignons planétaires quand le jeu réactif de denture ne
+Se situe pas dans les limites spécifiées.
+
+DÉMONTER LE CARTER DE DIFFÉRENTIEL
+
+ie) Chasser la goupille d'arrêt de l'axe de pignon en
+procédant du côté où la couronne est installée.
+
+(b) Extraire l'axe de pignon du carter.
+
+(c) Extraire les deux pignons satellites et les deux pignons
+planétaires avec les quatre bagues de butée du carter.
+

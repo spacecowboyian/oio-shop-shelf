@@ -1,0 +1,46 @@
+DIRECTION — Colonne de direction (Colonne de direction basculante)
+
+12. REPOSER LES DEUX PLAQUES DE LEVIER DE DIRECTIC
+BASCULANTE
+
+Reposer les deux plaques de levier de direction bascultantæ
+
+Couple de serrage:
+Côté levier de direction basculante
+80 om.kg (7,8 N-m)
+Côté boulon de direction
+100 cm.kg 110 N-m)
+
+. REPOSER LES DEUX RESSORTS DE COMPRESSION
+(8) Reposer les deux entretoises sur chaque ressort.
+{b) Reposer les deux ressorts.
+
+(c}) Reposer les deux boulons.
+Couple de serrage: 80 cm.kg (7,8 N:m)
+
+- REPOSER LES DEUX RESSORTS DE TRACTION
+
+. REPOSER LE TUBE-ENVELOPPE SUPÉRIEUR DE COLONNE
+
+(a) Reposer le tube enveloppe supérieur avec les deux
+boulons à tête conique.
+
+(b) Serrer les boulons jusqu'à ce que les têtes se cassent:
+
+K1662
+
+. VÉRIFIER LE FONCTIONNEMENT OÙ LEVIER DE DIREC-
+TION BASCULANTE ET DU SUPPORT
+
+(a) Vérifier qu'il n'existe aucun jeu axial ni longitudinal
+en bout d'arbre principal.
+
+(b} Après avoir placé l'arbre principal en position neutre,
+tirer sur le levier de contrôle d'inclinsison et vérifier
+que l'arbre principal remonte bien jusqu'à la position
+supérieure maximum.
+
+Amener l'arbre principal à la position inférieure maxi-
+mum et qu'il est solidement bloqué dans cette
+position.
+

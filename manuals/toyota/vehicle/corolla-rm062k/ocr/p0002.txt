@@ -1,0 +1,61 @@
+\
+
+AVANT-PROPOS
+
+Ce manuel de réparation a été rédigé dans le but de fournir tou-
+tes les informations nécessaires relatives aux travaux de répa-
+
+ration et d'entretien général du châssis et de la carrosserie de ÿ
+la TOYOTA COROLLA,
+Modèles applicables: Séries EE90, 97 #
+Séries AE92
+
+Séries CE90 |
+
+En ce qui concerne les autres données d'entretien et de répara- |
+
+tion de la TOYOTA COROLLA qui n'apparaissent-pas dans le
+présent manuel, veuillez vous reporter aux manuels de répara-
+tion suivants.
+
+Nom du manuel No. Pub.
+
++ Manuels de réparation de moteur 1E, 36259K
+2E & 2E-C |
+
++ Manuels de réparation de moteur 4A-F RMO63K
+& 4A-GE |
+
++ 1C, 2C & 2C-T Engine Repair Manual RMO25E
+[Manuels de réparation de moteur 1C,
+2C & 2C-T]
+
++ Manuels de réparation de boîtes de RMO58K
+vitesses automatiques A130L, A131,
+A131L, A132, A132L, A140L &
+
+A140E
++ Corolla Electrical Wiring Diagram EWDO042E
+(Schéma de câblage électrique de PE of
+Corolla| .
++ Connaissances fondamentales et 36950K
+réparation de climatiseur
+
++ Corolla New Car Festures (for General) NCFO22E T
+(Caractéristiques de nouveau modèle {
+Corolla (toutes zones] .
+
++ Caractéristiques de nouveau modèle NCFO23K
+Corolle (pour l'Europe) :
+
+5
+Toutes les informations contenues dans ce manuel sont Le fi
+
+rées des informations les plus récentes obtenues au momen FAT #
+de la publication. Cependant, les caractéristiques techniques € ll
+les méthodes de travail peuvent être modifiées sans préavis
+
+TOYOTA MOTOR CORPORATION
+
+2%
+

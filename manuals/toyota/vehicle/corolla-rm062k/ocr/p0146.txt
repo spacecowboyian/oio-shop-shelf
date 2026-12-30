@@ -1,0 +1,73 @@
+SUSPENSION ET ESSIEU — Moyeu d'essieu avant
+
+SE-11
+
+| FA06:8
+
+CRE LUN
+
+FAD24?
+
+Fa1:02
+
+4.
+
+REPOSE DU MOYEU D'ESSIEU AVANT
+{Se reporter à la page SE-7)
+
+1.
+
+REPOSER LE MOYEU D'ESSIEU
+
+(a)  Reposer une cage interne de roulement neuve (inté-
+rieure) dans le moyeu d'essieu.
+
+{(b) Reposer le moyeu d'essieu dans la fusée d'essieu à
+l'aide de l'outil spécial SST,
+
+SST 09310-35010
+
+REPOSER L'ANNEAU ÉLASTIQUE D'OUVERTURE
+
+Se servir d'une paire de pinces à anneau élastique pour
+reposer l'anneau élastique d'ouverture sur la fusée d'essieu.
+REPOSER LE JOINT D'ÉTANCHÉITÉ D'HUILE INTERNE
+
+(a) Reposer un joint d'étanchéité d'huile neuf dans la
+fusée d'essieu en se servant de l’outil spécial SST.
+
+SST. 09608-10010 et 09710-14012 (09710-00050)
+
+{b}  Enduire les surfaces de contact de |a lèvre du joint
+d'étanchéité d'huile et du derni-srbre de roue de
+graisse MP.
+
+REPOSER LE DÉFLECTEUR
+
+Reposer un déflecteur neuf dans la fusée d'essieu à l'aide
+de l'outil spécial SST,
+
+SST 09218-46010
+
+Le 7
+
+RÈPOSER LA ROTULE SUR LA FUSÉE D'ESSIEU
+
+(a)  Serrer provisoirement l'écrou. ;
+
+Couple de serrage: 200 cm.kg (20 Nm) —_
+{b) Déposer l'écrou. =
+ic) Déposer et serrer un écrou neuf.
+
+Couple de serrage: 1.300 om.kg (127 Nm)
+
+à
+
+REPOSER LA FUSÉE D'ESSIEU SUR LE BRAS INFÉRIEUR
+DE SUSPENSION
+
+Reposer le moyeu d' essieu sir le bras inférieur de suspen-
+sion et remonter provisoirement l'écrou.
+
+ne.
+

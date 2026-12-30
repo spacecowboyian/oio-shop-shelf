@@ -1,0 +1,83 @@
+EC-78 CIRCUITS ÉLECTRIQUES DE LA CARROSSERIE — Système de condamnation de porte
+
+——
+
+SYSTÈME DE CONDAMNATION DE POR
+Description du système
+
+Battorie + |. céniscuur on soruie mou Solénoïde de condamnation do po8
+, 3 L GEL.
++ (côté conducteur) 1} Mayor
+5 : Autres
+
+GRO nEAEAR
++ Uniaunmant G.c.c. [3 non
+
+Coupe-cirouit commande
+
+FL 80A FL 404 { 1 30 À
+(ALT AMI] électrique de glace
+
+sé —|
+Relais de
+
+condamnation
+
+L,
+nes:
+Ë L
+
+7
++ jCATO passager El
+
+SIER AIO
+
+—_—
+_ 2
+x du M) la  &
+
+L) æ R
+ne ee 2 +} +)
+
+Commando de
+condamnation de porte f
+F Commande de condamnoetion de porto (Tyve C} Cantasteur de serrure
+(Type A) Mypeht
+RTE 4 (==)
+he | Es ipsea +21
+L  ——— FA
+
+Relais de condamnation de porte A € É
+
+M1247
+214,1 Valid 5H.12 2 LES
+19,2 8E1747 NEt748
+
+Le courant circule de la batterie à la borne 2 du relais de la commande de condamnation de porte.
+Des exemples de fonctionnement de la commande de condamnation de porte sont indiqués ci-après.
+
+1.
+
+Fonctionnement en mode LOCK
+
+Dès que la commande de condamnation de porte où le contacteur de serrure est placé en position ‘LOCK!
+
+une continuité est établie entre la borne 6 du relais de commande de condamnation de porte et la ma
+de la carrosserie.
+
+Ensuite, le relais de commande de condamnation de porte entre en fonction et permet au courant de
+circuler de l8 façon suivante: borne 2 — borne 4 du relais de commande de condamnation de parts
++ solénoïdes de Serrure — borne 3 — borne 10 du relais de commande de condamnation dé porte =
+la masse de la carrosserie de sorte que tous les solénoïdes de serrure se placent en position LOCK:
+
+Fonctionnement en mode UNLOCK
+
+Dès que la commande de condamnation de porte ou le contacteur de serrure est placé en position
+“UNLOCK””', une continuité est établie entre la borne 13 du relais de commande de condamnation
+porte et la masse de la carrosserie.
+
+Ensuite, le relais de commande de condamnation de porte entre en fonotion et permet au courant de
+circuler de la façon suivante: borne 2 — borne 3 du relais de commande de condamnation de HOTTE
+—+ solénoïdes de serrure — borne 4 + borne 10 du relais de commande de condamnation de porte =
+la masse de la carrosserie de sorte que tous les solénoïdes de serrure se placent en position UNLOCK:
+

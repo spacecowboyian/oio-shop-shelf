@@ -1,0 +1,54 @@
+BM-40
+
+ENSEMBLE BOITE DE VITESSES MANUELLE ET PONT AVANT — ANT es
+
+£3821 MT0077
+
+RS9e7 (3022
+
+ESA 85912
+
+Lt
+
+AU BESOIN, REMPLACER LE JOINT D'ÉTANCHÉITÉ
+D'HUILE AVANT DE L'ARBRE MOTEUR
+
+(a) Reposer le roulement avant de l'arbre moteur.
+
+{b} Dégager le joint d'étanchéité d'huile à l'aide de l'outil
+spécial SST.
+
+SST 09308-00010
+
+(c) Emmancher un joint d'étanchéité d'huile neuf à l'aide
+de l'outil spécial SST.
+
+SST 09608-12010 (09608-00020, 09608-00040)
+Profondeur de montage: 15,6 — 16,0 mm
+
+(d) Enduire la lèvre du joint d'étanchéité d'huile de graisse
+MP.
+
+(e)  Reposer le roulement avant de l'arbre moteur.
+
+AU BESOIN, REMPLACER LE JOINT D'ÉTANCHÉITÉ
+D'HUILE MONTÉ DU CÔTÉ GAUCHE
+
+(a) Chasser le joint d'étanchéité d'huile à l'aide d'un
+tournevis.
+
+{b)  Emmancher un joint d'étanchéité d'huile neuf à l'aide
+de l'outil spécial SST.
+
+SST 09350-32013 (09351-32111, 09351-32130)
+Profondeur de montage: 2,1 — 2,7 mm
+
+{c) Enduire la lèvre du joint d'étanchéité d'huile de graisse
+MP.
+
+AU BESOIN, REMPLACER LE JOINT D‘ÉTANCHÉITÉ
+D'HUILE MONTÉ DU CÔTÉ DROIT
+
+(a)  Dégager le joint d'étanchéité d'huile en faisant levier
+dessus à l'aide d'un tournevis.
+

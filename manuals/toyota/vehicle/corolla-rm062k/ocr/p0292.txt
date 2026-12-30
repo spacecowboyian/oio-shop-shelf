@@ -1,0 +1,85 @@
+DIRECTION — Direction assistée (Boîtier de direction)
+
+DR-59
+
+@"""
+
+Roulement
+
+&.
+
+Ecrou
+
+SA2218 SROGST
+
+42:22
+
+ÉR2123
+
+10.
+
+11.
+
+12:
+
+REPOSER LE JOINT D'ÉTANCHÉÈITÉ D'HUILE ET
+L'ANNEAU ÉLASTIQUE
+
+(a)  Reposer un joint d'étanchéité d'huile neuf en se ser-
+vant de l'outil spécial SST.
+
+SST 09612-220111
+
+(b) Reposer un anneau élastique avec une paire de pin-
+ces à anneau élastique,
+
+REPOSER L'ENTRETOISE, LE ROULEMENT INFÉRIEUR ET
+L'ÉCROU AUTOSERRANT SUR L'ARBRE DE DISTRIBU-
+TEUR HYDRAULIQUE
+
+(a) Déposer l'entretoise et le roulement sur l'arbre du dis-
+tributeur hydraulique.
+
+{b) Immobiliser le distributeur hydraulique en se servant
+de l'outil spécial SST et reposer et serrer un écrou
+autosserant au couple prescrit.
+
+SST 09616-00010
+Couple de serrage: 600 cm.kg (59 Nm)
+
+REPOSER LE CHAPEAU DE BOÎTIER DE CRÉMAILLÈRE
+
+(8) Enduire de l'étanchéifiant liquide sur 2 ou 3 filets du
+chapeau de boîtier.
+
+Etanchéifiant:
+Pièce No, 08833-00080, THREE BOND 1344, LOC-
+TITE 242 ou un produit équivalent
+
+(b) Reposer et serrer le chapeau de boîtier au couple
+
+prescrit.
+Couple de serrage: 700 cm.kg (69 Nm)
+
+(c) Freinerles deux étéments du chapeau de boîtier avec
+un marteau et un burin.
+
+REPOSER LA CUVETTE DU GUIDE DE CRÉMAILLÈRE, LE
+GUIDE DE CRÉMAILLÈRE ET LE RESSORT DE GUIDE DE
+CRÉMAILLÈRE
+
+RÉGLER LA PRÉCHARGE TOTALE
+
+(3) Enduire de l'étanchéifiant liquide sur 2 ou 3 filets du
+couvercle de ressort de crémaillère.
+
+Etanchéifiant:
+Pièce No. 08833-00080, THREE BOND 1344, LOC-
+TITE 242 ou un produit équivalent.
+
+(b)  Reposer et serrer le couvercle de ressort à l'aide de
+l'outil spécial SST,
+
+SST 09612-24013 (09612-10022)
+Couple de serrage: 250 cm.kg (25 N-m)
+
