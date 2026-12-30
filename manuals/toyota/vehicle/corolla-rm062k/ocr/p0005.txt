@@ -1,0 +1,61 @@
+IN-2 INTRODUCTION — Mode d'emploi de ce manuel
+
+MODE D'EMPLOI DE CE MANUEL
+
+Le titre du chapitre ainsi que le nom du paragraphe principal sont
+rappelés en haut de chaque page pour faciliter vos recherches
+dans le manuel,
+
+Un INDEX est imprimé sur la première page de chaque chapitre
+pour vous servir de guide dans la recherche de l'organe devent
+subir les travaux.
+
+Des MESURES DE PRÉCAUTIONS sont communiquées au début
+de chaque chapitre et sont applicables à tous les travaux de répa-
+ration qui sont mentionnés dans le chapitre concerné. Avant de
+commencer un travail quel qu'il soit, veuillez lire attentivement
+ces mesures de précautions.
+
+Des tableaux de DÉPANNAGE sont affectés à chaque système
+afin de faciliter les diagnostics des défaillances et retrouver leur
+origine. La réparation à effectuer pour chaque cause possible
+est indiquée dans la colonne des remèdes de façon à trouver
+une solution immédiate.
+
+MÉTHODE DE TRAVAIL
+
+La majeure partie des descriptions commencent par Une illus-
+tration d'ensemnble. Celle-ci nomme les pièces constitutives, leur
+implantation et leur assemblage réciproque.
+
+Exemple:
+
+Axe d'articulation d'étrier
+—— Réservoir
+Agraïe de fixation
+
+* = € é ©) { 130113 | =
+
+à L
+|
+
+'
+
+(]
+
+1
+
+{ ces
+
+\) Etrier
+Tige de poussée
+Anneau élastique
+| Hondelie
+Piston
+
+Maître-cylindre
+
+: Couple de serrage
+
+© Pièce non-réutilisable 10068
+

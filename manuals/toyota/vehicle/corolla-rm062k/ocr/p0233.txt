@@ -1,0 +1,72 @@
+CIRCUIT DE FREINAGE — Compensateur
+
+COMPENSATEUR (COMPENSATEUR PI
+
+VÉRIFICATION DE LA PRESSION DU LIQUIDE DE
+FREIN
+
+1.  BRANCHER UN MANOMÈTRE DE LIQUIDE AU COMPEN-
+SATEUR P
+
+Pression de maître-cylindre Pression de cylindre récepteur de roue arrière
+Pression de = :
+
+[osrare récepreur]
+
+de roue avant
+
+Compensateur P
+
+un17228
+
+PURGER LE MANOMÈTRE DE LIQUIDE
+AUGMENTER LA PRESSION DU MAÎTRE-CYLINDRE ET
+
+VÉRIFIER LA PRESSION DU CYLINDRE RÉCEPTEUR DE
+ROUE ARRIÈRE
+
+Caractéristiques techniques
+
+Pression de maïtre-cylindre Pression de cylindre récepteur de roue arrière
+
+15 kg/em? (1,471 kPa)
+
+15 kg/em* (1.471 kPa)
+
+80 kg/em* (7.845 kPa)
+
+39 kg/om? (3.825 kPa)
+
+Excepté
+4A-GE
+
+Europe
+
+20 kg/em? (1.961 kPa)
+
+20 kgfem2 (1.961 kPa)
+
+80 kg/om? (7.845 kPa)
+
+42 kg/om? (4.119 kPa)
+
+Excepté
+Europe
+
+20 kg/om? 11.961 kPa)
+
+20 kg/cm* (1.961 kPa)
+
+80 kg/em? (7.845 kPa)
+
+35 kg/em? (3.432 kPa)
+
+Remplacer le compensateur P quand {a pression relevée au
+niveau du cylindre récepteur de roue arrière est anormale:
+
+PURGER LE CIRCUIT DE FREINAGE
+
+VÉRIFIER QU'AUCUNE FUITE DE LIQUIDE DE FREIN N'A
+
+LIEU
+

@@ -1,0 +1,73 @@
+CIRCUIT DE FREINAGE — SerVofrein
+
+REPOSE DU SERVOFREIN
+{Se reporter à la page FR-13)
+
+1.
+
+RÉGLER LA LONGUEUR DE LA TIGE DE POUSSÉE DU SER-
+VOFREIN
+
+(a) Installer l'outil spécial SST sur le maeître-cylindre avec
+le joint et faire descandre l'axe jusqu'à ce que son
+extrémité effleure le piston.
+
+SST 09737-00010
+
+(b) Retourner l'outil spécial SST et l'installer sur le ser-
+vofrein.
+
+SST 09737-00010
+
+(c) Mesurer l'écartement entre la tige de poussée de ser-
+vofrein et la tête d'axe (SST).
+
+Ecartement: O mm
+
+(d) Régler la longueur de la tige de poussée du servofrein
+jusqu'à ce que la tige de poussée effleute la tête de
+l'axe.
+
+REPOSER LE SERVOFREIN, LE JOINT ET LA CHAPE
+(a) Reposer le servofrein et le joint.
+
+{b) Reposer la chape,
+
+{c)  Reposer et serrer les écrous de fixation du servofrein
+au couple prescrit.
+
+Couple de serrage: 130 cm.kg (13 N:m)
+
+ACCOUPLER LA CHAPE À LA PÉDALE DE FREIN
+
+introduire l'axe d'articulation de chape dans la chape et la
+pédale de frein puis reposer l'agrafe de fixation en place
+sur l'axe d'’articulation.
+
+REPOSER LE RESSORT DE RAPPEL DE PÉDALE DE FREIN
+
+REPOSER LE MAÎTRE-CYLINDRE ET LE RACCORD À TROIS
+VOIES
+
+REPOSER LE SUPPORT DE CARTOUCHE (4A-GE VERSION
+CONDUITE À GAUCHE)
+
+REBRANCHER LA CONDUITE FLEXIBLE À DÉPRESSION
+AU SERVOFREIN
+
+REMPLIR LE RÉSERVOIR DE FREIN DE LIQUIDE DE FREIN
+ET PURGER LE CIRCUIT DE FREINAGE
+{Se reporter à la page FR-7)
+
+VÉRIFIER SI DES FUITES DE LIQUIDE DE FREIN SE PRO-
+DUISENT
+
+. VÉRIFIER ET RÉGLER LA PÉDALE DE FREIN
+
+{Se reporter à la page FR-6)
+
+- EÉFFECTUER LES ESSAIS DE FONCTIONNEMENT
+
+HABITUELS
+{Se reporter à la page FR-7)
+

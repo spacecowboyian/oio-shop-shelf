@@ -1,0 +1,81 @@
+_ENSEMBLE BOITE DE VITESSES MANUELLE ET PONT AVANT — Boîté dle vitesses S50 BM-57
+
+LESRES
+
+SM003S SM00I2
+
+SMOOGE SMDO! 7
+
+DÉMONTAGE DE LA BOÎTE DE VITESSES
+(Se reporter aux pages BM-54 à 56)
+
+1.
+
+11.
+
+12.
+
+DÉPOSER LA FOURCHETTE DE BUTÉE DE DÉBRAYAGE,
+LA BUTÉE DE DÉBRAYAGE ET LE PIGNON MENÉ DE
+L'INDICATEUR DE VITESSE
+
+DÉPOSER LE CONTACTEUR DE FEUX DE RECUL
+
+Déposer le contacteur de feux de recul en se servant de
+l'outil spécial SST.
+
+SST 09817-16011
+DÉPOSER LA CAGE DE BUTÉE DE DÉBRAYAGE
+
+DÉPOSER LE COUVERCLE DE CARTER DE BOÎTE DE VI-
+TESSES
+
+DÉPOSER LE BOULON DE FIXATION DE LA FOURCHETTE
+NO, 3
+
+MESURER LE JEU LATÉRAL DU PIGNON DE CINQUIÈME
+Mesurer le jeu latéral à l'aide d’un comparateur à cadran.
+Jeu nominal: 0,20 — 0,40 mm
+
+Jeu maximum: 0,45 mm
+
+DÉPOSER LES ENSEMBLES À BILLE DE VERROUILLAGE
+NO, 1 ET NO. 2
+
+Desserrer le contre-écrou et retirer les billes de verrouillage.
+DÉPOSER LE LEVIER COUDÉ
+
+DÉPOSER L'ENSEMBLE DE LEVIER SÉLECTEUR ET DE
+CHANGEMENT DE VITESSE
+
+. DÉPOSER LE CONTRE-ÉCROU
+
+(a)  Engager l'engrenage à double engrénement.
+
+{b) Défreiner le contre-écrou, né-
+{&) Déposer le contre-écrou.
+
+N.B: Le contre-écrou possède un pas à gauche.
+
+(d) Libérer l'engrenage à double engrénement.
+
+DÉPOSER L'ENSEMBLE DE MANCHON BALADEUR NO. 3
+ET LA FOURCHETTE NO. 3
+
+(8) Se munir de deux tournevis et d'un marteau pour déga-
+ger l'anneau élastique.
+
+{b) Déposer la plaque de retenue de clavette de change-
+ment de vitesse.
+
+{c) Retirer le boulon de la fourchette No. 3.
+
+(d) Se servir des trois boulons d'assemblage de carter et
+serrer progressivement les boulons puis déposer
+l'ensembie du manchon baladeur No. 3 et la four-
+chette.
+
+DÉPOSER LE PIGNON DE CINQUIÈME, LA BAGUE DE
+SYNCHRONISATION, LES ROULEMENTS À GALETS
+CYLINDRIQUES ET L'ENTRETOISE
+

@@ -1,0 +1,56 @@
+EC-30 CIRCUITS ÉLECTRIQUES DE LA CARROSSERIE — Essuie-glaces et Lave-glaces
+Dépannage
+Page
+Anomañes Causes possibles Remèdes
+Avant | À
+Leg ossuie-glaces ne Le fusible WIPER à sauté Remplacer le fusible-et vérifier s'il EC-3 EC-3
+lonctionnent pus où n'y & pas de court-cirouit
+reviennent ën position Le moteur d'assuis-placs est défectueux Vérifier le moteur EC-32 EC-33
+d'arrêt La commande d'essuie.glocs #st défecturuss | Vérifier la commande EC-30 | EC-30
+Céblage ou masse défectueuse Effectuer les réparations nécessaires
+Les #ssuie-glsces Le reins d'essuie-glace ent défectueux Vérifier ln relais EC-33
+refusent de fonctionner La commande d'essuis-glace est défectueuse | Vérifier lu commonde EC-30 | EC-30
+slide MMEmRONt | Lo none d'essule-gloces est défectueux Vérifier lé moteur EC:32 EC-33
+L Câblage où masse défectuvuse Effectuer lus répurations nécussaires
+Les lovu-glaces ne Conduite Roxibli de lave-glace ou buse encressés | Effectuer les répurationc nécessaires
+fonctionnent pas Le moteur de lave-glace est défectueux | Remplacer le moteur EC:34 | EC34
+La commandé dé 1sve-glèce est défectueusé Vérifier la commande EC-30 EC-30
+Câblage défectueux Effectuer les réparations nécessaires
+. .
+Remplacement de dispositif
+Se reporter à la commande combinée, page EC-21
+Vérification de dispositif
+Système d'’essuie-glace
+1. VÉRIFICATION DE LA COMMANDE
+(Commande d'essuie-glace et de lave-glace de
+brise/continuité)
+Borne (couleur) 4 7 18 | 8 | 186
+Position de la commande \| LR) | (LB) |ILO) | (LW)| (L} | 18h
+MIST le” es)
+OFF ms
+Essuie-glace| INT te
+LO ©
+HI ou 7, |
+Lave-glace SE
+u ON +
+
+{Commande d'essuie-glace et de lave-glace de lunette
+
+SEE pie let jsjajalsi)| |
+Hs ss op) |
+
+LIEU]
+
+arrière/continuité)
+Borne (couleur) i 2 10 16
+
+Position de ls commande \| (GY) | (V} | (Or) | (B}
+Lave-giace o © i
+OFF
+INT ts
+ON © 5
+Leve-glace ©— 5
+
+Remplacer la commande si les résultats dé continuité ne
+sont pas conformes aux spécifications.
+

@@ -1,0 +1,64 @@
+DIRECTION — Direction assistée (Pompe de direction assistée) DR-49
+
+sa2206
+
+BA2240
+
+£na2a8
+
+11.
+
+12:
+
+13.
+
+14.
+
+15.
+
+{Pour le moteur 4A-F)
+REPOSER LE RÉSERVOIR ET LA PLATINE DE FIXATION
+
+ta) Reposer un joint torique neuf sur lé réservoir.
+
+(b) Reposer le réservoir et la platine de fixation et serrer
+les boulons d'assemblage au couple prescrit.
+
+Couple de serrage: 130 em.kg (13 Nm)
+
+(Except. le moteur 4A-F)
+REPOSER LE RACCORD DE LUMIÈRE D'ASPIRATION
+
+ta)  Reposer un joint torique neuf sur le raccord de lumière
+d'aspiration.
+
+(b) Reposer le raccord de lumière d'aspiration dans le
+logement.
+
+(ce) Reposer et serrer le boulon de raccord au couple
+prescrit.
+
+Couple de serrage: 130 cm.kg (13 N:m)
+
+REPOSER LA SOUPAPE RÉGULATRICE D'AIR
+
+Reposer une cuvette de raccord neuve et serrer la soupape
+au couple prescrit.
+
+Couple de serrage: 370 cm.kg (36 N-m)
+
+(Pour les moteurs 2E, 4A-F)
+REPOSER LA POULIE D'ENTRAÎNEMENT
+
+(8) introduire la clavette Woodruff sur l'arbre.
+(b) _ Reposer la poulie d'entraînement et l'écrou sur l'arbre.
+
+(c) Serrer l'écrou au couple prescrit tout en immobilisant
+la poulie à l'aide de l'outil spéciai SST.
+
+SST 09616-30020
+Couple de serrage: 440 cm.kg (43 N-m)
+
+(Pour le moteur 1C}
+REPOSER LE COUVERCLE DE POULIE
+

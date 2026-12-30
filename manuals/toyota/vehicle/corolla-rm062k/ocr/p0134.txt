@@ -1,0 +1,82 @@
+ENSEMBLE BOITE DE VITESSES __ Convertisseur de couple
+AUTOMATIQUE ET PONT AVANT et plateau d'entrainement BA-29
+
+ATDB)
+
+ATiS04
+
+hT2821
+
+217820
+
+CONVERTISSEUR DE COUPLE ET
+PLATEAU D'ENTRAÎNEMENT
+
+NETTOYER LE CONVERTISSEUR
+
+Si la boîte de vitesses est sale, le convertisseur de couple
+et le radiateur d'huile de boîte de vitesses doivent être soi-
+gneusement rincés à l'aide du produit de nettoyage de boîte
+de vitesses.
+
+VÉRIFICATION DU CONVERTISSEUR DE COUPLE
+ET DU PLATEAU D'ENTRAÎNEMENT
+
+F,
+
+VÉRIFIER L'EMBRAYAGE À ROUE LIBRE DE CONVERTIS-
+SEUR DE COUPLE
+
+(a) introduire l'outil spécial SST dans la cage interne de
+l'embrayage à roue libre.
+
+SST 09350-32013 (09351-32010)
+
+(b) introduire l'outil spécial SST de telle sorte qu'il vienne
+se placer dans l’encoche du moyeu de convertisseur
+et dans la cage externe de l'embrayage à roue libre.
+
+SST 09350-32013 (09351-32020)
+
+(c) Après avoir placé le convertisseur de couple en posi-
+tion stable, l'embrayage à roue libre doit se bloquer
+quand il est tourné dans le sens inverse des aiguilles
+d'une montre et doit tourner librement quand il est
+tourné dans le sens des aiguilles d'une montre.
+
+Au besoin, nettoyer le convertisseur et refaire la même ins-
+pection de l'embrayage à roue libre. Remplacer le conver-
+tisseur de couple si l'embréyage ne satisfait pas aux essais.
+
+MESURER L'OVALISATION DU PLATEAU D'ENTRAÎNE-
+MENT ET INSPECTER LA COURONNE
+
+Installer un comparateur à cadran et mesurer l'ovalisation
+du plateau d'entraînement, Remplacer le plateau d'entrai-
+nement si l'ovalisation est supérieure à 0,20 mm où si la
+couronne est endommagée. Prendre soin à l'orientation des
+bagues d'épaisseur lors de la repose d'un plateau d'entraf-
+nement neuf et resserrer les boulons au couple prescrit.
+
+Couple de serrage: 650 cm.kg (64 N:m)
+
+MESURER L'OVALISATION DU MANCHON DE CONVER-
+TISSEUR DE COUPLE
+
+(a) Assembler provisoirement le convertisseur de coûple
+et la plateau d'entraînement. Installer un comparateur
+à cadran.
+
+Corriger l'écart en modifiant l'orientation de montage du
+convertisseur de couple si l'ovalisation est supérieure à
+0,30 mm, Si l'excès d'ovalisation ne peut pas être rsttrapé
+en procédant de cette façon, remplacer le convertisseur
+de couple,
+
+N.B.: Repérer la position du convertisseur de couple pour
+être certain de le reposer précisément dans sa position
+d'origine.
+
+(b) Séparer le convertisseur de couple du plateau d'entraf-
+nement.
+

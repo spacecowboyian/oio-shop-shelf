@@ -1,0 +1,626 @@
+pdf_page,printed_page,chapter,topic,review_status
+1,Cover,01-front-matter.md,Toyota Corolla chassis and body repair manual,scan-checked
+2,Foreword,01-front-matter.md,Foreword,scan-checked
+3,Contents,01-front-matter.md,Toyota Corolla chassis and body repair manual — contents,scan-checked
+4,IN-1,02-introduction.md,Introduction — contents,scan-checked
+5,IN-2,02-introduction.md,Using the manual and reading an exploded view,scan-checked
+6,IN-3,02-introduction.md,"Using procedure headings, specifications and warnings",scan-checked
+7,IN-4,02-introduction.md,Vehicle identification and general service precautions,scan-checked
+8,IN-5,02-introduction.md,General service instructions — continued,scan-checked
+9,IN-6,02-introduction.md,Vehicle jacking and support points,scan-checked
+10,IN-7,02-introduction.md,Abbreviations used in this manual,scan-checked
+11,EM-1,03-clutch.md,Clutch — contents,scan-checked
+12,EM-2,03-clutch.md,Clutch troubleshooting,scan-checked
+13,EM-3,03-clutch.md,Clutch pedal inspection and adjustment,scan-checked
+14,EM-4,03-clutch.md,Clutch master cylinder — components and removal,scan-checked
+15,EM-5,03-clutch.md,Clutch master cylinder — inspection and installation,scan-checked
+16,EM-6,03-clutch.md,Clutch release cylinder,scan-checked
+17,EM-7,03-clutch.md,Clutch assembly — removal and disc inspection,scan-checked
+18,EM-8,03-clutch.md,"Flywheel, diaphragm spring, release bearing and clutch installation",scan-checked
+19,EM-9,03-clutch.md,Clutch diaphragm finger alignment and lubrication,scan-checked
+20,BM-1,04-manual-transaxle.md,Manual transaxle and front final drive — contents,scan-checked
+21,BM-2,04-manual-transaxle.md,"Manual transaxle design, gear engagement and lubricant",scan-checked
+22,BM-3,04-manual-transaxle.md,Formed-in-place gasket and transaxle troubleshooting,scan-checked
+23,BM-4,04-manual-transaxle.md,Transaxle removal and installation — overview,scan-checked
+24,BM-5,04-manual-transaxle.md,"C40, C50 and C52 — transaxle case and differential components",scan-checked
+25,BM-6,04-manual-transaxle.md,"C40, C50 and C52 — selector shafts, detents and case covers",scan-checked
+26,BM-7,04-manual-transaxle.md,"C40, C50 and C52 — input shaft, output shaft and reverse idler",scan-checked
+27,BM-8,04-manual-transaxle.md,"C40, C50 and C52 transmission disassembly — steps 1–10",scan-checked
+28,BM-9,04-manual-transaxle.md,"C40, C50 and C52 transmission disassembly — steps 11–20",scan-checked
+29,BM-10,04-manual-transaxle.md,"C40, C50 and C52 transmission disassembly — steps 21–25",scan-checked
+30,BM-11,04-manual-transaxle.md,"C40, C50 and C52 transmission disassembly — shaft components",scan-checked
+31,BM-12,04-manual-transaxle.md,"C40, C50 and C52 — first gear and selector disassembly",scan-checked
+32,BM-13,04-manual-transaxle.md,"C40, C50 and C52 — shaft and synchronizer inspection",scan-checked
+33,BM-14,04-manual-transaxle.md,"C40, C50 and C52 — fork clearance and front shaft bearings",scan-checked
+34,BM-15,04-manual-transaxle.md,"C40, C50 and C52 — oil seals and differential bearing races",scan-checked
+35,BM-16,04-manual-transaxle.md,"C40, C50 and C52 — control shaft seal, speedometer seal and reverse restrict pin",scan-checked
+36,BM-17,04-manual-transaxle.md,"C40, C50 and C52 transmission assembly — input shaft",scan-checked
+37,BM-18,04-manual-transaxle.md,"C40, C50 and C52 — fourth gear and output shaft assembly",scan-checked
+38,BM-19,04-manual-transaxle.md,"C40, C50 and C52 — first and second gear end play",scan-checked
+39,BM-20,04-manual-transaxle.md,"C40, C50 and C52 — differential side bearing preload",scan-checked
+40,BM-21,04-manual-transaxle.md,"C40, C50 and C52 — shafts and forks",scan-checked
+41,BM-22,04-manual-transaxle.md,"C40, C50 and C52 — reverse gear and case sealing",scan-checked
+42,BM-23,04-manual-transaxle.md,"C40, C50 and C52 — detents and fifth gear",scan-checked
+43,BM-24,04-manual-transaxle.md,C50 and C52 fifth-gear hub and output shaft locknut,scan-checked
+44,BM-25,04-manual-transaxle.md,Shift and select lever assembly,scan-checked
+45,BM-26,04-manual-transaxle.md,"Shift lever, case cover and release bearing retainer",scan-checked
+46,BM-27,04-manual-transaxle.md,"Clutch release fork, reverse light switch and speedometer gear",scan-checked
+47,BM-28,04-manual-transaxle.md,C140 and C150 — transaxle case and differential components,scan-checked
+48,BM-29,04-manual-transaxle.md,"C140 and C150 — case covers, levers and shift forks",scan-checked
+49,BM-30,04-manual-transaxle.md,"C140 and C150 — shafts, gears and bearings",scan-checked
+50,BM-31,04-manual-transaxle.md,C140 and C150 transmission disassembly — steps 1–7,scan-checked
+51,BM-32,04-manual-transaxle.md,C140 and C150 transmission disassembly — steps 8–12,scan-checked
+52,BM-33,04-manual-transaxle.md,C140 and C150 transmission disassembly — steps 13–18,scan-checked
+53,BM-34,04-manual-transaxle.md,"C140 and C150 — removal of fork shafts, gear trains and differential",scan-checked
+54,BM-35,04-manual-transaxle.md,C140 and C150 — gear clearances and fourth gear removal,scan-checked
+55,BM-36,04-manual-transaxle.md,C140 and C150 — disassembling the shaft assemblies,scan-checked
+56,BM-37,04-manual-transaxle.md,C140 and C150 — disassembling the shift and select lever,scan-checked
+57,BM-38,04-manual-transaxle.md,"C140 and C150 — shaft journals, runout and synchronizers",scan-checked
+58,BM-39,04-manual-transaxle.md,C140 and C150 — fork clearance and front shaft bearings,scan-checked
+59,BM-40,04-manual-transaxle.md,C140 and C150 — input shaft and left side oil seals,scan-checked
+60,BM-41,04-manual-transaxle.md,"C140 and C150 — right seal, side bearing races and shaft cover seals",scan-checked
+61,BM-42,04-manual-transaxle.md,C150 reverse restrict pin,scan-checked
+62,BM-43,04-manual-transaxle.md,C140 and C150 — input shaft reassembly,scan-checked
+63,BM-44,04-manual-transaxle.md,C140 and C150 — fourth gear and output shaft assembly,scan-checked
+64,BM-45,04-manual-transaxle.md,C140 and C150 — first and second gears,scan-checked
+65,BM-46,04-manual-transaxle.md,C140 and C150 — fourth driven gear and differential preload,scan-checked
+66,BM-47,04-manual-transaxle.md,C140 and C150 — shaft and fork installation,scan-checked
+67,BM-48,04-manual-transaxle.md,C140 and C150 — reverse mechanism and case,scan-checked
+68,BM-49,04-manual-transaxle.md,"C140 and C150 — detents, bearings and retainer",scan-checked
+69,BM-50,04-manual-transaxle.md,C150 fifth gear — installation and end play,scan-checked
+70,BM-51,04-manual-transaxle.md,C140 and C150 — output locknut and selector assembly,scan-checked
+71,BM-52,04-manual-transaxle.md,C140 and C150 — shift and select lever installation,scan-checked
+72,BM-53,04-manual-transaxle.md,"C140 and C150 — cover, release fork and reverse switch",scan-checked
+73,BM-54,04-manual-transaxle.md,S50 transaxle — case and fifth gear components,scan-checked
+74,BM-55,04-manual-transaxle.md,"S50 transaxle — shafts, shift forks and differential",scan-checked
+75,BM-56,04-manual-transaxle.md,S50 — output shaft and shift lever components,scan-checked
+76,BM-57,04-manual-transaxle.md,S50 disassembly — release components and fifth gear,scan-checked
+77,BM-58,04-manual-transaxle.md,S50 disassembly — case and reverse gear,scan-checked
+78,BM-59,04-manual-transaxle.md,S50 — fork shafts and gear train removal,scan-checked
+79,BM-60,04-manual-transaxle.md,S50 — measured gear clearances and input shaft disassembly,scan-checked
+80,BM-61,04-manual-transaxle.md,S50 — output shaft and shift lever disassembly,scan-checked
+81,BM-62,04-manual-transaxle.md,"S50 — shift lever disassembly, continued",scan-checked
+82,BM-63,04-manual-transaxle.md,"S50 — shaft journal diameters, runout and synchronizer clearance",scan-checked
+83,BM-64,04-manual-transaxle.md,S50 — fork-to-sleeve clearance and front bearings,scan-checked
+84,BM-65,04-manual-transaxle.md,S50 — oil seals and differential side bearing races,scan-checked
+85,BM-66,04-manual-transaxle.md,"S50 — selector seal, speedometer seal and reverse restrict pin",scan-checked
+86,BM-67,04-manual-transaxle.md,S50 reassembly · input shaft and third gear,scan-checked
+87,BM-68,04-manual-transaxle.md,S50 reassembly · fourth gear and first gear,scan-checked
+88,BM-69,04-manual-transaxle.md,S50 reassembly · output shaft stack and end play,scan-checked
+89,BM-70,04-manual-transaxle.md,S50 differential side bearing starting preload,scan-checked
+90,BM-71,04-manual-transaxle.md,S50 reassembly · shaft installation and reverse shift lever,scan-checked
+91,BM-72,04-manual-transaxle.md,"S50 reassembly · reverse idler, shift forks and case",scan-checked
+92,BM-73,04-manual-transaxle.md,S50 reassembly · rear bearing retainer and fifth gear,scan-checked
+93,BM-74,04-manual-transaxle.md,S50 reassembly · fifth-gear sleeve and shaft locknut,scan-checked
+94,BM-75,04-manual-transaxle.md,S50 selector mechanism and control-shaft cover,scan-checked
+95,BM-76,04-manual-transaxle.md,S50 reassembly · detents and end cover,scan-checked
+96,BM-77,04-manual-transaxle.md,S50 final assembly · release bearing and switches,scan-checked
+97,BM-78,04-manual-transaxle.md,Gearshift lever and control cables,scan-checked
+98,BM-79,04-manual-transaxle.md,"C40, C50, C52 and S50 differential · removal",scan-checked
+99,BM-80,04-manual-transaxle.md,"C40, C50, C52 and S50 · side bearing and ring gear replacement",scan-checked
+100,BM-81,04-manual-transaxle.md,"C40, C50, C52 and S50 · ring gear installation and side gear backlash",scan-checked
+101,BM-82,04-manual-transaxle.md,"C40, C50, C52 and S50 · differential assembly and installation",scan-checked
+102,BM-83,04-manual-transaxle.md,C140 and C150 differential · removal and exploded view,scan-checked
+103,BM-84,04-manual-transaxle.md,C140 and C150 differential · replacing side bearing and ring gear,scan-checked
+104,BM-85,04-manual-transaxle.md,C140 and C150 · side gear backlash adjustment,scan-checked
+105,BM-86,04-manual-transaxle.md,C140 and C150 · differential selection and installation,scan-checked
+106,BA-1,05-automatic-transaxle.md,Automatic transaxle and differential — contents,scan-checked
+107,BA-2,05-automatic-transaxle.md,A131L and A132L automatic transaxles — torque converter,scan-checked
+108,BA-3,05-automatic-transaxle.md,Planetary gearset operation,scan-checked
+109,BA-4,05-automatic-transaxle.md,Hydraulic control system,scan-checked
+110,BA-5,05-automatic-transaxle.md,Troubleshooting sequence,scan-checked
+111,BA-6,05-automatic-transaxle.md,General troubleshooting chart,scan-checked
+112,BA-7,05-automatic-transaxle.md,"General troubleshooting chart, continued",scan-checked
+113,BA-8,05-automatic-transaxle.md,Preliminary ATF checks and replacement,scan-checked
+114,BA-9,05-automatic-transaxle.md,"Throttle cable, selector, neutral start switch and idle",scan-checked
+115,BA-10,05-automatic-transaxle.md,Stall test,scan-checked
+116,BA-11,05-automatic-transaxle.md,Engagement time lag test,scan-checked
+117,BA-12,05-automatic-transaxle.md,Hydraulic test — line pressure,scan-checked
+118,BA-13,05-automatic-transaxle.md,Hydraulic test — governor pressure,scan-checked
+119,BA-14,05-automatic-transaxle.md,D-range road test,scan-checked
+120,BA-15,05-automatic-transaxle.md,"Road tests — downshift, lockup, 2 and L ranges",scan-checked
+121,BA-16,05-automatic-transaxle.md,"Road tests — low, reverse and park",scan-checked
+122,BA-17,05-automatic-transaxle.md,Automatic shift curves,scan-checked
+123,BA-18,05-automatic-transaxle.md,Elements applied in each gear,scan-checked
+124,BA-19,05-automatic-transaxle.md,On-vehicle valve body removal,scan-checked
+125,BA-20,05-automatic-transaxle.md,"Valve body removal, continued",scan-checked
+126,BA-21,05-automatic-transaxle.md,Valve body installation,scan-checked
+127,BA-22,05-automatic-transaxle.md,"Oil tubes, strainer, magnets and pan",scan-checked
+128,BA-23,05-automatic-transaxle.md,"Drain plug, fluid and throttle cable removal",scan-checked
+129,BA-24,05-automatic-transaxle.md,Throttle cable installation and adjustment,scan-checked
+130,BA-25,05-automatic-transaxle.md,Governor removal and installation,scan-checked
+131,BA-26,05-automatic-transaxle.md,Speedometer driven gear oil seal,scan-checked
+132,BA-27,05-automatic-transaxle.md,Automatic transaxle removal and installation,scan-checked
+133,BA-28,05-automatic-transaxle.md,Torque converter installation depth,scan-checked
+134,BA-29,05-automatic-transaxle.md,Torque converter and drive plate checks,scan-checked
+135,BA-30,05-automatic-transaxle.md,Oil pump seal and O-ring replacement,scan-checked
+136,SE-1,06-suspension-and-axle.md,Suspension and axle — contents,scan-checked
+137,SE-2,06-suspension-and-axle.md,Suspension troubleshooting,scan-checked
+138,SE-3,06-suspension-and-axle.md,Wheel alignment — preliminary checks and chassis height,scan-checked
+139,SE-4,06-suspension-and-axle.md,"Front wheel alignment — turning angle, camber, caster and toe",scan-checked
+140,SE-5,06-suspension-and-axle.md,Front wheel toe-in and side slip,scan-checked
+141,SE-6,06-suspension-and-axle.md,Rear wheel alignment,scan-checked
+142,SE-7,06-suspension-and-axle.md,Front axle hub components,scan-checked
+143,SE-8,06-suspension-and-axle.md,Front hub removal (SE-7),scan-checked
+144,SE-9,06-suspension-and-axle.md,Front hub disassembly (SE-7),scan-checked
+145,SE-10,06-suspension-and-axle.md,Front hub bearing removal and reassembly,scan-checked
+146,SE-11,06-suspension-and-axle.md,Front hub reassembly and installation (first SE-11 scan),scan-checked
+147,SE-11,06-suspension-and-axle.md,Front hub reassembly and installation (second SE-11 scan),scan-checked
+148,SE-12,06-suspension-and-axle.md,Completing front hub installation,scan-checked
+149,SE-13,06-suspension-and-axle.md,Replacing a front wheel stud,scan-checked
+150,SE-14,06-suspension-and-axle.md,Front drive shafts — components (SE-14),scan-checked
+151,SE-15,06-suspension-and-axle.md,Front drive shaft removal,scan-checked
+152,SE-16,06-suspension-and-axle.md,"Front drive shaft removal, continued",scan-checked
+153,SE-17,06-suspension-and-axle.md,Differential side gear shaft and oil seal,scan-checked
+154,SE-18,06-suspension-and-axle.md,Front drive shaft disassembly,scan-checked
+155,SE-19,06-suspension-and-axle.md,"Front drive shaft disassembly, continued",scan-checked
+156,SE-20,06-suspension-and-axle.md,"Front drive shaft reassembly, continued",scan-checked
+157,SE-21,06-suspension-and-axle.md,"Front drive shaft reassembly, continued",scan-checked
+158,SE-22,06-suspension-and-axle.md,Front drive shaft installation,scan-checked
+159,SE-23,06-suspension-and-axle.md,"Front drive shaft installation, continued",scan-checked
+160,SE-24,06-suspension-and-axle.md,"Front drive shaft installation, continued",scan-checked
+161,SE-25,06-suspension-and-axle.md,Front suspension components,scan-checked
+162,SE-26,06-suspension-and-axle.md,Front strut assembly removal (SE-25),scan-checked
+163,SE-27,06-suspension-and-axle.md,Removing the front coil spring and checking the damper,scan-checked
+164,SE-28,06-suspension-and-axle.md,Installing the assembled front strut,scan-checked
+165,SE-29,06-suspension-and-axle.md,Completing front strut installation and checking lower ball joint,scan-checked
+166,SE-30,06-suspension-and-axle.md,Ball joint rotational torque and lower arm removal,scan-checked
+167,SE-31,06-suspension-and-axle.md,"Automatic transmission left lower arm, and rear arm bushing",scan-checked
+168,SE-32,06-suspension-and-axle.md,Completing lower arm installation,scan-checked
+169,SE-33,06-suspension-and-axle.md,Front stabilizer bar and link,scan-checked
+170,SE-34,06-suspension-and-axle.md,"Rear hub and carrier components, MacPherson strut type",scan-checked
+171,SE-35,06-suspension-and-axle.md,Rear hub bearing inspection and carrier removal,scan-checked
+172,SE-36,06-suspension-and-axle.md,Rear hub bearing replacement,scan-checked
+173,SE-37,06-suspension-and-axle.md,"Rear hub seal, axle and carrier installation",scan-checked
+174,SE-38,06-suspension-and-axle.md,Completing rear hub and carrier installation,scan-checked
+175,SE-39,06-suspension-and-axle.md,"Rear suspension components, MacPherson strut type",scan-checked
+176,SE-40,06-suspension-and-axle.md,"Rear MacPherson strut removal, disassembly and inspection",scan-checked
+177,SE-41,06-suspension-and-axle.md,Rear strut reassembly and suspension arm installation,scan-checked
+178,SE-42,06-suspension-and-axle.md,"Rear trailing rod and stabilizer, MacPherson suspension",scan-checked
+179,SE-43,06-suspension-and-axle.md,"Rigid leaf-spring rear axle, hub and shaft",scan-checked
+180,SE-44,06-suspension-and-axle.md,Leaf-spring rear axle spindle inspection and hub reassembly,scan-checked
+181,SE-45,06-suspension-and-axle.md,Leaf-spring rear hub bearing preload,scan-checked
+182,SE-46,06-suspension-and-axle.md,Rigid leaf-spring rear suspension and damper,scan-checked
+183,SE-47,06-suspension-and-axle.md,"Leaf spring removal, installation and bushing replacement",scan-checked
+184,FR-1,07-brakes.md,Braking system,scan-checked
+185,FR-2,07-brakes.md,Precautions,scan-checked
+186,FR-3,07-brakes.md,"Brake troubleshooting, continued",scan-checked
+187,FR-4,07-brakes.md,"Brake troubleshooting, continued",scan-checked
+188,FR-5,07-brakes.md,"Brake troubleshooting, continued",scan-checked
+189,FR-6,07-brakes.md,Brake pedal inspection and adjustment,scan-checked
+190,FR-7,07-brakes.md,Brake booster operating test,scan-checked
+191,FR-8,07-brakes.md,"Bleeding the brake system, continued",scan-checked
+192,FR-9,07-brakes.md,Brake master cylinder removal,scan-checked
+193,FR-10,07-brakes.md,Master cylinder components and disassembly,scan-checked
+194,FR-11,07-brakes.md,Master cylinder inspection and assembly,scan-checked
+195,FR-12,07-brakes.md,Master cylinder installation,scan-checked
+196,FR-13,07-brakes.md,Brake booster removal,scan-checked
+197,FR-14,07-brakes.md,AISIN brake booster — components and disassembly,scan-checked
+198,FR-15,07-brakes.md,AISIN booster disassembly and gasoline-engine check valve inspection,scan-checked
+199,FR-16,07-brakes.md,Diesel check valve inspection and AISIN booster assembly,scan-checked
+200,FR-17,07-brakes.md,"AISIN brake booster assembly, continued",scan-checked
+201,FR-18,07-brakes.md,JKC brake booster — components and disassembly,scan-checked
+202,FR-19,07-brakes.md,"JKC brake booster disassembly, inspection and assembly",scan-checked
+203,FR-20,07-brakes.md,"JKC brake booster assembly, continued",scan-checked
+204,FR-21,07-brakes.md,Brake booster installation,scan-checked
+205,FR-22,07-brakes.md,Vacuum pump — components and removal,scan-checked
+206,FR-23,07-brakes.md,Vacuum pump disassembly and inspection,scan-checked
+207,FR-24,07-brakes.md,Vacuum pump inspection and assembly,scan-checked
+208,FR-25,07-brakes.md,Vacuum pump installation,scan-checked
+209,FR-26,07-brakes.md,Front disc brake components and pad replacement,scan-checked
+210,FR-27,07-brakes.md,"Front pad replacement, continued",scan-checked
+211,FR-28,07-brakes.md,"Front caliper removal, dismantling and lining inspection",scan-checked
+212,FR-29,07-brakes.md,Front disc inspection and caliper reassembly,scan-checked
+213,FR-30,07-brakes.md,Front caliper installation,scan-checked
+214,FR-31,07-brakes.md,Rear drum brake components and removal,scan-checked
+215,FR-32,07-brakes.md,Rear drum brake removal and inspection,scan-checked
+216,FR-33,07-brakes.md,"Rear drum brake inspection, continued",scan-checked
+217,FR-34,07-brakes.md,Rear drum brake assembly,scan-checked
+218,FR-35,07-brakes.md,"Rear drum brake assembly, continued",scan-checked
+219,FR-36,07-brakes.md,Rear drum brake adjustment and completion,scan-checked
+220,FR-37,07-brakes.md,Rear disc brake components and pad replacement,scan-checked
+221,FR-38,07-brakes.md,"Rear disc brake pad replacement, continued",scan-checked
+222,FR-39,07-brakes.md,Rear disc pads and caliper removal,scan-checked
+223,FR-40,07-brakes.md,"Rear disc caliper body disassembly, continued",scan-checked
+224,FR-41,07-brakes.md,Rear disc caliper disassembly and inspection,scan-checked
+225,FR-42,07-brakes.md,Rear disc replacement and caliper assembly,scan-checked
+226,FR-43,07-brakes.md,"Rear caliper assembly, continued",scan-checked
+227,FR-44,07-brakes.md,"Rear caliper adjusting bolt, operation check and piston",scan-checked
+228,FR-45,07-brakes.md,Rear caliper assembly and installation,scan-checked
+229,FR-46,07-brakes.md,Completing rear caliper installation,scan-checked
+230,FR-47,07-brakes.md,Load-sensing proportioning valve,scan-checked
+231,FR-48,07-brakes.md,Load-sensing proportioning valve pressure and removal,scan-checked
+232,FR-49,07-brakes.md,Load-sensing proportioning valve removal and installation,scan-checked
+233,FR-50,07-brakes.md,Proportioning valve (P valve) pressure test,scan-checked
+234,DR-1,08-steering.md,Steering chapter contents,scan-checked
+235,DR-2,08-steering.md,"Steering precautions, troubleshooting and on-vehicle check",scan-checked
+236,DR-3,08-steering.md,Steering column assembly removal and installation,scan-checked
+237,DR-4,08-steering.md,Non-tilt steering column components,scan-checked
+238,DR-5,08-steering.md,Non-tilt steering column disassembly,scan-checked
+239,DR-6,08-steering.md,Non-tilt steering column inspection and repair,scan-checked
+240,DR-7,08-steering.md,Non-tilt steering column reassembly (DR-4),scan-checked
+241,DR-8,08-steering.md,Tilt steering column components,scan-checked
+242,DR-9,08-steering.md,Tilt steering column disassembly (DR-8),scan-checked
+243,DR-10,08-steering.md,"Tilt column disassembly, continued",scan-checked
+244,DR-11,08-steering.md,"Tilt column disassembly, continued",scan-checked
+245,DR-12,08-steering.md,Tilt steering column inspection and repair,scan-checked
+246,DR-13,08-steering.md,Tilt steering column reassembly (DR-8),scan-checked
+247,DR-14,08-steering.md,"Main shaft, steering pivots and upper column jacket",scan-checked
+248,DR-15,08-steering.md,"Tilt lever, pawls and bushing selection",scan-checked
+249,DR-16,08-steering.md,Completing tilt column assembly,scan-checked
+250,DR-17,08-steering.md,Manual steering gear removal and installation,scan-checked
+251,DR-18,08-steering.md,Manual steering gear components and disassembly,scan-checked
+252,DR-19,08-steering.md,"Manual gear disassembly, continued",scan-checked
+253,DR-20,08-steering.md,Removing the pinion and rack,scan-checked
+254,DR-21,08-steering.md,Manual steering gear inspection and repair,scan-checked
+255,DR-22,08-steering.md,Manual rack bushing and pinion oil seal,scan-checked
+256,DR-23,08-steering.md,Manual steering gear assembly (DR-18),scan-checked
+257,DR-24,08-steering.md,Manual steering pinion installation and preload,scan-checked
+258,DR-25,08-steering.md,"Rack guide, total preload, rack ends",scan-checked
+259,DR-26,08-steering.md,Completing manual steering gear assembly,scan-checked
+260,DR-27,08-steering.md,Operating principles of power steering,scan-checked
+261,DR-28,08-steering.md,Power steering diagnosis and vane pump service,scan-checked
+262,DR-29,08-steering.md,Vane pump wear and steering gear overhaul precautions,scan-checked
+263,DR-30,08-steering.md,"Steering piston and control valve rings, preload",scan-checked
+264,DR-31,08-steering.md,Power steering drive belt deflection,scan-checked
+265,DR-32,08-steering.md,Belt tension and power steering fluid level,scan-checked
+266,DR-33,08-steering.md,Replacing power steering fluid,scan-checked
+267,DR-34,08-steering.md,Bleeding the power steering and installing the pressure gauge,scan-checked
+268,DR-35,08-steering.md,Power steering pressure and steering effort,scan-checked
+269,DR-36,08-steering.md,"Power steering pump removal and installation, 2E and 4A-F",scan-checked
+270,DR-37,08-steering.md,"Power steering pump removal and installation, 4A-GE and 1C",scan-checked
+271,DR-38,08-steering.md,Pressure hose connection and drive belt,scan-checked
+272,DR-39,08-steering.md,Power steering vane pump components,scan-checked
+273,DR-40,08-steering.md,Power steering pump disassembly,scan-checked
+274,DR-41,08-steering.md,"Flow valve, spring seat and rear housing",scan-checked
+275,DR-42,08-steering.md,"Pump rear plate, shaft, cam ring, vanes and rotor",scan-checked
+276,DR-43,08-steering.md,Pump shaft clearance and vane inspection,scan-checked
+277,DR-44,08-steering.md,"Flow control valve, spring and pump oil seal",scan-checked
+278,DR-45,08-steering.md,Replacing the pump union seat,scan-checked
+279,DR-46,08-steering.md,Vane pump assembly (DR-39),scan-checked
+280,DR-47,08-steering.md,"Pump shaft, cam ring, vanes and rear housing",scan-checked
+281,DR-48,08-steering.md,Pump shaft preload and pressure port assembly,scan-checked
+282,DR-49,08-steering.md,Completing pump assembly,scan-checked
+283,DR-50,08-steering.md,Left-hand-drive power steering gear removal and installation,scan-checked
+284,DR-51,08-steering.md,Left-hand-drive power steering gear components and disassembly,scan-checked
+285,DR-52,08-steering.md,Left-hand-drive power steering gear disassembly,scan-checked
+286,DR-53,08-steering.md,"Left-hand-drive control valve, cylinder end stop and rack removal",scan-checked
+287,DR-54,08-steering.md,"Left-hand-drive rack, shaft and bushing inspection",scan-checked
+288,DR-55,08-steering.md,Left-hand-drive rack piston and control valve Teflon rings,scan-checked
+289,DR-56,08-steering.md,Sizing the valve rings and replacing a union seat,scan-checked
+290,DR-57,08-steering.md,Left-hand-drive power steering gear assembly (DR-51),scan-checked
+291,DR-58,08-steering.md,"Left-hand-drive rack, cylinder seals and control valve",scan-checked
+292,DR-59,08-steering.md,"Left-hand-drive control valve seal, housing cap and guide",scan-checked
+293,DR-60,08-steering.md,"Left-hand-drive total preload, rack ends and boots",scan-checked
+294,DR-61,08-steering.md,"Left-hand-drive rack boots, tie rods and cylinder pipes",scan-checked
+295,DR-62,08-steering.md,Right-hand-drive power steering gear removal and installation,scan-checked
+296,DR-63,08-steering.md,Right-hand-drive steering gear removal and installation details,scan-checked
+297,DR-64,08-steering.md,Right-hand-drive power steering gear components,scan-checked
+298,DR-65,08-steering.md,"Right-hand-drive tie rods, boots and rack ends",scan-checked
+299,DR-66,08-steering.md,"Right-hand-drive guide, housing and control valve removal",scan-checked
+300,DR-67,08-steering.md,"Right-hand-drive cylinder end stop, rack and cylinder seal",scan-checked
+301,DR-68,08-steering.md,"Right-hand-drive rack, control valve seal and upper bearing inspection",scan-checked
+302,DR-69,08-steering.md,Right-hand-drive upper oil seal and lower/center bearings,scan-checked
+303,DR-70,08-steering.md,Right-hand-drive rack bushing oil seal and piston rings,scan-checked
+304,DR-71,08-steering.md,Right-hand-drive control valve Teflon rings and union seat,scan-checked
+305,DR-72,08-steering.md,Right-hand-drive power steering gear reassembly (DR-64),scan-checked
+306,DR-73,08-steering.md,"Right-hand-drive rack bushing, cylinder stop and leak test",scan-checked
+307,DR-74,08-steering.md,Right-hand-drive valve and housing assembly,scan-checked
+308,DR-75,08-steering.md,Right-hand-drive rack guide and total preload,scan-checked
+309,DR-76,08-steering.md,"Right-hand-drive rack ends, boots and tie rods",scan-checked
+310,DR-77,08-steering.md,Right-hand-drive steering cylinder pressure pipes and air control valve,scan-checked
+311,EC-1,12-body-electrical.md,Body electrical systems — contents,scan-checked
+312,EC-2,12-body-electrical.md,General information — wire colours and harness connectors,scan-checked
+313,EC-3,12-body-electrical.md,Resetting the circuit breaker; replacing fuses and fusible links,scan-checked
+314,EC-4,12-body-electrical.md,Fuse precautions and coupe headlight-control warning,scan-checked
+315,EC-5,12-body-electrical.md,"Voltage, continuity and resistance checks",scan-checked
+316,EC-6,12-body-electrical.md,Locating a short circuit,scan-checked
+317,EC-7,12-body-electrical.md,Body electrical component locations — engine compartment and steering column,scan-checked
+318,EC-8,12-body-electrical.md,Body electrical component locations — dashboard and seat,scan-checked
+319,EC-9,12-body-electrical.md,Body electrical component locations — relay and breaker locations,scan-checked
+320,EC-10,12-body-electrical.md,"Body electrical component locations — doors, sliding roof and hatch",scan-checked
+321,EC-11,12-body-electrical.md,Fuse and relay blocks,scan-checked
+322,EC-12,12-body-electrical.md,Ignition switch continuity,scan-checked
+323,EC-13,12-body-electrical.md,Lighting — troubleshooting,scan-checked
+324,EC-14,12-body-electrical.md,Coupe retractable headlights — system operation,scan-checked
+325,EC-15,12-body-electrical.md,Daytime running lights — Norway and Sweden,scan-checked
+326,EC-16,12-body-electrical.md,Dim-dip headlight system — United Kingdom,scan-checked
+327,EC-17,12-body-electrical.md,Retractable headlight system — diagnostic sequence,scan-checked
+328,EC-18,12-body-electrical.md,"Daytime running lights — Norway and Sweden, diagnosis",scan-checked
+329,EC-19,12-body-electrical.md,Headlight dimming — diagnostic tables,scan-checked
+330,EC-20,12-body-electrical.md,Headlight adjustment and tail-light idle-up,scan-checked
+331,EC-21,12-body-electrical.md,Combination switch replacement,scan-checked
+332,EC-22,12-body-electrical.md,Combination switch reassembly,scan-checked
+333,EC-23,12-body-electrical.md,Combination switch and lighting relay checks,scan-checked
+334,EC-24,12-body-electrical.md,Retractable headlights — relay and motor,scan-checked
+335,EC-25,12-body-electrical.md,"Retractor motor, hazard switch and flasher",scan-checked
+336,EC-26,12-body-electrical.md,"Daytime lighting relay, Norway and Sweden; UK dim-dip relays",scan-checked
+337,EC-27,12-body-electrical.md,UK dim-dip relay and rear fog lights,scan-checked
+338,EC-28,12-body-electrical.md,"Lights-on reminder, integration relay",scan-checked
+339,EC-29,12-body-electrical.md,Headlight washer,scan-checked
+340,EC-30,12-body-electrical.md,Wipers and washers — diagnosis and switches,scan-checked
+341,EC-31,12-body-electrical.md,Intermittent wiper timing and washer-linked operation,scan-checked
+342,EC-32,12-body-electrical.md,Front wiper motor,scan-checked
+343,EC-33,12-body-electrical.md,Rear wiper motor and relay,scan-checked
+344,EC-34,12-body-electrical.md,Rear wiper relay continued; washer motor and valve,scan-checked
+345,EC-35,12-body-electrical.md,Instrument cluster troubleshooting,scan-checked
+346,EC-36,12-body-electrical.md,"Instrument cluster circuits — coupé, left-hand drive",scan-checked
+347,EC-37,12-body-electrical.md,"Instrument cluster circuits — coupé, right-hand drive",scan-checked
+348,EC-38,12-body-electrical.md,"Instrument cluster circuits — other bodies, left-hand drive, no tachometer, outside Europe",scan-checked
+349,EC-39,12-body-electrical.md,"Instrument cluster circuits — other bodies, left-hand drive, no tachometer, Europe",scan-checked
+350,EC-40,12-body-electrical.md,"Instrument cluster circuits — other bodies, left-hand drive, tachometer, outside Europe, except GT-i",scan-checked
+351,EC-41,12-body-electrical.md,"Instrument cluster circuits — other bodies, left-hand drive, tachometer, Europe, except GT-i",scan-checked
+352,EC-42,12-body-electrical.md,"Instrument cluster circuits — GT-i, other bodies, left-hand drive",scan-checked
+353,EC-43,12-body-electrical.md,"Instrument cluster circuits — other bodies, right-hand drive, no tachometer, outside Europe",scan-checked
+354,EC-44,12-body-electrical.md,"Instrument cluster circuits — other bodies, right-hand drive, no tachometer, Europe",scan-checked
+355,EC-45,12-body-electrical.md,"Instrument cluster circuits — other bodies, right-hand drive, tachometer, outside Europe, except GT-i",scan-checked
+356,EC-46,12-body-electrical.md,"Instrument cluster circuits — other bodies, right-hand drive, tachometer, Europe, except GT-i",scan-checked
+357,EC-47,12-body-electrical.md,"Instrument cluster circuits — GT-i, other bodies, right-hand drive",scan-checked
+358,EC-48,12-body-electrical.md,"Speedometer, odometer, speed sensor and speed alarm",scan-checked
+359,EC-49,12-body-electrical.md,Speed alarm and tachometer,scan-checked
+360,EC-50,12-body-electrical.md,"Tachometer sensor, voltmeter and fuel gauge",scan-checked
+361,EC-51,12-body-electrical.md,Fuel gauge resistance and regulator; tachometer-equipped vehicles,scan-checked
+362,EC-52,12-body-electrical.md,Fuel gauge resistance and coupé sender,scan-checked
+363,EC-53,12-body-electrical.md,"Fuel sender, other bodies; coupé low fuel warning",scan-checked
+364,EC-54,12-body-electrical.md,"Fuel warning lamp and sender switch, other bodies",scan-checked
+365,EC-55,12-body-electrical.md,Fuel warning systems and buzzer,scan-checked
+366,EC-56,12-body-electrical.md,Econodrive indicator and coolant temperature gauge,scan-checked
+367,EC-57,12-body-electrical.md,Coolant temperature gauge resistance,scan-checked
+368,EC-58,12-body-electrical.md,Coolant temperature sender and low oil pressure warning,scan-checked
+369,EC-59,12-body-electrical.md,Oil pressure gauge and sender,scan-checked
+370,EC-60,12-body-electrical.md,Brake warning lamp and switches,scan-checked
+371,EC-61,12-body-electrical.md,Seat belt warning,scan-checked
+372,EC-62,12-body-electrical.md,Door-open indicator and instrument illumination control,scan-checked
+373,EC-63,12-body-electrical.md,"Rear window defogger — faults, idle-up and preparation",scan-checked
+374,EC-64,12-body-electrical.md,Locate and repair a break in the rear defogger grid,scan-checked
+375,EC-65,12-body-electrical.md,Heater troubleshooting and air doors,scan-checked
+376,EC-66,12-body-electrical.md,Heater control and cable adjustment,scan-checked
+377,EC-67,12-body-electrical.md,"Heater relay, resistor, blower switch and motor",scan-checked
+378,EC-68,12-body-electrical.md,"Heater idle-up, 1C engine only",scan-checked
+379,EC-69,12-body-electrical.md,Seat heater circuit operation,scan-checked
+380,EC-70,12-body-electrical.md,"Seat heater switch, elements and thermostat",scan-checked
+381,EC-71,12-body-electrical.md,Power mirrors,scan-checked
+382,EC-72,12-body-electrical.md,Power window system diagram,scan-checked
+383,EC-73,12-body-electrical.md,Power window operation,scan-checked
+384,EC-74,12-body-electrical.md,Power window troubleshooting order,scan-checked
+385,EC-75,12-body-electrical.md,Power window diagnostic checks A–W,scan-checked
+386,EC-76,12-body-electrical.md,Power window master and door switch continuity,scan-checked
+387,EC-77,12-body-electrical.md,"Power window motor, breaker and main relay",scan-checked
+388,EC-78,12-body-electrical.md,Central door locking circuit,scan-checked
+389,EC-79,12-body-electrical.md,Central locking diagnosis,scan-checked
+390,EC-80,12-body-electrical.md,Door lock switches and front actuator,scan-checked
+391,EC-81,12-body-electrical.md,Rear door lock actuator,scan-checked
+392,EC-82,12-body-electrical.md,"Sunroof operation, except coupé",scan-checked
+393,EC-83,12-body-electrical.md,Coupé sunroof relay and limit switch,scan-checked
+394,EC-84,12-body-electrical.md,Coupé sunroof diagnosis,scan-checked
+395,EC-85,12-body-electrical.md,Coupé sunroof diagnosis continued; roof switch checks,scan-checked
+396,EC-86,12-body-electrical.md,Sunroof motor,scan-checked
+397,EC-87,12-body-electrical.md,Audio troubleshooting — no sound from radio or tape,scan-checked
+398,EC-88,12-body-electrical.md,"Audio — speaker checks, missing reception and memory feed",scan-checked
+399,EC-89,12-body-electrical.md,Audio — antenna isolation and one silent speaker,scan-checked
+400,EC-90,12-body-electrical.md,Audio — one silent speaker continued; weak radio reception,scan-checked
+401,EC-91,12-body-electrical.md,Audio — poor radio or cassette sound,scan-checked
+402,EC-92,12-body-electrical.md,"Cassette sound, head cleaning and automatic station search",scan-checked
+403,EC-93,12-body-electrical.md,Analog dashboard clock,scan-checked
+404,CA-1,13-body.md,Body — contents,scan-checked
+405,CA-2,13-body.md,General information — protecting bodywork,scan-checked
+406,CA-3,13-body.md,Hood adjustment,scan-checked
+407,CA-4,13-body.md,Coupe retractable headlamps,scan-checked
+408,CA-5,13-body.md,Front door components — except coupe,scan-checked
+409,CA-6,13-body.md,Front door adjustment and disassembly — except coupe,scan-checked
+410,CA-7,13-body.md,"Front door mirror, armrest and trim removal — except coupe",scan-checked
+411,CA-8,13-body.md,Front door components and glass removal — except coupe,scan-checked
+412,CA-9,13-body.md,Front door glass replacement and reassembly — except coupe,scan-checked
+413,CA-10,13-body.md,Front door reassembly — except coupe,scan-checked
+414,CA-11,13-body.md,Front door trim and handles — except coupe,scan-checked
+415,CA-12,13-body.md,Coupe front door components,scan-checked
+416,CA-13,13-body.md,Coupe front door — adjustment and disassembly,scan-checked
+417,CA-14,13-body.md,"Coupe window regulator, glass and door lock",scan-checked
+418,CA-15,13-body.md,Coupe front door reassembly,scan-checked
+419,CA-16,13-body.md,Coupe front door trim,scan-checked
+420,CA-17,13-body.md,Rear door — components,scan-checked
+421,CA-18,13-body.md,Rear door — adjustment and disassembly,scan-checked
+422,CA-19,13-body.md,"Rear door — trim, glass, regulator and lock",scan-checked
+423,CA-20,13-body.md,Rear door glass replacement and latch installation,scan-checked
+424,CA-21,13-body.md,Rear door reassembly,scan-checked
+425,CA-22,13-body.md,Rear door trim and window crank,scan-checked
+426,CA-23,13-body.md,Luggage compartment lid — adjustment and sedan torsion bar removal,scan-checked
+427,CA-24,13-body.md,Sedan torsion bar installation and coupe removal,scan-checked
+428,CA-25,13-body.md,Coupe luggage compartment lid torsion bar,scan-checked
+429,CA-26,13-body.md,Coupe torsion bar installation — completion,scan-checked
+430,CA-27,13-body.md,"Hatch components — hatchback, liftback and commercial model",scan-checked
+431,CA-28,13-body.md,Hatch adjustment and gas support precautions,scan-checked
+432,CA-29,13-body.md,Outer windshield molding — components,scan-checked
+433,CA-30,13-body.md,"Outer windshield molding removal — sedan, hatchback and commercial",scan-checked
+434,CA-31,13-body.md,"Outer windshield molding installation — sedan, hatchback and commercial",scan-checked
+435,CA-32,13-body.md,Outer windshield molding — liftback and coupe,scan-checked
+436,CA-33,13-body.md,Body side moldings — sedan and hatchback,scan-checked
+437,CA-34,13-body.md,"Body side moldings — liftback, coupe and MacPherson commercial",scan-checked
+438,CA-35,13-body.md,Roof drip and door belt moldings,scan-checked
+439,CA-36,13-body.md,Front door frame molding and quarter-window trim,scan-checked
+440,CA-37,13-body.md,"Quarter vents — sedan, 3-door and 5-door hatchbacks",scan-checked
+441,CA-38,13-body.md,Quarter vents and center pillar garnish,scan-checked
+442,CA-39,13-body.md,"Body side protection molding — materials, storage and removal",scan-checked
+443,CA-40,13-body.md,Side protection molding — installation preparation,scan-checked
+444,CA-41,13-body.md,Side protection molding — mounting and gaps,scan-checked
+445,CA-42,13-body.md,Side protection molding gaps — additional body styles,scan-checked
+446,CA-43,13-body.md,Rear window moldings — sedan and coupe,scan-checked
+447,CA-44,13-body.md,Hatchback and liftback tailgate moldings,scan-checked
+448,CA-45,13-body.md,Hatchback molding installation and liftback removal,scan-checked
+449,CA-46,13-body.md,Liftback tailgate molding,scan-checked
+450,CA-47,13-body.md,"Windshield bonding materials, working time and curing time",scan-checked
+451,CA-48,13-body.md,Windshield components and removal,scan-checked
+452,CA-49,13-body.md,Windshield removal and preparation,scan-checked
+453,CA-50,13-body.md,"Windshield trial fit, dam and primers",scan-checked
+454,CA-51,13-body.md,"Windshield adhesive, installation and leak test",scan-checked
+455,CA-52,13-body.md,Three-door hatchback quarter glass,scan-checked
+456,CA-53,13-body.md,"Three-door hatchback quarter glass removal, continued",scan-checked
+457,CA-54,13-body.md,Three-door hatchback quarter glass installation,scan-checked
+458,CA-55,13-body.md,Five-door hatchback quarter glass,scan-checked
+459,CA-56,13-body.md,Five-door hatchback quarter glass removal,scan-checked
+460,CA-57,13-body.md,Five-door hatchback quarter glass installation,scan-checked
+461,CA-58,13-body.md,Liftback quarter glass — parts and anchor torques,scan-checked
+462,CA-59,13-body.md,Liftback quarter glass removal,scan-checked
+463,CA-60,13-body.md,Liftback quarter glass removal and installation,scan-checked
+464,CA-61,13-body.md,Coupe quarter glass,scan-checked
+465,CA-62,13-body.md,Coupe quarter glass removal and installation,scan-checked
+466,CA-63,13-body.md,"Coupe quarter glass installation, continued",scan-checked
+467,CA-64,13-body.md,Commercial quarter glass,scan-checked
+468,CA-65,13-body.md,Commercial quarter glass removal and installation,scan-checked
+469,CA-66,13-body.md,Sedan and coupe rear window,scan-checked
+470,CA-67,13-body.md,Rear window removal and installation,scan-checked
+471,CA-68,13-body.md,Hatchback and liftback tailgate glass,scan-checked
+472,CA-69,13-body.md,Hatchback and liftback tailgate glass procedures,scan-checked
+473,CA-70,13-body.md,Commercial tailgate glass removal,scan-checked
+474,CA-71,13-body.md,Commercial tailgate glass installation,scan-checked
+475,CA-72,13-body.md,Sliding sunroof — components,scan-checked
+476,CA-73,13-body.md,Sunroof on-vehicle checks and adjustment,scan-checked
+477,CA-74,13-body.md,Sunroof lateral and gap adjustments,scan-checked
+478,CA-75,13-body.md,Sunroof removal,scan-checked
+479,CA-76,13-body.md,Sunroof disassembly and reassembly,scan-checked
+480,CA-77,13-body.md,Sunroof reassembly and installation,scan-checked
+481,CA-78,13-body.md,Sunroof final assembly and panel-only removal,scan-checked
+482,CA-79,13-body.md,Instrument panel components — except coupe,scan-checked
+483,CA-80,13-body.md,Instrument panel removal — except coupe,scan-checked
+484,CA-81,13-body.md,Cluster trim and radio removal — except coupe,scan-checked
+485,CA-82,13-body.md,"Cluster, glove box and heater control removal — except coupe",scan-checked
+486,CA-83,13-body.md,Instrument panel removal — except coupe,scan-checked
+487,CA-84,13-body.md,Instrument panel disassembly and installation — except coupe,scan-checked
+488,CA-85,13-body.md,Coupe instrument panel components,scan-checked
+489,CA-86,13-body.md,Coupe instrument panel removal,scan-checked
+490,CA-87,13-body.md,"Coupe instrument panel removal, continued",scan-checked
+491,CA-88,13-body.md,"Coupe glove box, radio and heater controls",scan-checked
+492,CA-89,13-body.md,"Coupe clock, warning lights and instrument panel",scan-checked
+493,CA-90,13-body.md,Coupe instrument panel disassembly and reassembly,scan-checked
+494,CA-91,13-body.md,Front seats — components and fastener torques,scan-checked
+495,CA-92,13-body.md,Rear seats — except coupe and commercial,scan-checked
+496,CA-93,13-body.md,Coupe rear seat and rear cushion removal,scan-checked
+497,CA-94,13-body.md,Commercial rear seats,scan-checked
+498,CA-95,13-body.md,Seat belts — sedan and liftback,scan-checked
+499,CA-96,13-body.md,Seat belts — three-door and five-door hatchbacks,scan-checked
+500,CA-97,13-body.md,Seat belts — coupe and commercial with MacPherson rear suspension,scan-checked
+501,CA-98,13-body.md,Commercial seat belts — rigid rear axle with leaf springs,scan-checked
+502,CA-99,13-body.md,Seat belt testing,scan-checked
+503,CA-100,13-body.md,Fuel tank and lines — components and torques,scan-checked
+504,CA-101,13-body.md,Fuel tank precautions and inspection,scan-checked
+505,CA-102,13-body.md,Body dimensions — measuring method,scan-checked
+506,CA-103,13-body.md,"Engine compartment — all models, three-dimensional reference dimensions",scan-checked
+507,CA-104,13-body.md,"Underbody — sedan, liftback and MacPherson rear-suspension commercial",scan-checked
+508,CA-105,13-body.md,"Underbody — sedan, liftback and MacPherson rear-suspension commercial, projected dimensions",scan-checked
+509,CA-106,13-body.md,Hatchback underbody — three-dimensional distances,scan-checked
+510,CA-107,13-body.md,Hatchback underbody — projected dimensions,scan-checked
+511,CA-108,13-body.md,Commercial with rigid leaf-spring rear axle — three-dimensional underbody dimensions,scan-checked
+512,CA-109,13-body.md,Commercial with rigid leaf-spring rear axle — projected underbody dimensions,scan-checked
+513,CA-110,13-body.md,"Luggage compartment — sedan and coupe, three-dimensional dimensions",scan-checked
+514,CA-111,13-body.md,"Luggage compartment — liftback and hatchback, three-dimensional dimensions",scan-checked
+515,CA-112,13-body.md,Commercial luggage compartment — three-dimensional dimensions,scan-checked
+516,CL-1,14-air-conditioning.md,Air conditioning — contents,scan-checked
+517,CL-2,14-air-conditioning.md,Refrigeration cycle,scan-checked
+518,CL-3,14-air-conditioning.md,Magnetic clutch control,scan-checked
+519,CL-4,14-air-conditioning.md,A/C wiring — 4A-GE and 2E with power steering,scan-checked
+520,CL-5,14-air-conditioning.md,A/C wiring — right-hand drive with heater,scan-checked
+521,CL-6,14-air-conditioning.md,A/C wiring — 4A-F and non-power-steering 4A-GE/2E,scan-checked
+522,CL-7,14-air-conditioning.md,A/C wiring — right-hand drive with heater,scan-checked
+523,CL-8,14-air-conditioning.md,A/C wiring — 1C diesel,scan-checked
+524,CL-9,14-air-conditioning.md,A/C component locations,scan-checked
+525,CL-10,14-air-conditioning.md,"R-12 precautions, fittings and service equipment",scan-checked
+526,CL-11,14-air-conditioning.md,"Troubleshooting — no cooling, intermittent cooling, or cooling at speed only",scan-checked
+527,CL-12,14-air-conditioning.md,Troubleshooting — insufficient cooling or airflow,scan-checked
+528,CL-13,14-air-conditioning.md,A/C on-vehicle inspection,scan-checked
+529,CL-14,14-air-conditioning.md,Sight-glass charge check and manifold installation,scan-checked
+530,CL-15,14-air-conditioning.md,Refrigeration system evacuation and charging,scan-checked
+531,CL-16,14-air-conditioning.md,On-vehicle compressor and clutch checks,scan-checked
+532,CL-19,14-air-conditioning.md,Compressor installation and receiver/drier service,scan-checked
+533,CL-20,14-air-conditioning.md,Condenser,scan-checked
+534,CL-21,14-air-conditioning.md,Cooling unit and expansion valve,scan-checked
+535,CL-22,14-air-conditioning.md,Cooling unit disassembly,scan-checked
+536,CL-23,14-air-conditioning.md,Evaporator and cooling unit installation,scan-checked
+537,CL-24,14-air-conditioning.md,Refrigerant lines,scan-checked
+538,CL-25,14-air-conditioning.md,A/C switch and condenser fan motor,scan-checked
+539,CL-26,14-air-conditioning.md,Two-speed cooling fan operation,scan-checked
+540,CL-27,14-air-conditioning.md,"Pressure and coolant switches, clutch and fan relays",scan-checked
+541,CL-28,14-air-conditioning.md,Fan relay No. 3 and thermistor,scan-checked
+542,CL-29,14-air-conditioning.md,A/C amplifier — 4A-GE and 2E with power steering,scan-checked
+543,CL-30,14-air-conditioning.md,"A/C amplifier — 4A-F, 4A-GE without power steering, 2E without power steering",scan-checked
+544,CL-31,14-air-conditioning.md,A/C amplifier — 1C diesel,scan-checked
+545,CL-32,14-air-conditioning.md,Vacuum switching valve,scan-checked
+546,A-1,15-service-specifications.md,Service specifications — contents,scan-checked
+547,A-2,15-service-specifications.md,Clutch and manual transaxle specifications,scan-checked
+548,A-3,15-service-specifications.md,"C40, C50 and C52 manual transaxle specifications (continued)",scan-checked
+549,A-4,15-service-specifications.md,Manual transaxle specifications — C40/C50/C52 and C140/C150,scan-checked
+550,A-5,15-service-specifications.md,C140 and C150 manual transaxle specifications (continued),scan-checked
+551,A-6,15-service-specifications.md,S50 manual transaxle specifications,scan-checked
+552,A-7,15-service-specifications.md,S50 manual transaxle specifications (continued),scan-checked
+553,A-8,15-service-specifications.md,"C40, C50 and C52 manual transaxles — tightening torques",scan-checked
+554,A-9,15-service-specifications.md,Manual transaxle tightening torques (continued),scan-checked
+555,A-10,15-service-specifications.md,Automatic transaxle specifications,scan-checked
+556,A-11,15-service-specifications.md,Automatic transaxle — tightening torques,scan-checked
+557,A-12,15-service-specifications.md,"Cold tire pressure, ride height and front wheel alignment",scan-checked
+558,A-13,15-service-specifications.md,"Steering angles, rear alignment, drive shafts and bearing data",scan-checked
+559,A-14,15-service-specifications.md,Axle and suspension tightening torques,scan-checked
+560,A-15,15-service-specifications.md,"Brake pedal, booster, vacuum pump and brake wear limits",scan-checked
+561,A-16,15-service-specifications.md,Brake system tightening torques,scan-checked
+562,A-17,15-service-specifications.md,Steering specifications and power steering pump measurements,scan-checked
+563,A-18,15-service-specifications.md,Steering tightening torques,scan-checked
+564,A-19,15-service-specifications.md,Sliding roof panel height and seat mounting torques,scan-checked
+565,A-20,15-service-specifications.md,Seat belt mounting torques,scan-checked
+566,A-21,15-service-specifications.md,"Lubricants, fluid grades and capacities",scan-checked
+567,B-1,16-standard-torques.md,Standard tightening torque specifications — contents,scan-checked
+568,B-2,16-standard-torques.md,Bolt strength identification,scan-checked
+569,B-3,16-standard-torques.md,"Standard bolt torque by class, diameter, pitch and head type",scan-checked
+570,C-1,17a-tools-and-materials.md,Special service tools and materials,scan-checked
+571,C-2,17a-tools-and-materials.md,Special service tools,scan-checked
+572,C-3,17a-tools-and-materials.md,Special service tools,scan-checked
+573,CL-17,14b-compressor.md,Air conditioning — compressor removal (CL-17),scan-checked
+574,CL-18,14b-compressor.md,Air conditioning — compressor removal and performance test (CL-18),scan-checked
+575,C-4,17b-tools-and-materials.md,Special service tools,scan-checked
+576,C-5,17b-tools-and-materials.md,Special service tools,scan-checked
+577,C-6,17b-tools-and-materials.md,Special service tools,scan-checked
+578,C-7,17b-tools-and-materials.md,Special service tools,scan-checked
+579,C-8,17b-tools-and-materials.md,Special service tools,scan-checked
+580,C-9,17b-tools-and-materials.md,Special service tools,scan-checked
+581,C-10,17b-tools-and-materials.md,Special service tools,scan-checked
+582,C-11,17b-tools-and-materials.md,Special service tools,scan-checked
+583,C-12,17b-tools-and-materials.md,Special service tools,scan-checked
+584,C-13,17b-tools-and-materials.md,Special service materials,scan-checked
+585,D-1,18-wiring.md,Wiring diagrams — how to read this chapter,scan-checked
+586,Unnumbered systems index,18-wiring.md,Corolla wiring systems index,scan-checked
+587,"COROLLA 1, grid 1–2",18-wiring.md,Power supply and starting,wiring guide checked against scan
+588,"COROLLA 1, grid 3–4",18-wiring.md,Starting continuation and electronic fuel injection,wiring guide checked against scan
+589,"COROLLA 1, grid 4–5",18-wiring.md,Electronic fuel injection,wiring guide checked against scan
+590,"COROLLA 1, grid 6–7",18-wiring.md,Electronic fuel injection — oxygen-sensor circuit continues onto PDF 591,wiring guide checked against scan
+591,"COROLLA 1, grid 7–8",18-wiring.md,Electronic fuel injection — 4A-GE with oxygen sensor,wiring guide checked against scan
+592,"COROLLA 2, grid 1–2",18-wiring.md,Charging and engine main relay,wiring guide checked against scan
+593,"COROLLA 2, grid 2–3",18-wiring.md,Charging continuation and ignition,wiring guide checked against scan
+594,"COROLLA 2, grid 4–5",18-wiring.md,Ignition — integrated and separate layouts,wiring guide checked against scan
+595,"COROLLA 2, grid 5–7",18-wiring.md,Ignition continuation and glow plugs,wiring guide checked against scan
+596,"COROLLA 2, grid 7–8",18-wiring.md,Glow plugs and fast idle,wiring guide checked against scan
+597,"COROLLA 3, grid 1–2",18-wiring.md,Emissions control without oxygen sensor; beginning of the next variant,wiring guide checked against scan
+598,"COROLLA 3, grid 2–4",18-wiring.md,Emissions control — 2E with oxygen sensor,wiring guide checked against scan
+599,"COROLLA 3, grid 4–5",18-wiring.md,4A-F emissions control with oxygen sensor; radiator fan,wiring guide checked against scan
+600,"COROLLA 3, grid 6–7",18-wiring.md,Wiring sheet 3 — radiator fan and air conditioning,wiring guide checked against scan
+601,"COROLLA 3, grid 7–8",18-wiring.md,Air conditioning and heating — left-hand drive,wiring guide checked against scan
+602,"COROLLA 4, grid 1–2",18-wiring.md,"Air conditioning and heating — right-hand-drive circuit, first part",wiring guide checked against scan
+603,"COROLLA 4, grid 2–3",18-wiring.md,Air conditioning and heating — right-hand drive,wiring guide checked against scan
+604,"COROLLA 4, grid 4–5",18-wiring.md,Instrument-cluster warning lights,wiring guide checked against scan
+605,"COROLLA 4, grid 5–7",18-wiring.md,Instrument cluster — gauges and senders,wiring guide checked against scan
+606,"COROLLA 4, grid 7–8",18-wiring.md,Instrument-cluster continuation and reversing lights,wiring guide checked against scan
+607,"COROLLA 5, grid 1–2",18-wiring.md,Rear window defogger and windshield wiper,wiring guide checked against scan
+608,"COROLLA 5, grid 2–4",18-wiring.md,Windshield and rear wipers and washers; headlight washers,wiring guide checked against scan
+609,"COROLLA 5, grid 4–5",18-wiring.md,Sunroof and beginning of power windows,wiring guide checked against scan
+610,"COROLLA 5, grid 6–7",18-wiring.md,Power windows,wiring guide checked against scan
+611,"COROLLA 5, grid 7–8",18-wiring.md,Door locks,wiring guide checked against scan
+612,"COROLLA 6, grid 1–2",18-wiring.md,"Tail, parking and license-plate lights",wiring guide checked against scan
+613,"COROLLA 6, grid 2–3",18-wiring.md,Tail lights and illumination,wiring guide checked against scan
+614,"COROLLA 6, grid 4–5",18-wiring.md,Instrument illumination and lighting switch,wiring guide checked against scan
+615,"COROLLA 6, grid 5–7",18-wiring.md,Headlights; beginning of market-specific headlight wiring,wiring guide checked against scan
+616,"COROLLA 6, grid 7–8",18-wiring.md,"Headlights — West Germany, Norway, Sweden and Finland",wiring guide checked against scan
+617,"COROLLA 7, grid 1–2",18-wiring.md,Headlights — United Kingdom,wiring guide checked against scan
+618,"COROLLA 7, grid 2–4",18-wiring.md,Retractable headlights,wiring guide checked against scan
+619,"COROLLA 7, grid 4–5",18-wiring.md,Retractable-headlamp continuation; turn signals and hazards,wiring guide checked against scan
+620,"COROLLA 7, grid 6–7",18-wiring.md,Horn and brake lights,wiring guide checked against scan
+621,"COROLLA 7, grid 7–8",18-wiring.md,"Brake lights, rear fog lights and seat heaters",wiring guide checked against scan
+622,"COROLLA 8, grid 1–2",18-wiring.md,"Cigarette lighter, clock and seat-belt warning",wiring guide checked against scan
+623,"COROLLA 8, grid 2–3",18-wiring.md,Seat-belt warning continuation and interior lamps,wiring guide checked against scan
+624,"COROLLA 8, grid 4–5",18-wiring.md,Radio and stereo cassette player; beginning of heated power mirrors,wiring guide checked against scan
+625,"COROLLA 8, grid 5–6",18-wiring.md,"Heated power mirrors — sheet 8, columns 5 and 6",wiring guide checked against scan

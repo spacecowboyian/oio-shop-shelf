@@ -1,0 +1,50 @@
+CL-10 CIRCUIT DE CLIMATISATION — Mesures de précaution, Outils spéciaux et équipement
+
+MESURES DE PRÉCAUTION
+
+1. Observer les mesures de précautions suivantes lors de la manipulation du réfrigérant (R-12):
+(a) Toujours se protéger les yeux.
+
+{b) Ranger le bidon de réfrigérant (bidon de service) dans un endroit où la température nè dépasse
+pas 40°C.
+
+{c) Ne pas manipuler le réfrigérant dans un local clos ni à proximité de flammes vives.
+(d) Lors de la purge du circuit, vidanger lentement le réfrigérant.
+le) Attention à ce que le réfrigérant ne vienne pas en contact avec la peau,
+
+2. Que faire si le réfrigérant atteint les yeux où la peau:
+(a) Ne pas se frotter.
+{b) Laver avec une grande quantité d'eau.
+{c) Se passer de la vaseline sur la peau,
+
+{d) Consulter immédiatement un médecin ou rejoindre l'hôpital je plus proche pour recevoir les soins
+nécessaires,
+
+(e) Ne pas essayer de se soigner par ses propres moyens.
+
+3. Lors du montage de la tuyauterie:
+(8) Déposer quelques gouttes d'huile de réfrigération sur les sièges des raccords de joint torique.
+(b) Serrer l'écrou avec deux clés pour ne pas déformer la canalisation.
+{c)  Serrer les raccords de joint torique au couple prescrit.
+
+Cotes de tuyauterie Couple de serrage
+
+Canalisation de 0,31 pouce 140 cm.kg (14 N-m)
+Canalisation de 0,50 pouce 230 em.kg (23 N-m)
+Canalisation de 0,62 pouce 330 em.kg (32 N:m}
+
+(De compresseur) 250 crn.kg (25 N-m)
+
+copesen {De condenseur) 130 om.kg (13 N-m)
+
+{De récepteur) 65 cm.kg (5 N-m}
+
+OUTILS SPÉCIAUX ET ÉQUIPEMENT
+Outil No. d'outil spécial SST Fonction
+Bloc de manomètres 07710-58011 Vidange et chérge du cireuit
+
+Ohmmètre _
+Voltmètre =
+
+Diagnostic de système électrique
+

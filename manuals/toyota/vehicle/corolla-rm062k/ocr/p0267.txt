@@ -1,0 +1,61 @@
+DIRECTION — Direction assistée (Vérifications sur le véhicule)
+
+Moteur 4A-F | PURGE DU CIRCUIT DE DIRECTION ASSISTÉE
+
+1. VÉRIFIER LE NIVEAU DU LIQUIDE DU RÉSERVOIR
+
+Vérifier le niveau du liquide du réservoir et faire l'appoïes
+si nécessaire,
+
+Liquide: AFT DEXRON OU DEXRON® EH
+
+N.B.: Vérifier que le niveau du liquide se situé à la he
+teur du trait HOT LEVEL du réservoir ou de la juge .
+le liquide est froid, vérifier que le niveau du liquide se sit
+
+ie; à la hauteur du trait COLD LEVEL du réservoir ou de la jaug
+
+Except, moteur 4A-F
+
+METTRE LE MOTEUR EN MARCHE ET MANOEUVRER LE
+VOLANT DE BUTÉE À BUTÉE TROIS OU QUATRE FOIS
+
+Laisser tourner le moteur à un régime égal ou inférieur &
+1.000 tr/mn,
+
+VÉRIFIER QUE LE LIQUIDE NE MOUSSE PAS NI NE
+S'ÉMULSIFIE PAS NI DEVIENT TROUBLE ET QUE LE
+NIVEAU NE DÉPASSE PAS LA HAUTEUR MAXIMUM
+QUAND LE MOTEUR EST ARRÊTÉ
+
+Mesurer le nivesu du liquide en laissant le moteur en mar-
+che. Arrêter le moteur ét mesurer le niveau du liquide.
+
+Accroissement maximum de niveau: 5 mm
+
+re trlmn En cas d'anomalie, refaire les opérations 7 et 8 indiquées
+Des de: en à la page DR-33. Remettre le direction assistée en état si
+a FR = les anomalies subsistent.
+
+i VÉRIFICATION DE LA PRESSION D'HUILE
+
+1. INSTALLER UN MANOMÈTRE DE PRESSION
+
+(a) Débrancher le raccord de canalisation sous pression
+du boîtier de direction à l'aide de l'outil spécial SST:
+
+SST 09631-22020
+
+{(b} Relier l'orifice de manomètre de pression à la canali:
+sation sous pression et l'orifice de soupape au boîtier
+de direction.
+
+513040 fl
+
+(c) Purger le circuit. Mettre le moteur en marche &t
+manoeuvrer le volant de butée à butée deux ou trois
+fois.
+
+Vérifier que le niveau du liquide du réservoir est
+5RU4DS normal,
+

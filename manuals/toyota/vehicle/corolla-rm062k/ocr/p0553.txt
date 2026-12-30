@@ -1,0 +1,77 @@
+| A-8 CARACTÉRISTIQUES D'ENTRETIEN — Boîte-pont mécanique
+
+Couples de serrage
+
+Boîtes de Organe à serrer cm.kg Nm
+vitesses C40,
+
+C50 et C52 Carter de boîte de vitesses x Carter de boîte-pant 300 29
+
+Carter de boite de vitesses x Couvercle de carter de boîte-pont 185 18
+
+Tôle de protection de boîte de vitesses 130 13
+
+| Cage de retenue de palier arrière 195 19
+
+Piaque d'arrêt de paliet avant d'arbre de sortie 115 11
+
+Contre-écrou de pighon mené de 5ème 1.200 118
+
+Boulon d'arrêt d'arbre intermédiaire de marche arrière 240 24
+
+Support de bras de changement de vitesses de marche arrière 175 17
+
+Fourchette x Boulon de fourchette 160 16
+
+Support de goupille dé limitation de marche arrière 200 20
+
+Boulon de verrouillage d'arbre sélecteur et de commande de vitesse 300 29
+
+Bouchon de goulotte de remplissage 400 39
+
+Bouchon de vidange 400 39
+
+Contacteur de feux de reoul 410 40
+
+Cage de retenue de palier avant 110 11
+
+Plaque d'arrêt de pignon mené d'indicateur de vitesse 115 11
+
+Obturstaur fileté rectiligne laxe de fourchette) 250 25
+
+Ensemble à bille de verrouillage 400 39
+
+Boulon de couvercle d'arbre de commande 200 20
+
+Boîte-pont x Moteur Boulon de 12 mm 650 64
+
+Boulon de 10 mm 470 46
+
+Boiîte-pont x Plaque de fermeture arrière Boulon de 10 mm 240 24
+
+Boulon de 8 mm 115 11
+
+Rotule x Bras inférieur 650 64
+
+Arbre d'entrainement x Arbre de pignon planétaire 370 36
+
+Boîte-pont x Démarreur 400 39
+
+Longeron de suspension moteur x Carrosserie 620 61
+
+Longeron de suspension moteur x Suspension 620 61
+
+Boulon de silentbloc avant 800 78
+
+Tuyau d'échappement x Collecteur d'échanpement 630 62
+
+Tuyau d'échsppément x Convertisseur 440 43
+
+Boulon de collier de tuyau d'échappement 195 19
+
+Câble de commande x Carrosserie 195 19
+
+Verin de débrayage x Bolte-pont 120 12
+
+Différentiel Couronne x Carter de différentiel 985 97
+

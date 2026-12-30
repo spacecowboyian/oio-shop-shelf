@@ -1,0 +1,115 @@
+ENSEMBLE BOITE DE VITESSES
+BA-2
+
+AUTOMATIQUE ET PONT AVANT — Description
+
+DESCRIPTION
+
+Les boîtes-ponts-automatiques A131L et A132L décrites dans la section BA sont du type de boîte-pont auto-
+matique-à trois rapports et embrayage de limitation spécialement mises au point pour être installées dans
+
+Un moteur transversal.
+
+Construction et fonctionnement
+
+Les boîtes-ponts automatiques A131L et A132L se divisent globalement en boîte de vitesses automatique
+et différentiel. La partie boîte de vitesses automatique se compose d'un convertisseur de couple, d'un train
+
+planétaire épicycloïdal et d'une commande hydraulique.
+
+CONVERTISSEUR DE COUPLE
+Construction
+
+Le convertisseur de couple se compose notamment de la roue
+
+de pompe qui est entraînée par le moteur, la roue de turbine et
+
+l'embrayage de limitation qui sont fixés sur l'arbre d'entrée de
+transmission et le stator qui est fixé sur l'arbre de stator par
+l'intermédiaire d'un embrayage à roue libre. Le convertisseur de
+couple est rempli de liquide ATF,
+
+Fonctionnement
+
+La roue de pompe est entraînée par le moteur, ce qui a pour effet
+de provoquer la ciroulation du liquide ATF à l'intérieur du con-
+vertisseur de couple.
+
+Le circulation du liquide ATF provoquée par la roue de pompe
+engendre Un courant qui frappe la roue de turbine, ce qui a pour
+effet de provoquer une force obligeant l& roue de turbine à entrer
+en rotation et à transmettre ainsi le couple d'entraînement à
+l'arbre d'entrée.
+
+Le circulation du liquide ATF qui a atteint la roue de turbine pro-
+voque un courant qui s tendance à aller en sens inverse au sens
+de rotation de la roue de pompe mais le stator renvoie le cou-
+rant du liquide dans le sens de rotation d'origine. Ceci fait que
+le liquide ATF devient une force qui entretient la roue de pompe
+et fait accroître le couple.
+
+N.B. Bien que le stator soit fixe par l'embrayage à roue libre,
+si une avarie de ce dernier se produit, le stator entre en rotation
+sous |a force de la circulation du liquide ATF, la circulation du
+liquide ATF n'est pas inversée, le couple n'augmente pas et
+aucune défaillance d'accélération n'a lieu.
+
+L'embrayage de limitation est repoussé contre le couvercle avant
+Sous la pression du liquide de sorte que les tours du moteur sont
+directement transmis à l'arbre d'entrée sans le moyen du liquide
+ATF.
+
+Roue de pompe
+
+27
+Siege | à
+
+Pression du liquide
+
+TT __ÎrE
+
+A — à roue libre
+
+Roue de turbine
+
+—j
+
+‘
+/
+LA
+‘
+
+À — libre (engagé)
+
+Embrayage de
+limitation
+
+Couvercie
+avant
+—— Statôr
+
+Embrayage
+
+( Arbre
+d'entrée
+
+ATI804
+
+grain
+du liquide
+
+ATF
+
+AT2820
+
+Embrayage à roue
+
+|_ Couvercle
+avant
+
+Fd
+Arbre
+d'entrée
+
+ATIa10
+

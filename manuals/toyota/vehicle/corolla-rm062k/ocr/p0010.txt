@@ -1,0 +1,64 @@
+INTRODUCTION — Abréviations employées dans ce manuel IN-7
+
+ABRÉVIATIONS EMPLOYÉES DANS CE MANUEL
+AIC Climatiseur (Air Conditioner})
+ALR Enrouleur automatique verrouillable
+
+(Automatic Locking Retractor)
+AIT, ATM Boîte-pont automatique (Automatic Transaxle}
+
+ATF Liquide de boîte de vitesses automatique
+{Automatic Transmission Fluid)
+B: Frein à roue libre de seconde (Second Coast Brake)
+B: Frein de seconde (Second Brake)
+B: Frein de première et marche arrière
+{First and Reverse Brake)
+C: Embrayage de marche avant (Forward Clutch)
+C2: Embrayage direct (Direct Clütch}
+CB Coupe-circuit (Circuit Breaker)
+ECU Unité de commande électronique
+{Electronic Controlled Unit}
+E/G Moteur (Engine)
+ELR Enrouleur à verrouillage instantané
+(Emergency Locking Retractor)
+Ex. A l'exception de (Except)
+F1 Roue libre No. 1 (No.1 One-way Clutch}
+F2 Roue libre No. 2 (No.2 One-way Clutch)
+FIPG Joint formé sur place (Formed in Place Gasket}
+FL Elément-fusible (Fusible Link}
+FR Avant (Front)
+G.C.C. Pays du conseil corporatif du Golf
+(Gulf Corporation Council Countries)
+IG Allumage (Ignition)
+IA Dispositif d'allumage intégré
+{integrated lgnition Assembly)
+J/B Boîte de dérivation (Junction Block)
+LED Diode électroluminescente (Light Emitting Diode)
+LH Gauche, à gauche (Left-hand)
+LHD Conduite & gauche (Left-hand drive}
+LSD Différentiel à glissement limité
+(Limited Slip Differential)
+LSPV Compensateur asservi à la charge
+(Load Sensing Proportioning Valve)
+MP Multifonctions (Multipurpose)
+M/T, MTM Boîte-pont mécanique (Manual Transaxle)
+PS Direction assistée (Power Steering)
+P Valve Commpensateur (Proportioning Valve)
+R/B Bloc relais (Relay Block)
+RH Droit, à droite (Right-hand)
+RHD Conduite à droite (Right-hand drive)
+SSsM Matériaux d'entretien spéciaux
+(Special Service Materials)
+SST Outils d'entretien spéciaux (Special Service Tools)
+STD Standard, nominal (Standard)
+S/W Commutateur, interrupteur (Switch)
+TCCS Système contrôlé par ordinateur TOYOTA
+(TOYOTA Computer Contralled System)
+Temp. Température (Temperature)
+T/M Transmission, boîte de vitesses (Transmission)
+UK. Royaume-Uni, Angleterre (United Kingdom)
+VSV Soupape de commutation de dépression
+(Vacuum Switching Valve}
+w} Avéc (With)
+
+wlo Sans (Without)

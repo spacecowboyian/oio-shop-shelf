@@ -1,0 +1,49 @@
+2 | @
+
+CIRCUITS ÉLECTRIQUES DE LA CARROSSERIE — Chauffage EC-65
+Dépannage
+Anomalies Causes possibles Remèdes Page
+soutflérie nu fonc- Destruction du fusible MEATER Remplacer le füsible-et Vérifier qu'il EC-3
+& pas quand la n'y 1 pas dé court circuit
+née de soufilarie Le tulais de chauffage est défectueux Vérifier le relais EC-67
+Lactionné# pour met- La commande de souffierie de chauffage est | Vérifier la commande EC-67
+Dex sortice détectueuss
+La résistance de commende de soufflerie de Vérifier la résietance EC:687
+chauffage est défectueuse
+Le moteur de soutflerie de chauffage est défectueux Vérifier le moteur EC-67
+Câblage au masse défectueuse Effectuer les réparations nécessaires
+tempérsture délivrée Ruptuté ou grippège des câbles dé commande Vérifrer l'état des côbles EC-66
+anormale Funes ou coimatage des-conduités fables dé chautloge Remplacer les conduites fleubles concérnéus
+La soupape d'eou est défectueuse Remplacer la soupape d'eau
+Les volets d'air sont cassés Réparer les volets d'air
+Les gaines d'oérotion sont bouchées Réparer les gaines d'aération
+Fuites qu cdimatoge du radiateur de chauffage Réparer le radiateur de chauffage
+Panne du bloc de commande de Chouffage Réparer le bloc dé commande de chauffage
+.," .
+Position des volets d'air
+ZI 9 9e 0 0 0 0 0 © 0 [=
+7 = Désembuage
+1e]
+af $
+a £ #
+PE 22" D 35 en/
+PB 7 ? a
+cr DS RS)
+C_Te---f
+ù +
+] Visage
+JL U JIL
+Be170
+Admission d'air Mélange d'air Sélecteur de mode
+Volet d'air =
+Recircu- | F R Visage Jambes ,
+î \4
+lation Air frais | Froid | Chaud isage Tambes, Jambes DéGivra Dégivrage
+® | © (Q)
+Position des
+| ©
+
+E)
+
+D |
+

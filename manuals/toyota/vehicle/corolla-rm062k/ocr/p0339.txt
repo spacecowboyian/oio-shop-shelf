@@ -1,0 +1,32 @@
+CIRCUITS ÉLECTRIQUES DE LA CARROSSERIE — Lave-projecteurs EC-29
+
+LAVE-PROJECTEURS
+Vérification de dispositif
+1. VÉRIFICATION DE LA COMMANDE
+"VERT
+HN 10 | 8 1617 Borne
+= 3 4 11 12
+\ > Position du la commande
+fonction
+Arrêt O—<p-0
+CHIC TEE] En fonction Q— D o-f-0
+Ce Remplacer la commande si la continuité n'est pas conforme
+Metrs | aux spécifications.
+SL et 2. VÉRIFICATION DU RELAIS
+(a) Vérifier qu'il n'y a pas de continuité entre les bornes
+4 et 5.
+® (b) Appliquer le câble positif (+) de la batterie à la borne
+3 et le cäble négatif (—) aux bornes 1 et 5.
+{e) Vérifier qu'il y a une continuité entre les bornes 4 et
+gesree 5 pendant 4 à 6 secondes puis que la continuité cesse
+ensuite.
+s 3. VÉRIFICATION DU MOTEUR
+(Ë (ai Appliquer le câble positif (+) de la batterie à la borne
+F 1etle câble négatif (—) à la borne 2 pour vérifier que
+Al le moteur entre en fonction.
+MESURE DE PRÉCAUTION: Ces essais sont à effectuer
+2 rapidement (en moins de 3 à 5 secondes) pour éviter de
+[e] (o) brûler le bobinage du moteur.
+Remplacer le moteur quand son fonctionnement n'est pas
+Le conforme aux spécifications.
+

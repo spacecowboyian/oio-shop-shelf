@@ -1,0 +1,51 @@
+EC-82 CIRCUITS ÉLECTRIQUES DE LA CARROSSERIE — Système de toit ouvrant
+
+SYSTÈME DE TOIT OUVRANT
+Description du système
+
+(Except. modèle Coupé)
+
+Commande de Moteur de
+toit ouvrant toit ouvrant
+ra Fa
+Fusible D i
+SUN ROOF 4 | 4
+ON 30 A
+
+Contacteur
+rs. o d'allumage
+
+| À Commande de toit ouvrant
+b— d
+Ouverture , Fermeture
+*É
+|: 1. |
+T "
+i Batterie 5
+= 2 —
+0-2 H-7,2
+HE1742
+Dès que le contacteur d'allumage est placé en position ON, le courant circule de la batterie à la borne 3 de
+la commande de toit ouvrant.
+
+Des exemples de fonctionnement de le commande de toit ouvrant sont indiqués ci-après.
+
+1. Fonctionnement en mode OPEN
+
+| Dès que la section ‘OPEN de la commande de toit ouvrant est enfoncée, le courant cireule de la façon
+suivante: borne 3 — borne 1 de la commande de toit ouvrant = borne 2 — borne 1 du moteur dé
+toit ouvrant — borne 4 — borne 5 de la commande de toit ouvrant = la masse de la Carrosserie de
+
+| sorte que le moteur de toit ouvrant entre en fonction et permet au toit ouvrant d'être ouvert.
+DÉS que la commande de toit ouvrant est relächée pendant l'ouverture du toit, le courant est coupé
+| et le toit ouvrant s'immobilise dans la position où il se trouve.
+
+2. Fonctionnement en mode CLOSE
+
+Dès que la section ‘’CLOSE'‘ de la commande de toit ouvrant est enfoncée, le courant circule de là
+façon suivante: borne 3 = borne 4 de la commande de toit ouvrant — borne 1 — borne 2 du moteur
+de toit ouvrant = borne 1 = borne 5 de là commande de toit ouvrant —|3 masse de ls carrosserie
+de sorte que le moteur de toit ouvrant entre en fonction et permet au toit ouvrant de se fermer.
+Dès que la commande de toit ouvrant est relächée pendant la fermeture du toit, le courant est coupé
+et le toit ouvrant s'immobilise dans la position où il se trouve.
+

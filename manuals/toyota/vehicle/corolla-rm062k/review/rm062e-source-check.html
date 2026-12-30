@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>rm062e-source-check</title>
+  <style>
+    /* Default styles provided by pandoc.
+    ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+    */
+    html {
+      color: #1a1a1a;
+      background-color: #fdfdfd;
+    }
+    body {
+      margin: 0 auto;
+      max-width: 36em;
+      padding-left: 50px;
+      padding-right: 50px;
+      padding-top: 50px;
+      padding-bottom: 50px;
+      hyphens: auto;
+      overflow-wrap: break-word;
+      text-rendering: optimizeLegibility;
+      font-kerning: normal;
+    }
+    @media (max-width: 600px) {
+      body {
+        font-size: 0.9em;
+        padding: 12px;
+      }
+      h1 {
+        font-size: 1.8em;
+      }
+    }
+    @media print {
+      html {
+        background-color: white;
+      }
+      body {
+        background-color: transparent;
+        color: black;
+        font-size: 12pt;
+      }
+      p, h2, h3 {
+        orphans: 3;
+        widows: 3;
+      }
+      h2, h3, h4 {
+        page-break-after: avoid;
+      }
+    }
+    p {
+      margin: 1em 0;
+    }
+    a {
+      color: #1a1a1a;
+    }
+    a:visited {
+      color: #1a1a1a;
+    }
+    img {
+      max-width: 100%;
+    }
+    svg {
+      height: auto;
+      max-width: 100%;
+    }
+    h1, h2, h3, h4, h5, h6 {
+      margin-top: 1.4em;
+    }
+    h5, h6 {
+      font-size: 1em;
+      font-style: italic;
+    }
+    h6 {
+      font-weight: normal;
+    }
+    ol, ul {
+      padding-left: 1.7em;
+      margin-top: 1em;
+    }
+    li > ol, li > ul {
+      margin-top: 0;
+    }
+    blockquote {
+      margin: 1em 0 1em 1.7em;
+      padding-left: 1em;
+      border-left: 2px solid #e6e6e6;
+      color: #606060;
+    }
+    code {
+      white-space: pre-wrap;
+      font-family: Menlo, Monaco, Consolas, 'Lucida Console', monospace;
+      font-size: 85%;
+      margin: 0;
+      hyphens: manual;
+    }
+    pre {
+      margin: 1em 0;
+      overflow: auto;
+    }
+    pre code {
+      padding: 0;
+      overflow: visible;
+      overflow-wrap: normal;
+    }
+    .sourceCode {
+     background-color: transparent;
+     overflow: visible;
+    }
+    hr {
+      border: none;
+      border-top: 1px solid #1a1a1a;
+      height: 1px;
+      margin: 1em 0;
+    }
+    table {
+      margin: 1em 0;
+      border-collapse: collapse;
+      width: 100%;
+      overflow-x: auto;
+      display: block;
+      font-variant-numeric: lining-nums tabular-nums;
+    }
+    table caption {
+      margin-bottom: 0.75em;
+    }
+    tbody {
+      margin-top: 0.5em;
+      border-top: 1px solid #1a1a1a;
+      border-bottom: 1px solid #1a1a1a;
+    }
+    th {
+      border-top: 1px solid #1a1a1a;
+      padding: 0.25em 0.5em 0.25em 0.5em;
+    }
+    td {
+      padding: 0.125em 0.5em 0.25em 0.5em;
+    }
+    header {
+      margin-bottom: 4em;
+      text-align: center;
+    }
+    #TOC li {
+      list-style: none;
+    }
+    #TOC ul {
+      padding-left: 1.3em;
+    }
+    #TOC > ul {
+      padding-left: 0;
+    }
+    #TOC a:not(:hover) {
+      text-decoration: none;
+    }
+    span.smallcaps{font-variant: small-caps;}
+    div.columns{display: flex; gap: min(4vw, 1.5em);}
+    div.column{flex: auto; overflow-x: auto;}
+    div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+    /* The extra [class] is a hack that increases specificity enough to
+       override a similar rule in reveal.js */
+    ul.task-list[class]{list-style: none;}
+    ul.task-list li input[type="checkbox"] {
+      font-size: inherit;
+      width: 0.8em;
+      margin: 0 0.8em 0.2em -1.6em;
+      vertical-align: middle;
+    }
+    .display.math{display: block; text-align: center; margin: 0.5rem auto;}
+  </style>
+</head>
+<body>
+<h1 id="english-rm062e-source-check">English RM062E source check</h1>
+<p>Toyota's English cover identifies the May 1987 Corolla chassis and
+body manual for the EE9_, AE92 and CE90 series. The sold copy's
+photographs show individual spreads. Its body photograph covers
+instrument-panel removal. No inspected English image shows the
+three-door belt anchors. <a
+href="https://i.ebayimg.com/images/g/1E4AAeSwGn1qvOs2/s-l1600.webp">Cover</a>
+· <a href="https://www.ebay.co.uk/itm/318937880985">Photographed
+copy</a> · <a
+href="https://www.rollaclub.com/hosted/AE92_Wiring_Diagram_Supp.pdf#page=2">Toyota
+Australia publication cross-reference, foreword table</a></p>
+<h2 id="three-door-shoulder-anchor-and-belt-guide">Three-door shoulder
+anchor and belt guide</h2>
+<p>The French quarter-vent instruction at CA-37 refers to CA-54 but
+prints 41 N·m. The three-door quarter-glass drawing at CA-52, the
+installation steps at CA-54 and the three-door seat-belt drawing at
+CA-96 print 43 N·m. The appendix at A-20 gives a general belt-anchor
+specification. The European parts catalogue distinguishes the three- and
+five-door belt assemblies but supplies no tightening torque. Both
+figures remain recorded as conflicting factory text. <a
+href="../english/p0440.md">CA-37</a> · <a
+href="../english/p0455.md">CA-52</a> · <a
+href="../english/p0457.md">CA-54</a> · <a
+href="../english/p0499.md">CA-96</a> · <a
+href="../english/p0565.md">A-20</a> · <a
+href="https://partsouq.com/en/catalog/toyota/diagram/EU/1987/COROLLA-HB/AE92L-AGMNUW/catalog/153520/category/3/diagram/7104/illustration/MN0262A">European
+belt assembly diagram</a></p>
+<p>To resume with an English copy, check the three-door quarter-vent
+installation, quarter-glass drawing and installation steps, three-door
+seat-belt drawing, and appendix side by side. Match the illustration
+leaders to the shoulder anchor and guide and record the printed units.
+If English repeats the conflict, seek a Toyota correction covering this
+body and fastener.</p>
+<h2 id="disposition-of-the-17-outstanding-notes">Disposition of the 17
+outstanding notes</h2>
+<p>PDF numbers below refer to the numbered source pages. A row can cover
+more than one original note. The decision register links the underlying
+sources for each page.</p>
+<table>
+<thead>
+<tr>
+<th>PDF pages</th>
+<th>Status</th>
+<th>What remains to verify</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>440, 455, 457, 565</td>
+<td>Partial (4)</td>
+<td>Three-door shoulder anchor and guide. English body and appendix
+pages still needed. Related drawing on PDF 499.</td>
+</tr>
+<tr>
+<td>561</td>
+<td>Partial</td>
+<td>English BR-22 confirms the nominal pump mounting torque, 80 kgf·cm
+(7.8 N·m). The appendix range and separate proportioning-valve bracket
+identification remain unresolved.</td>
+</tr>
+<tr>
+<td>305</td>
+<td>Partial</td>
+<td>RHD steering rack. The fitting steps specify fluid on the rings. The
+overview diagram's lubricant arrows at the teeth and other diagram-only
+points remain disputed.</td>
+</tr>
+<tr>
+<td>325</td>
+<td>Partial</td>
+<td>Norway/Sweden daytime lights. The combined TAIL/HEAD and diesel
+glow/start relay output needs an applicable operating test.</td>
+</tr>
+<tr>
+<td>362, 367</td>
+<td>Partial (2)</td>
+<td>RHD fuel and temperature gauge resistance. English BE-57 confirms
+both temperature-gauge columns carry LHD labels. It shows RHD positions
+without assigning resistance limits. The fuel-gauge table requires its
+own check.</td>
+</tr>
+<tr>
+<td>394</td>
+<td>Partial</td>
+<td>Coupé roof relay bench test F. Expected motor movement for the
+specified terminal condition remains uncertain.</td>
+</tr>
+<tr>
+<td>519, 520</td>
+<td>Partial (2)</td>
+<td>English AC-26 through AC-28 repeat the fan relay numbering conflict
+between the operating diagram and bench tests.</td>
+</tr>
+<tr>
+<td>536</td>
+<td>Partial</td>
+<td>English AC-23 instructs adding oil after evaporator replacement but
+gives no quantity for the five-screw case.</td>
+</tr>
+<tr>
+<td>540</td>
+<td>Partial</td>
+<td>English AC-27 repeats the disputed pressure-switch return value. A
+factory chart for another configuration differs, and the fitted switch
+calibration remains unverified.</td>
+</tr>
+<tr>
+<td>122, 555</td>
+<td>Open (2)</td>
+<td>EE90 2E/A132L, 3.722 final drive, L-range 2→1 downshift. The upper
+limits in the two factory tables disagree. Both the English shift chart
+and specifications page are needed.</td>
+</tr>
+<tr>
+<td>380</td>
+<td>Open</td>
+<td>Seat heater cushion continuity. The A-side terminal digit paired
+with B-1 in the first test is unreadable. An English test page showing
+the connector designations is needed.</td>
+</tr>
+</tbody>
+</table>
+<p><a
+href="https://i.ebayimg.com/images/g/1~cAAeSwfMdqvOs2/s-l1600.webp">English
+pump drawing, BR-22</a> · <a
+href="https://i.ebayimg.com/images/g/2TQAAeSwpBFqvOs3/s-l1600.webp">English
+instrument page, BE-57</a> · <a
+href="https://www.pakwheels.com/forums/t/toyota-corolla-repair-manual-for-ee90-ae92-from-1987-91/142128/12">English
+A/C chapter, post 12</a> · <a href="decisions.md">All 59
+decisions</a></p>
+<h2 id="where-the-search-reached">Where the search reached</h2>
+<p>Both photographed English copies sold. Across their 33 listing
+photos, the body pages show instrument-panel removal and door-frame
+moulding. The PakWheels owner posted chapter scans and later explained
+that the book had gone back to Pakistan. The linked Australian catalogue
+lists a matching physical manual, but availability and the interior
+pages could not be confirmed. A German May 1987 RM062M listing gives an
+alternative same-month edition with only a cover photograph. None of
+these leads supplied the English anchor spread or a complete readable
+English copy. <a href="https://www.ebay.co.uk/itm/358878333920">Second
+English copy, 23 photos</a> · <a
+href="https://www.pakwheels.com/forums/t/toyota-corolla-repair-manual-for-ee90-ae92-from-1987-91/142128?page=3">Owner's
+follow-up</a> · <a
+href="https://www.auctiva.com/stores/viewstore2.aspx?id=335608&amp;page=home&amp;pageNum=20">Australian
+seller catalogue</a> · <a
+href="https://www.ebay.com/itm/254766238807">German edition</a></p>
+<p>Publication-number and title searches also covered Internet Archive,
+WorldCat, Trove and the National Library of New Zealand. No accessible
+full English scan or verified loan copy surfaced.</p>
+</body>
+</html>

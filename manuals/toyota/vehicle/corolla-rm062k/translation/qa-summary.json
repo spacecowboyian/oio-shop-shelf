@@ -1,0 +1,24 @@
+{
+  "pages": 625,
+  "regions": 26622,
+  "regions_with_english_or_literal": 25501,
+  "regions_withheld": 1121,
+  "pages_with_only_scan_checked_guide": 1,
+  "region_flags": {
+    "check OCR": 9173,
+    "verify numbers on scan": 9455,
+    "illegible OCR": 1120,
+    "source literal": 6334,
+    "OCR readings differ: check numbers": 2175,
+    "protected source tokens": 531,
+    "check layout": 32,
+    "corrected against scan": 2,
+    "English checked against scan": 17,
+    "exact repeated label": 36,
+    "unstable translation": 1,
+    "diagram label; trace on scan": 386,
+    "two OCR readings agree": 241
+  },
+  "numeric_mismatches_in_unheld_english": 0,
+  "scan_resolved_exceptions": 17
+}

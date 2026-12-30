@@ -1,0 +1,28 @@
+EC-6 CIRCUITS ÉLECTRIQUES DE LA CARROSSERIE — Informations Générales
+
+Vers la borne COMMENT LOCALISER UN COURT-CIRCUIT
+1G du contac- ; = F un à à
+teur d'allumage (a) Retirer le fusible qui a sauté de la boîte à fusibles
+Lsd interrompre toutes les charges affectées à ce fus
+pale Ag pa VA (b} Brancher une lampe de contrôle à la place du fusi
+Ie {c)  Réunir les conditions permettant à la lampe de
+| trôle de s'allumer.
+L Shunt (À) Exemple:
+À — Contacteur d'allumage sur marche à
+| ] Interrupteur 1 B — Contacteur d'allumage et interrupteur 1 sur ma
+C — Contacteur d'allumage, interrupteur 1 et relais si
+marche (brancher le relais) et l'interrupteur 2 sur
+Pébrancher Î à Shunt @) {ou déconnecter l'interrupteur 2)
+
+X — Débrancher (Id) Débrancher et rebrancher les blocs raccord de cä x
+tout en observant la lampe de contrôle. Le court-cirei
+se situe entre le bloc raccord de câblage où la lami
+
+Lampe © Relais de contrôle reste allumée et le bloc raccord de câb
+où l8 lampe de contrôle s'éteint.
+FN 3
+Ï} Shunt (C) le) Déterminer l'emplacement exact du court-circuit
+— L déplaçant légèrement le fil électrique responsable
+Débrunchér long de le carrosserie.
+Interrupteur 2 Solénoïde
+

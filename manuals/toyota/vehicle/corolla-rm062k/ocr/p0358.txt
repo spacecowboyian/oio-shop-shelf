@@ -1,0 +1,60 @@
+CIRCUITS ÉLECTRIQUES DE LA CARROSSERIE — Combiné de bord
+
+Vérification de dispositif
+Compteur de vitesse
+
+B61923
+
+H18h2
+
+EE
+
+VÉRIFIER LE COMPTEUR DE VITESSE (SUR LE VÉHIC
+
+{81 Vérifier la tolérance d'erreur d'indication du compt
+de vitesse ainsi que le fonctionnement du comp
+totalisateur à l'aide d'un appareil de mesure de
+teur de vitesse.
+
+N.-B: L'usure des pneumatiques, un excès ou une in
+fisance de gonflage peuvent favoriser l'accroissement
+taux d'erreur de l'indication.
+
+Indication Gamme admissible
+standard (km/h)
+20 21 — 25
+40 41,5 — 46
+60 62,5 — 67
+80 83 — 88
+100 104 — 109
+120 125 — 130,5
+140 145,5 — 151,5
+160 166 — 173
+180 186,5 — 194,5
+200 207 — 216
+
+Remplacer la compteur de vitesse si le taux d'erreur
+excessif.
+
+(b) Vérifier si l'aiguille du compteur de vitesse oscille
+façon excessive et s'il émet des bruits inhabituel
+
+N.B.: Les vibrations de l'aiguille du compteur de vite: »
+peuvent provenir d'un desserrage du câble du compteurs
+
+VÉRIFICATION DU CAPTEUR DE VITESSE
+
+Vérifier qu'il y a bien quatre fois continuité entre les bots
+nes à chaque tour d'arbre du compteur de vitesse.
+
+Remplacer le compteur de vitesse quand son fonctionne“
+ment n'est pas conforme aux spécifications.
+
+VÉRIFICATION DU CONTACTEUR DE SONNERIE DE
+RAPPEL DE VITESSE LIMITE
+
+{a} Appuyer sur les segments et séparer la glace du com
+biné de bord du boîtier de combiné de bord.
+
+N.B.: Veiller à ne pas salir ni endommager la plaque indi=
+catrice du compteur de vitesse.

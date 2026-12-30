@@ -1,0 +1,59 @@
+CIRCUIT DE FREINAGE — Mesures de précaution, Dépannage
+
+MESURES DE PRÉCAUTION
+
+1. Le remplacement de chacune des pièces constitutives d
+circuit de freinage doit être effectué avec soin sinon l'effi…
+cacité du circuit de freinage risque d'être sérieusemant
+affecté, ce qui, à la limite, peut se traduire par un accident
+Les pièces utilisées pour effectuer le remplacement des piè
+ces défectueuses doivent posséder des numéros de réfé-
+rence identiques ou équivalent aux pièces d'origine.
+
+2. Ilest important sinon essentiel que les pièces déposées aim
+
+que l'atelier de remise en état du circuit de freinage soie |
+parfaitement propres.
+
+DÉPANNAGE
+
+Anomalie Causes passiblés Romèdes Page
+La pédoïe de frein ost Usure des garnitures de frein Remplacer les mighoires ou les pla. | FR-28, 31
+trop busse où trop malle quettes do frein 37
+Fuies du circuit de freinoge Réparer lus fuites
+Maïitro-cylindre défectueux Réparer où remplacer le maltre- FR-9
+cylindre
+Prôsence d'air dans l& circuit de frainage Purger le chouit de freinage FA-7
+Cylindre récepteur de roues défectueux Réparer lo cylindre sécepteur de FA-31
+roue concerné
+Usure où endommagoment des joints d'étanchéité | Réparer les étriers de froin FR-28. 39
+de piston
+Dispositif du rattrapage automatique de jeu de Réporer où remplacer to dispositif du | FR-31
+frein arrière défectueux rattrapagt autornatique de jeu
+Frottement des freins Frein de stationnement déréglé Régler le frein de stationnement FR-8
+Cintrage de tringlorie EHectuer lus réparations nécéssaire
+Tige de pousssée de survofrein dérégiée Régler lu tige dé poussée Ff-21
+Ressort de rappnl défectueux Remplacer le ressort FR-31
+Canulisation de frsin partiellement bouchée Effectuur les réparations nécessaires
+Fissures où délormation des gurnitures do frein Remplacer les méchoires ou les pla- FR-26, 31
+quettes de frein 37
+Grippoge de cylindre récapteur de rous où dé pis Effectuer les réparutions nécusstires | FH-28, 31
+ton d'érrier 39
+Rupture do dinpouitif dé rottrapege autornatique Remplacer le dispositit de rattrapage | FR:31
+de Jeu nutomatique de jeu
+Maitre-cylindre défectueux Réparer ou remplacer le maître FR-9
+cylindre
+Traction lstérale lors dis Gonflege anormal des pneurmatiquee Gontler les pneumatiques à ln pros-
+fronpge sion appropriée
+Présence de grainse ou d'huile sur les garnitures Rochercher l'origine/Remplacer los FA-31
+de frein mbchoires de trein
+Déformstion des müchoires de frein, usyré où gla: | Remplocer les méchoires de frein FR-31
+çoge do surtaco des garnitures de frein
+Voltage de tambour ou de disque de frain Remplacer le tambour où le disque FR-28, 31
+du trein 38
+Rossort do rappot défectuaux Romplacer le resort FR:31
+Cylindre récepteur du roue défectueux Réparor le cylindre récepteur de FR-31
+roue
+Blocage de biston dans l'étrier de froin Réparer l'étrior de frein FR-28, 39
+Grippuge des plaquettés de froin Remplacer les plaquettes da troin FR-26, 37
+

@@ -1,0 +1,66 @@
+CIRCUITS ÉLECTRIQUES DE LA CARROSSERIE — Désembueur de lunette arrière EC-63
+
+DÉSEMBUEUR DE LUNETTE ARRIÈRE
+
+Dépannage
+Anomalles Causes possibles Remètdes Page
+Le désermbueur de Le coupe-cirouit s'est déclenché laonduite à gauche] | Réenctoncher le Coupé-Gircuit et vérifier EC-3
+Mnette arrière ne Qu'il n'y # pas du court cireuit
+fonctionné ban Le fusiblu GAUGE à sauté conduire à gauche) Remplnter (8 fusible et vérifier qu'i EC:3
+n'y 9 pas de court cireuit
+Le fusible DEF à sauté (conduite à droite] | Remplacer le fusible at vérifier qu'il EC-3
+n'y & pas dé court cirouit
+La commande de désembueur est défectueuse | Vérifier ls commande EC-63
+La relais du désembueus ect défuctoux conduite à gauche | Vérifier l'état du relis EC-23
+Coupure: te fil de décembueur Vérifier les résistances EC.63
+Câblage ou masse défétiiouse Effuctuer lus réparations nécessaires
+Ralenti accéléré de désembueur de
+. . 4 .
+lunette arrière vérification
+(Moteur 4A-GE)
+VÉRIFICATION SUR LE VÉHICULE
+Dés que la commande de désembueur de lunette arrière
+est enfoncée, le régime du moteur doit augmenter.
+Coupé Except. Coupé Vérification de dispositif
+1. VÉRIFIER LA COMMANDE DE DÉSEMBUEUR DE LUNETTE
+ARRIÈRE
+Borno
+*F El 10 11 12
+Position du contacteur
+fonc- Arrêt 040
+tion
+GISI HAE En fonction D C0
+ha 101 3 Is]7
+has Ed Remplacer la commande sf la continuité n'est pas conforme
+
+aux Spécifications.
+
+2. VÉRIFIER LE RELAIS (CONDUITE À GAUCHE)
+
+Se reporter au relais de Commande de feux de position
+errière, page EC-23.
+
+3. VÉRIFICATION DE L'ÉTAT DES FILS DE RÉSISTANCE DU
+DÉSEMBUEUR DE LUNETTE ARRIÈRE
+
+MESURE DE PRÉCAUTION:
+
++ Nettoyer la lunette arrière avec un morceau d'étoffe sou-
+ple et sèche tout en Prenant sain de frotter en parallèle
+aux fils de résistance afin de ne pes les endommager.
+Veiller à ne pas les abîmer
+
+Ne pas se servir de produits détergents ni de produits
+Feu d'entretien pour les vitres Contenant des éléments
+euilte
+d'étain äbrasifs.
+Chauffer la * Lors d’un relevé de tension, envelopper un morceau de
+résistance feuille d’étain autour de la Pointe de touche négative et
+plaquer la feuïlle d'étain contre le fil de résistance du bout
+
+du doigt en procédant de la façon représentée sur la
+50161 figure.
+
+Pointé de touche
+
+EE __—_—_——

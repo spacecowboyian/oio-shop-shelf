@@ -1,0 +1,64 @@
+ENSEMBLE BOITE DE VITESSES MANUELLE ET PONT AVANT — Boîtes de vitesses
+
+C149 et C150 BM-49
+
+D -
+
+CM0078 CMO122
+
+25.
+
+26.
+
+27.
+28.
+
+29.
+
+REPOSER LES BILLES, RESSORTS, CUVETTES, BOU-
+CHONS FiLETES ET BILLE DE BLOCAGE
+
+(a)  Introduire les billes, ressorts et cuvettes dans leurs
+trous respectifs.
+
+{b}) Enduire le filetage des bouchons et les billes de blo-
+cage d'agent d'étanchéité.
+
+Agent d'étanchéité: No. de pièce 08833-00080, THREE
+BOND 1344, LOCTITE 242 ou un produit équivalent.
+
+{c) (C140)
+Serrer les trois bouchons filetés et le bouchon fileté
+droit au couple prescrit ense servant de l'outil spé-
+cial SST.
+
+SST 09313-30021
+
+Couple de serrage:
+Bouchon fileté 250 cm.kg (25 N:m)
+Bouchon fileté droit 400 cm.kg (39 Nm)
+
+(C150)
+Serrer les trois bouchons filéetés et la bille de verrouil-
+läge au couple de prescrit.
+
+SST 09313-30021
+
+Couple de serrage:
+Bouchon fileté 250 cm.kg (25 N-m)
+Bille de verrouillage 400 cm.kg (39 Nm)
+
+REPOSER ET SERRER LE BOULON D'ARRÊT DE L'AXE DU
+PIGNON DE RENVOI DE MARCHE ARRIÈRE
+
+Couple de serrage: 240 cm.kg (24 Nm)
+
+REPOSER LES ANNEAUX ÉLASTIQUES DE PALIER
+
+REPOSER L'ANNEAU ÉLASTIQUE D'AXE DE FOURCHETTE
+NO. 2
+
+REPOSER LA PLAQUE DE RETENUE DE PALIER ARRIÈRE
+Reposer et serrer les cinq boulons de fixation.
+Couple de serrage: 195 cm.kg (19 N-m)
+

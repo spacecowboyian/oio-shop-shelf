@@ -1,0 +1,43 @@
+DIRECTION — Direction assistée [Boîtier de direction) DR-67
+
+02867
+
+15,
+
+16.
+
+17.
+
+DÉPOSER LA BUTÉE D'EXTRÉMITÉ DE VÉRIN
+
+(a) Faire tourner le butée d'extrémité de vérin dans le sens
+horaire Jusqu'à ce que l'extrémité du câble ressorte
+en se servant de l'outil spécial SST.
+
+SST 09631-10021
+
+(b) Faire tourner le butée d'extrémité de vérin dans le sens
+horaire inverse en se servant de l'outil spécial SST et
+retirer le câble.
+
+SST 09631-10021
+{c) Dégager la butée d'extrémité de vérin.
+
+DÉPOSER LE MANCHON DE CRÉMAILLÈRE ET LA CRÉ-
+MAILLÈRE
+
+(8) Déposer la crémaillère avec le manchon de crémaillère.
+(b), Retirer le manchon de la crémaillère.
+(c) Déposer le joint torique du manchon,
+
+DÉPOSER LE JOINT D'ÉTANCHÉITÉ D'HUILE DE BOÎTIER
+DE VÉRIN ET L'ENTRETOISE
+
+Chasser l'entretoise et le joint d'étanchéité d'huile à l'aide
+de l'outil spécial SST.
+
+SST 09631-12020 et 09631-12031
+
+MESURE DE PRÉCAUTION: Veiller à ne pas endomma-
+ger le boîtier de crémaillère.
+

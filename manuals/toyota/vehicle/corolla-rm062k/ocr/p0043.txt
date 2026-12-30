@@ -1,0 +1,71 @@
+ENSEMBLE BOITE DE VITESSES MANUELLE ET PONT AVANT — Boîtes de vitesses
+
+33.
+
+35.
+
+36.
+
+BM-24 C40, C50 et C52
+32. INTRODUIRE LE MOYEU D'EMBRAYAGE NO. 3 DANS LE
+MANCHON BALADEUR (C50 ET C52)
+été {ai Reposerle manchon d'embrayage et les clavettes de
+Fe sélection sur le manchon baladeur.
+<= (b)  Reposer les ressorts des clavettes de sélection en pre-
+
+nant Soin de les plaçer sous les clavettes de sélection.
+
+MESURE DE PRÉCAUTION: Effectuer le tierçage appro-
+prié des ressarts de clavette de sélection de telle sorte que
+leurs coupes ne se trouvent pas dans le même alignement.
+
+REPOSER L'ENSEMBLE DE MANCHON BALADEUR NO. 3
+AVEC LA FOURCHETTE NO. 3 (C50 ET C52)
+
+(a) Faire reposer l'extrémité de l'arbre moteur sur une calé
+d'épaisseur ou un élément semblable de facon 8 rele-
+ver la boîte-pont.
+
+{b}  Emmancher le manchon batadeur No. 3 avec la four-
+chette à l'aide de l'outil spécial SST,
+
+SST 09612-22011
+
+MESURE DE PRÉCAUTION: Prendre soin de faire coïnci-
+der les rainures de bague de synchronisation avec les cla-
+vettes de sélection.
+
++ MESURER LE JEU LATÉRAL DU PIGNON DE CINQUIÈME
+
+(C50 ET C52)
+
+Mesurer le jeu axial du pignon de cinquième à l'aide d'un
+comparateur à cadran,
+
+Jeu nominal: 0,10 — 0,57 mm
+
+REPOSER L'ANNEAU ÉLASTIQUE
+
+Choisir un anneau élastique favorisant un minimurn de jeu
+axial et le monter sur l'arbre.
+
+| Repère | Epaisseur en mm | Repère | Epaisseur en mm
+A 2,25 E 2,49
+B 2,31 F 2,55
+€ 2,37 G 2.61
+D 2,43
+
+REPOSER LE CONTRE-ÉCROU
+
+(a)  Engager l'engrenage à double engrènement.
+
+{b) Reposer l'entretoise.
+
+{c) Reposer et serrer l'écrou.
+
+Couple de serrage: 1.200 cm.kg (118 Nm)
+
+(d) Libérer l'engrenage à double engrènement.
+
+(e) Freiner le contre-écrou avec un coup de poinçon.
+

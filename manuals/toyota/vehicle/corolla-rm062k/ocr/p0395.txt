@@ -1,0 +1,74 @@
+CIRCUITS ÉLECTRIQUES DE LA CARROSSERIE — Système de toit ouvrant
+
+DE LA PAGE EC-84
+
+BRANCHEMENT | CONDITIONS DE VÉRIFICATION
+
+ÉTAT SPÉCIFIÉ
+
+ORIGINE POSSIBLE
+
+Appuver sur la section ‘CLOSE’
+
+Ne 82 déplice pas vers
+la position de fermeture
+
+Défalllence du cireuit de com-
+mande de moteur de toit ouvrant
+
+Se déplace dans le sens
+de la fermeture
+
+Défsillunce du oirouit d'interrup-
+teur limiteur
+
+$ — Mossa de la commande de tait ouvrant
+
+Appuyër sur le section ‘CLOSE’
++ Mons de |n commande de toit ouvrant
+4-M Appuyer sur la Section CLOSE"
+
+de la commande de tait ouvrant
+
+La tension est obtenue
+pendant un court ingtunnt
+aux environs de 100 mm
+avsnt la position de fer-
+méturs totsle du toit
+
+Défaillance du circuit dé moteur
+de toit ouvrant
+
+Vérification de dispositif
+
+1. VÉRIFICATION DES COMMANDES
+(Commande/continuité: Except. Coupé)
+
+ecrr02
+
+Borne
+— 1 3 4 5
+Position de la commande
+Ouverture — O0 ©
+Arrêt [e, 0—+—0
+Le, ©
+Fermeture : 5
+
+(Commande/continuité: Coupé)
+
+Borne
+3 4 6
+Position de ls commande
+Ouverture 0
+Fermeture ©—+—0
+
+{interrupteur limiteur/continuité: Coupé)
+Borne
+1 4
+Position de la commande
+En fonction {goupille de O O0
+commande enclenchée)
+Arrêt (commande libéré)
+
+8€ 1407
+

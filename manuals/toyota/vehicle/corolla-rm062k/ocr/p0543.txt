@@ -1,0 +1,37 @@
+CL-30
+
+CIRCUIT DE CLIMATISATION — Amplificateur de climatiseur
+
+Côté faisceau de fils électriques.
+S1418
+(Moteurs 4A-F, 4A-GE sans direction assistée, 2E sans direction assistée)
+Branchement de =
+Elément à vérifier l'instrument de masire Conditions de vérification Valeur spécifiée
+Continuité 10 — Masse — Continuité
+7 — Messe
+{uniquement 4A-GE) : Continuité
+Tonsion 4 — Mes re Bi contacteur de climatiseur sur Tension de ln batterie
+(eves:un chputfage) Placer le contacteur de élimuatiseur sur arrêt. Aucune tension
+d'= Misse - Tension de l8 batterie
+(&ans chauffage] Placer la commande de climatiséur sur arrêt. Aucune tension
+12 — Masse ac _ contacteurs de tlimatiseur et ECONO sur Tension:de ta: batterie
+(conduite à droite at avec Bi E
+un chauffagel EE contacteuts de climatiseur et ECONO ALEine télé
+— Tension do la batterie
+2 — Masse
+Placer le contacteur d'allumoge sur arrët. Aucune tension
+_ Tension de la batterie
+3 — Masse
+Plucer kt réglige de puissance de soutllirie sur arrét. Aucune tension
+_- Tension de la batterie
+5 — Masse
+Plucer la régiage da puiisance dé soutflotie tur arrêt. Aucune tension
+12 Mise - Tension de la batterie
+(una AA GET Placer ln réglaue as puissance de soufflurie our arrêt. Auoune tarsion
+Mettre lé moteur en marche. Environ 10 à 14 V
+14 — Masse
+Arrétar le moteur, Aucune tension
+Résistance 6—11 _ Environ 1,7 kN à 25°C
+
+Remplacer l'amplificateur si les relevés sont exacts.
+

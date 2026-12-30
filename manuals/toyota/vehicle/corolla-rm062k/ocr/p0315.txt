@@ -1,0 +1,81 @@
+CIRCUITS ÉLECTRIQUES DE LA CARROSSERIE — Informations Générales EC-5
+
+Relais Va
+
+©
+
+Vers la borne 1G du
+contacteur d'allumage
+
+Fusible
+®
+
+Interrup-
+teur 1
+
+®
+
+Voltmètre
+04 12
+
+Solénoïde
+
+8E0819
+
+Ohmmètre
+
+Interrupteur !_J
+
+FrORIO
+
+Hioez
+
+Type à indication
+anélogique
+
+CONTRÔLE DE TENSION
+
+{3}  Réunir les conditions qui permettent d'obtenir le cou-
+rant au point de vérification. |
+
+Exemple:
+
+A — Contacteur d'allumage sur marche
+
+B — Contacteur d‘allumage et intérruüpteur 1 sur marche
+
+C — Contacteur d'allimage, interrupteur 1 et relais sur
+marche (interrupteur 2 sur arrêt)
+
+{(b) Se munir d'un voltmètre, brancher le fit négatif (—)
+à une bonne masse ou à |a borne négative (—} de la
+batterie et le fil positif (+) au bloc raccord de câblage
+où à la borne d'un composant électrique. Cette véri-
+fication est également possible avec une lampe de
+contrôle au lieu d'utiliser un voltmètre.
+
+CONTRÔLE DE CONTINUITÉ ET DE
+RÉSISTANCE
+
+(a) Débrancher la borne de la batterie ou le fil électrique
+concerné pour empêcher le courant d'atteindre les
+points de vérification.
+
+(b) Appliquer les deux pointes de touche de l'ohmmètre
+à chacun des points de vérification.
+
+Si le cirouit incorpore des diodes, inverser la position des
+deux pointes de touche et vérifier une seconde fois.
+Üne continuité doit être relevée en reliant le fil négatif (—)
+au pôle positif (+) de la diode et le fil positif (+) au pôle
+négatif (—), La continuité ne doit pas exister quand les
+deux pointes de touche sont placées en position de con-
+tact inverse.
+
+NB: La vérification d'une diode électroluminescente
+(LED) doit être effectuée de la même façon que pour les
+diodes ordinaires.
+
+{c) Utiliser un voltmètre/ohmméètre à haute Impédance
+[10 k/V minimum) pour effectuer les dépannages des
+circuits électriques.

@@ -1,0 +1,37 @@
+DIRECTION — Colonne de direction (Colonne de direction basculante) DR-9
+
+DÉMONTAGE DE L'ENSEMBLE DE COLONNE DE
+DIRECTION BASCULANTE
+
+{Se reporter à la page DR-8)
+1.  DÉPOSER LA PLATINE DE FIXATION SUPÉRIEURE
+
+(5) Marquer le centre des boulons à tête conique à l'aide
+d'un pointesu.
+
+{b} Percer un trou dans les boulons à tête conique à l'aide
+d'un foret de 3 où 4 mm.
+
+Déposer les boulons à tête conique à l'aide d'un
+extracteur de vis.
+
+Déposer les deux boulons d'assemblage et séparer la
+platine de fixation supérieure et le tube enveloppe
+supérieur de colonne de direction.
+
+DÉPOSER LES DEUX RESSORTS DE TRACTION
+
+K1645
+
+DÉPOSER LES DEUX RESSORTS DE COMPRESSION
+(a) Déposer les deux boulons et les deux ressorts.
+(b) Retirer les manchons des boulons.
+
+DÉPOSER LES DEUX PLAQUES DE RETENUE DU LEVIER
+DE DIRECTION BASCULANTE
+
+{a) Retirer les écrous des boulons de verrouillage.
+
+{b) Déposer les deux écrous d'accouplement et la plaque
+de retenue du levier de direction basculante.
+

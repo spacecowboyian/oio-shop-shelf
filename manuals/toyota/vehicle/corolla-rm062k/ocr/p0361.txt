@@ -1,0 +1,83 @@
+CIRCUITS ÉLECTRIQUES DE LA CARROSSERIE — Combiné de bord
+
+EC-51
+
+Conduite à gauche
+SU — a
+Gen c SA
+| dx. g%e e \
+Le ___2 -- ]
+CS _— 7 te
+Conduite à droite
+p— HA ET
+SG a = |
+o ? -
+PRES — :
+| j - — { "|
+Ét1827
+BE|S820
+Contacteur
+Fee Jauge de
+niveau
+à d'essence
+| L: 4 BE t204
+
+S-2 1.8 PK 1206 $.4 110
+
+(Résistance)
+
+Mesurer la résistance entre les barnes C et D.
+Résistance: 55 ( environ
+
+Remplacer le récepteur de jauge quand l'indication de résis-
+tance n'est pas conforme aux spécifications.
+
+(Régulateur de tension)
+
+{a} Relier le cäble positif (+) de la batterie à la borne A
+et le câble négatif (—} à la borne B.
+{b) Appliquer la pointe de touche positive | +] du voltmè-
+
+tre à la borne C et la pointe de touche négative (—)
+è la borne B pour vérifier que l'aiguille du voltmètre
+oscille aux environs de la position 7 V.
+
+Remplacer le récepteur de jauge si l'indication de tension
+n'est pas conforme aux spécifications.
+
+. [Avec un compte-tours)
+
+VÉRIFIER LE RÉCEPTEUR DE JAUGE DE NIVEAU
+D'ESSENCE
+(Fonctionnement)
+
+(a)  Débrancher le bloc raccord de câblage de la sonde
+émettrice de niveau d'essence.
+
+(bi Placer le contacteur d'allumage sur ON et vérifier aue
+l'aiguille de la jauge oscille et parvient jusqu'à la posi-
+tion de réservoir vide,
+
+{c)-1 (Coupé)
+Relier les bornes 1 et 2 du bloc raccord de cäblage
+Côté faisceau de fils électriques en passant par l'inter-
+médiaire d'une lampe de contrôle de 3,4 W.
+
+{c}-2(Except. Coupé]
+Relier les bornes 3 ét 4 du bloc raccord de câblage
+côté faisceau de fils électriques en passant par l'inter-
+médiairé d'une lampe de contrôle de 3,4 W.
+
+Placer le contacteur d'allumage en position ON et véri-
+fier que la lampe s'allume et que l'aiguille du récep-
+teur de jauge oscille vers la position de réservoir plein.
+
+N.B: Noter qu'un certain délai est requis pour que l'oscil-
+lation de l'aiguille se stabilise, ceci provenant du fait que
+la jauge emploie de l'huile au silicone.
+
+Effectuer des essais du récepteur de jauge quand les indi-
+cations ne sont pas exactes.
+
+{d}
+

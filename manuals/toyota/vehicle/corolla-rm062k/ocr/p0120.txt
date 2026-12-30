@@ -1,0 +1,85 @@
+ENSEMBLE BOITE DE VITESSES
+AUTOMATIQUE ET PONT AVANT — Dépannage
+
+BA-15
+
+16-51
+0-8
+
+CAPTER]
+
+DO
+
+Gamme 2
+
+Je-©
+
+Frein moteur ?
+
+AT2811
+
+AT2800
+
+Aucun passage
+au rapport supérieur
+
+00
+
+AT2100
+
+Gamme L
+
+(f)
+
+Tout en roulant en 3ème de la gamme D à 60 km/h,
+relècher la pression exercée sur la pédale d'accéléra-
+teur et passer en gamme L. Vérifier que les seuils de
+rétrogradation de passage 2-1 sont conformes à caux
+indiqués par les courbes de changement automatique
+de rapport (Se reporter à la page BA-17).
+
+VÉRIFICATION DU MÉCANISME LIMITEUR DE RÉGIME
+
+{a}
+
+{b}
+
+Rouler en gamme D à vitesse constante (limitation
+appliquée) et aux environs de 70 km/h.
+
+Enfoncer légèrement ls pédale d'accélérateur et véri-
+fier que le régime du moteur ne change pas brus-
+quement.
+
+Si un saut brutal du régime se produit, c'est l'indice
+que la limitation dé régime n'est pas appliquée.
+
+ESSAI EN GAMME 2
+
+{a)
+
+{b)
+
+{c)
+
+Rouler en seconde de la gamme 2 etrelâcher la pédale
+d'accélérateur pour vérifier le frein moteur.
+
+ESTIMATION
+
++ Sile frein moteur n’est pas ressenti:
+Le frein de seconde de roue libre est defectueux
+
+Vérifier si des bruits anormaux se manifestent pen-
+dant l'accélération et la décélération.
+
+Vérifier si des chocs sont ressentis lors du passage
+au rapport supérieur et lors d'une rétrogradation.
+
+ESSAI EN GAMME L
+
+{a)
+
+Rouler en gamme L pour vérifier qu'il ne se produit
+aucun passage au rapport supérieur ni en 2ème.
+

@@ -1,0 +1,22 @@
+BA-20 AUTOMATIQUE ET PONT AVANT — féparations sur le véhicule
+
+6. DÉPOSER LE RESSORT DE POSITIONNEMENT MANUEL
+
+0R0011
+
+7. DÉPOSER LE BLOC DE COMMANDE MANUELLE ET LE DIS-
+RS TRIBUTEUR HYDRAULIQUE
+
+8. DÉPOSER LE DISTRIBUTEUR HYDRAULIQUE
+(a) Retirer les quatorze boulons de fixation.
+
+"Tl: ATOB1S
+
+Ib) Désaccoupler le câble d'accélération.
+(c) Déposer le distributeur hydraulique.
+
+9. DÉPOSER LE JOINT D'APPLICATION DE FREIN DE
+SECONDE ET LA CRÉPINE D'HUILE DE RÉGULATEUR
+
+AT2296
+

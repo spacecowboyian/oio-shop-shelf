@@ -1,0 +1,76 @@
+SUSPENSION ET ESSIEU — Géométrie des roues $SE-5
+
+Pincement
+= A —B
+
+UE]
+
+4466 42400
+
+FAOZAZ
+
+4473
+
+(b) Faire avancer le véhicule sur environ 5m sur un ter-
+rain à niveau tout en conservant les roues avant en
+ligne droite. ,
+
+(c) Repérer le centre de la partie arrière.de chaque bande
+dé roulement des pneumatiques et mesurer la distance
+comprise entre les marques tracées sur les prneuma-
+tiques gauche et droit.
+
+(d) Faire avancer le véhicule jusqu'à ce que les marques
+portées sur la face arrière de la bande de roulement
+atteignent les palpeurs de mesure de le jauge de hau-
+teur placés à l'avant.
+
+NB: Siles roues sont emmenées au-delà de cette posi-
+tion, reprendre à partir de l'opération (b).
+
+(el Mesurer l'écartement entre les marques tracées sur
+le face avant des pneumatiques.
+
+Norme de vérification: 1+2 mm
+
+Régler les embouts de barres d'accouplement pour rame-
+ner dans les normes de réglage.
+
+RÉGLAGE DU PINCEMENT
+
+(a) Déposer les colliers de fixation de soufflet de pro-
+tection.
+
+(b) Desserrer le contre-écrou d'embout de barre d'ac-
+couplement.
+
+(c) Régler le pincement en tournant les embouts de barres
+d’accouplement droit et gauche de la même valeur de
+façon à obtenir le réglage de pincement approprié.
+
+Norme de réglage: 1 + 1 mm
+
+N.B.: S'assurer que la longueur de chaque embout de
+barre d'accouplément est bien identique de chaque côté.
+
+Tolérance de réglage de pincement droit-gauche:
+inférieure à 1,5 mm
+
+(d) Serrerles contre-écrous de fixation d'embout de barre
+d'accouplement au couple prescrit.
+
+Couple de serrage: 570 cm.kg (56 Nm)
+
+(e) Positionner le soufflet de protection sur la cuvette et
+le maintenir en place avec un collier,
+
+NB: Vérifier que les soufflets de protection ne sont pas
+vrillés.
+
+VÉRIFICATION DU DÉPORT LATÉRAL
+Limite de déport latéral: inférieure à 3,0 mm/m
+
+Si le déport latéral dépasse la limite maximurmn, il est pos-
+sible que cela provienne d'un déréglage du pincement ou
+du parallélisme des roues avant.
+

@@ -1,0 +1,70 @@
+CIRCUITS ÉLECTRIQUES DE LA CARROSSERIE — Combiné de bord EC-55
+
+aet?94
+
+Contacteur
+d'allumage
+
+BELION HELSSS
+
+{b}  Plonger le contacteur dans de l'essence et vérifier que
+la lampe s'éteint dans ces conditions.
+
+Remplacer le récepteur de jauge si son fonctionnement
+n'est pas conforme aux spécifications.
+
+Système de voyant de niveau d'essence
+(Série CE)
+
+1: VÉRIFICATION DU VOYANT DE NIVEAU D'ESSENCE
+
+(8) Débrancher le bloc raccord de câblage du contacteur
+de voyant et brancher les bornes du côté faisceau de
+fils électriques.
+
+(b) Déposer le fusible CHARGE et placer le contacteur
+d'allumege sur ON pour vérifier que la lampe s'allume.
+
+Sile voyant ne s'allume pas, retirer et inspecter la lampe.
+
+2. VÉRIFIER LE FONCTIONNEMENT DU CONTACTEUR DE
+VOYANT DE NIVEAU D'ESSENCE
+
+(8) Vérifier qu'il n'y a pas de continuité entre les bornes
+quand le contacteur se trouve en position de repos
+{flotteur en position basse).
+
+{b) Vérifier qu'il y a continuité entre les bornes quand le
+contacteur se trouve en position d'excitation (flotteur
+en position haute).
+
+Remplacer le contacteur quand son fonctionnement n'est
+pas conforme aux spécifications.
+
+3. VÉRIFIER L'AVERTISSEUR SONORE
+(Résistance)
+
+(a) Relier les pointes de touche de l'ohmmäètre de façon
+
+que le courant puisse circuler de la borne 1 à la borne
+3.
+
+(b} Vérifier qu'il n'y a pas de continuité entre les bornes.
+
+(0) Inverser la position des pointes de touche de
+l'ohmmètre,
+
+td) Vérifier maintenant qu'il y à continuité entre les
+bornes.
+
+Remplacer l'avertisseur sonore quand la continuité n'est
+pas conforme aux spécifications.
+
+(Fonctionnement)
+
+Relier le câbie positif (+) de la batterie à ls borne 2 et le
+câble négatif (—) à le borne 1 pour vérifier que l'avertis-
+seur sonore retentit.
+
+Remplacer l'avertisseur sonore s'il ne retentit pas.
+

@@ -1,0 +1,52 @@
+CL-18
+
+CIRCUIT DE CLIMATISATION — Compresseur
+
+6. DÉBRANCHER LES DEUX CONDUITES FLEXIBLES DES
+ROBINETS DE SERVICE DU COMPRESSEUR
+
+Obturer immédiatement les ouvertures pour empêcher toute
+intiltratrion d'humidité dans le circuit de réfrigération.
+
+7, DÉPOSER LE COMPRESSEUR
+(a) Détendre la courroie d'entraînement,
+
+(b) Retirer les boulons de suspension du compresseur et
+déposer le compresseur,
+
+(Exernplé)
+
+ESSAI DE RENDEMENT DU COMPRESSEUR
+
+1. ESSAI D'ÉTANCHÉITÉ AU GAZ
+
+(a) Installer le robinet de service de vérification TOYOTA
+fourni sur le robinet de service.
+
+N.B8.: Se servir essentiellement du robinet de service
+TOYOTA fourni pour effectuer cet essai d'étanchéité au
+gaz.
+
+No. de référence Sur prise d'aspiration 88371-16050
+AG1292 Sur prise de refoulement 88371-16030
+
+{b) Charger le compresseur de réfrigérant par la soupape
+de chargement jusqu'à ce que la pression soit égale
+à 3 kg/cm* (294 kPa).
+
+{c\ Se servir d'un contrôleur d'étanchéité au gaz et véri-
+fier si le compresseur fuit.
+
+Si des fuites sont détectées, vérifier et remplacer le com-
+presseur,
+
+2. FAIRE LE VIDE DANS LE COMPRESSEUR ET CHARGER LE
+RÉFRIGÉRANT
+
+Vérifier que tes bouchons sont parfaitement serrés et que
+le compresseur est totalement dénué de produit de con-
+densation et d'acoumulation d'impuretés.
+
+N.B.: Quand le compresseur doit être stocké à long terme,
+le charger de réfrigérant ou d'azote sec pour l'empêcher
+de rouiller.

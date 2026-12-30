@@ -1,0 +1,44 @@
+ns, …
+
+CIRCUITS ÉLECTRIQUES DE LA CARROSSERIE — Combiné de bord EC-45
+
+C Except. Coupé: conduite à droite, avec un compte-tours
+(Except. Europe: Except. GT:i)
+
+Bloc raccord Bloc raccord Bloc raccord
+de cäblege ‘A de câblage ‘‘B’° de câblage ‘'C''
+
+BE1820
+
+No, Sur bloc raccord de câblage
+1 | Allumeur ou IIA
+Voyant de décharge 3 | Masse (sans rhéostut de réglage d'éclairage)
+88 o—{5 Voyant do niveau” 2 88 Borne 1 de rhdostat de réglage d'éclairage
+ce ca A avec un rhéosrat de réglage d'éciairage)
+Témoin do starter 5 | Füsible TAIL
+VOVRE.6p, Core 7 6 | Sonde émettrice de th être d’eë
+pression d'huiér nds émettrice de thermomètre d'eau
+dE 2 <- 0:84 7 | Masse
+Voyant du train
+Juve de niveau 085 1 | Masse
+d'ssnencs © 8-2 2 | Borne 3 de sonde émettrice de niveau d'essence
+Mamañite du nm: 8-1 3 | Fusible GAUGE
+CS) 5 pe 4 | Manocontact dé basse pression d'huile
+FN Compte tours o à 8 5 | Borne À de contacteur de rappel de niveau de liquide de
+5 frein et de contacteur de frein de stationnement
+Vovont du clignotant
+c? . | 7 | Borne 1 de commande de starter
+coo—_—© ur 8 | Fusibie CHARGE
+Voyant du foux de 9 | Fusible ENGINE
+Désembueur
+to: Div ps 1 | Fusible DOME
+CZ Voyant d'ouverture 2 | Contacteur de plafonnier sur porte
+ci —— —0 C2 3 | Bome 2 de sonde émettrice de niveau d'essence
+A5 ©—{0- A moña dci d © A3 g | + | Some 10 de contacteur de désembueur de lunette arrière
+7 | Borne 28 de commande combinés
+8 | Masse
+8 | Some 25 de commande combinée
+10 | Bôme 23 de commande combinée
+
+HE1803
+

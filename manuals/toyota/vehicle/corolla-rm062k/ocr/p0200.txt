@@ -1,0 +1,93 @@
+CIRCUIT DE FREINAGE — Servofrein FR-17
+
+HR122 BR
+
+725
+
+à]
+ssr Répères g'Hnenen :
+
+584
+
+2;
+
+REPOSER LE JOINT D'ÉTANCHÉITÉ SUR LE CARTER
+ANTÉRIEUR
+
+la) Rémettre le joint d'étanchéité de çarter en place.
+
+{b) Retenir le joint d'étanchéité de carter antérieur avec
+l'anneau circulaire.
+
+ACCOUPLER LA TIGE D'ACTIONNEMENT AU CORPS DE
+
+SOUPAPE
+
+(a) Introduire la tige d'actionnement dans le corps de
+soupape.
+
+{b) Repousser la tige d'actionnement dans le corps de
+soupape et mettre la clavette d'arrêt en place.
+
+(c) Tirer sur le tige d’actionnement pour s'assurer que la
+clavette d'arrêt remplit normalement sa fonction.
+
+REMONTER LE DISQUE DE RÉACTION SUR LE CORPS DE
+SOUPAPE
+
+REMONTER LE CORPS DE SOUPAPE ET LA MEMBRANE
+SUR LE PISTON DE SERVOFREIN
+(a) Reposer la membrane sur le piston de servofrein.
+
+{(b) Installer le corps de soupape sur le piston de ser-
+vofrein.
+
+{c) Installer l'outil spécial SST dans un étau.
+
+SST 09736-27010
+
+{d) Reposer la membrane complète sur l'outil spécial SST
+en lui imprimant une rotation pour le mettre en place.
+
+REMONTER LE JOINT D'ÉTANCHEITÉ SUR LE CARTER
+
+POSTÉRIEUR
+
+Emmancher le joint d'étanchéité dans le carter à l'aide de
+l'outil spécial SST.
+
+SST 09515-30010 et 09608-20012
+(03608-03020, 09608-03060)
+
+REPOSER LA MEMBRANE ASSEMBLÉE SUR LE CARTER
+POSTÉRIEUR
+
+REPOSER LES PIÈCES SUIVANTES SUR LE CARTER POS-
+TÉRIEUR
+
++ Bagues en feutre et begue-éponge
+e Soufflet-protecteur
+
+ASSEMBLER LES CARTERS ANTÉRIEUR ET POSTÉRIEUR
+
+(8) Loger le ressort et la tige de poussée dans le carter
+antérieur.
+
+(b}  Comprimer le ressort entre les carters antérieur et pos-
+térieur à l'aide de l'outil spécial SST,
+
+SST 09753-00013 et 09753-40010
+
+MESURE DE PRÉCAUTION: Prendre soin de ne pas trop
+serrer les deux écrous de fixation de l'outil spécial SST.
+
+(c} Accoupler les carters antérieur et postérieur en fai-
+sant pivoter le carter antérieur dans le sens inverse
+des aiguilles d'une montre jusqu'à ce que les repères
+d'alignement coïncident.
+
+N.B.: Sile carter antérieur est difficile à tourner, mettre
+un peu plus de graisse à base de silicone sur le bord de la
+membrane venant en contact avec les carters antérieur et
+postérieur.
+

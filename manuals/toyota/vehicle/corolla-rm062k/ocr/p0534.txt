@@ -1,0 +1,53 @@
+CIRCUIT DE CLIMATISATION — Bloc de refroidissement
+
+BLOC DE REFROIDISSEMENT
+
+{Se reporter à la page CL-9.)
+
+VÉRIFICATION SUR LE VÉHICULE DE LA
+SOUPAPE DE DÉTENTE
+
+1. VÉRIFIER LA QUANTITÉ DE RÉFRIGÉRANT AU COURS
+D'UN CYCLE DE RÉFRIGÉRATION ,
+
+2. INSTALLER LE BLOC DE MANOMÈTRES DE COLLECTEUR
+{Se reporter à la page CL-14.)
+
+3. FAIRE TOURNER LE MOTEUR
+
+Laisser tourner is moteur au régime de 2,000 tr/mn pen-
+dant au moins 5 minutes.
+
+4, VÉRIFIER LE FONCTIONNEMENT DE LA SOUPPAPE DE
+DÉTENTE
+
+Si la soupape de détente est encrassée, l'indication de
+basse pression chutera à O kg/cm* (0 kPa), sinon tout est
+
+en ordre.
+ACt1h0
+77 _K ve DE ER — DÉPOSE DU BLOC DE REFROIDISSEMENT
+=. PSE ; ;
+| Rp SON | 1. DÉBRANCHER LE CÂBLE NÉGATIF DE LA BATTERIE
+Ke | 2. VIDANGER LE CIRCUIT DE RÉFRIGÉRATION
+TS É e 4 - { {Se reporter à la page CL-15.)
+a < t HA »
+Conduite flexible," PS ,
+onduite NS FR 3. DÉBRANCHER LA CANALISATION D'ASPIRATION DU
+CR de RACCORD DE SORTIE DU BLOC DE REFROIDISSEMENT
+PL TN 4. DÉBRANCHER LA CANALISATION DE LIQUIDE DU RAC-
+= CORD D'ARRIVÉE DU BLOC DE REFROIDISSEMENT
+
+N.8.: Obturer immédiatement les raccords pour empêcher
+toute infiltration d'humidité dans le circuit de réfrigération.
+
+5. RETIRER LES RONDELLES ISOLANTES DES RACCORDS
+DE SORTIE ET D'ARRIVÉE DU BLOC DE REFROIDIS-
+SEMENT
+
+x SN || 6. DÉPOSER LA BOÎTE À GANTS
+| | DÉBRANCHER LES BLOCS RACCORD DE CÂBLAGE
+
+lcrses 8. DÉPOSER LE BLOC DE REFROIDISSEMENT
+Retirer les trois écrous et les quatre vis de fixation.
+

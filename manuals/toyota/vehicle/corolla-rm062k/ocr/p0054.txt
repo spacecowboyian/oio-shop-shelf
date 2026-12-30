@@ -1,0 +1,65 @@
+Boîtes de vitesses
+ENSEMBLE BOITE DE VITESSES MANUELLE ET PONT AVANT — C140 et C150 BM:35
+
+22. MESURER LE JEU LATÉRAL ET LE JEU DE GRAISSAGE
+DE CHACUN DES PIGNONS
+
+(a) Mesurer le jeu latéral à l'aide d'un jeu de cales
+d'épaisseur.
+
+Jeu nominal:
+Pignon de 1ère 0,10
+Pignon de 2ème 0,10 — 0,45 mm
+0,10
+0,10
+
+de 1ère
+
+Pignon de 3ème
+Pignon de 4ème
+
+82690 a307: Jeu maximum:
+Pignon de 1ère 0,45 mm
+
+Pignon de 2ème 0,50 mm
+ignon de 3ème Pignon de 4ème Pignon de 3ème 0,40 mm
+
+Pignon de 4ème 0,60 mm
+
+(b) Se servir d'un comparateur à cadran pour mesurer le
+jeu de graissage entre chaque pignon et l'arbre moteur
+ou l'arbre de sortie quand le roulernent à galets cylin-
+driques est en place.
+
+Jeu nominsl: 0,015 — 0,058 mm
+Limite de jeu: 0,070 mm
+
+Remplacer le pignon, le roulement à galets cylindriques ou
+l'arbre quand la limite de jeu est dépassée.
+
+25204
+
+23. DÉGAGER L'ANNEAU ÉLASTIQUE, DÉPOSER LE ROULE-
+MENT À BILLES RADIAL, LE PIGNON DE QUATRIÈME, LES
+ROULEMENTS À GALETS CYLINDRIQUES ET LA BAGUE
+DE SYNCHRONISATION DE L'ARBRE MOTEUR
+
+(a) Se munir de deux tournevis et d'un marteau pour déga-
+ger l'anneau élastique en le chassant.
+
+{b) (C140)
+
+Déposer le roulement à billes radial à l'aide d'une clé
+à douille et de l'outil spécial SST.
+
+SST 09850-00020
+(C150)
+
+Déposer le roulement à billes radial en le chassant à
+l'extérieur à l'aide de l'outil spécial SST.
+
+SST 09950-00020
+
+{c) Déposer le pignon de quatrième, les roulements à
+galets cylindriques et la bague de synchronisation.
+

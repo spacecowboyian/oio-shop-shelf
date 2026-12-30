@@ -1,0 +1,57 @@
+A-2 CARACTÉRISTIQUES D'ENTRETIEN — Embrayage, Boîte-pont mécanique
+
+EMBRAYAGE
+Caractéristiques techniques
+Hauteur de pédale (de la surface bitumée) Conduite à droite 139 — 149 mm
+Conduite à gauche 145 — 155 mm
+Jeu de tige de poussée en surface de pédale 1,0 — 5,0 mm
+Garde à la pédals 5,0 — 15,0 mm
+Jeu en bout de fourchette de débrayage Modéle non ajustable
+Profondeur de tête de rivet de disque Limite 0,3 mm
+Voile de disque Limite 0,8 mm
+Décentrage de ressort de diaphragme Limite 0,5 mm
+Usure de doigt de ressort de diaphragme Profontieur Limite 0,6 mm
+Largeur Limite 5,0 mm
+Voile de volant Limite 0,1 mm
+
+Couples de serrage
+
+Organe & serrer em.kg Nm
+Raccord de canalisation d'embrayage 155 15
+Réservoir de maître-cylindre x Maitre-cylindre 250 25
+Ecrou d'assemblage de meître-cylindre 130 13
+Ecrou d'assemblage de pédale d'embrayage 250 25
+Boulon de fixation de vérin de débrayage 120 12
+Plateau de fermeture d'embrayage x Volant 195 19
+Support de fourchette de débrayage 375 37
+Bouchon de purge x Vérin de débrayage 110 11
+
+BOÎTE-PONT MÉCANIQUE
+Caractéristiques techniques
+
+Boîtes de Arbre moteur
+vitesses C40, Diamètre de tourillon de roulement à galets cylindriques Limite 24,970 mm
+C50 et C52 Diamètre de tourillon de pignon de 3ème Limite 30,370 mm
+Dismètre de tourillon de pignon de 4ëme Limite 26,470 rnm
+Diamètre de tourillon de pignon de 5ëme (C50, C52) Limite 24,870 mm
+Ovalisation Limite 0,05 mm
+Arbre de sortie
+Diamètre de tourillon de roulement à galets cylindriques Limite 32,970 mm
+Diamètre de tourillon de pignon de 1ère Limite 37,970 mm
+Diamètre de tourillon de pignon de 2ème Limite 31,970 mm
+Ovalisation Limite 0,05 mm
+Jeu axial de pignon 1ère Nominal | 0,10 — 0,40 mm
+Limite 0,45 mm
+2ème Norninal 0,10 — 0,45 mm
+Limite 0,50 mm
+3ème Nominal | 0,10 — 0,35 mm
+Limite 0,40 mm
+4ème Nominal 0,10 — 0,55 mm
+Limite 0,60 mm
+5ème Nominsl 0,10 — 0,57 mm
+Limite 0,65 mm
+
+Jeu de graissage de pignon
+1ère, 2ème, 3ême, 4ème et 5ème Nominal 0,015 — 0,058 mm
+Limite 0,070 mm
+

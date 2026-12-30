@@ -1,0 +1,57 @@
+CIRCUIT DE CLIMATISATION — Organes constitutifs du circuit
+
+CL-9
+
+ORGANES CONSTITUTIFS DU CIRCUIT
+
+Tube d'aspiration
+
+Moteur de
+ventilateur
+
+de SE à
+
+. K
+Contacteur de climatiseur
+
+d'aspiration
+/
+Be A Compresseur Se
+d .
+(Moteur 1C)° =
+Condenseur x 55 \
+Récepteur NA (Except. moteur 1C)
+
+F4
+Contacteur double pressostat
+
+te pression
+Tübe d liquide Frappe haute pressio
+
+Soupape de charge
+basse pression
+
+Soupape de charge
+
+Soupape de = 4
+Rs commutation à Raute. Drekalon
+dépression
+
+Conduite flexible de refoulement
+
+Conduite flexible
+
+Amplificateur de climatiseur
+
+Bloc de
+refroidissement
+
+Coupe-cireuit
+
+Fusible de climatiseur 7,5 A
+
+Thermistance
+
+AC1312
+AC1312
+

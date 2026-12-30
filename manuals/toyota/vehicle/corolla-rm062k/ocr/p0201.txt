@@ -1,0 +1,61 @@
+CIRCUIT DE FREINAGE — Servofrein
+
+Servofrein (type JKC)
+PIÈCES CONSTITUTIVES
+
+Corps de soupape Tige d’actionnement
+
+Disque de réaction
+Carter antérieur Tige de poussée
+Bague de retenue de Ressort de membrane
+joint d'étanchéité
+
+Anneau cireulaire
+
+Clavette d'arrêt
+
+Carter postérieur Anneau circulaire
+
+Roulement
+Joint d'étanchéité de Membrane
+Carter antérieur
+d'accouplement
+
+Soufflet de
+protection
+
+Bague-éponge
+
+Joint d'étanchéité
+de carter postérieur
+
+Annesu circulaire
+
+Plateau de membrane
+
+: Couple de serrage indiqué
+
+DÉMONTAGE DU SERVOFREIN
+
+1. SÉPARER LES CARTERS ANTÉRIEUR ET POSTÉRIEUR
+{Se reporter à la page FR-14)
+
+SÉPARER LE SOUFFLET DE PROTECTION DU CARTER
+POSTÉRIEUR
+
+SÉPARER LA MEMBRANE DU CARTER POSTÉRIEUR
+
+SÉPARER L'ANNEAU CIRCULAIRE, LE ROULEMENT ET LE
+JOINT D'ÉTANCHÉITÉ DU CARTER POSTÉRIEUR
+
+DÉPOSER LE CORPS DE SOUPAPE ET LA MEMBRANE DU
+PLATEAU DE MEMBRANE
+(8) Découper la membrane avec un canif.
+
+MESURE DE PRÉCAUTION: Veiller à ne pas endomma-
+ger le corps de soupape lors du découpage de la membrane.
+
+{b)  Dégager la membrane et déposer le corps de soupape.
+
+BNY7IN HA 1220
+

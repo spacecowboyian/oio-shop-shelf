@@ -1,0 +1,45 @@
+ENSEMBLE BOITE DE VITESSES
+BA-16 AUTOMATIQUE ET PONT AVANT — Dépannage
+
+fb) Tout en roulant en gamme L, relâcher la pression sur
+là pédale d'accélérateur et vérifier que le frein moteur
+est appliqué.
+
+ESTIMATION
++ Sile frein moteur n'est pas ressenti:
+
+Les freins de première et de marche arrière sont
+défectueux
+
+Gamme L
+
+LAS
+
+Frein moteur ?
+
+ÀT28979
+
+{c) Vérifier si des bruits anormaux se manifestent pen-
+dant l'accélération et la décélération.
+
+AT2#00
+5. ESSAI EN GAMME R
+Gamme R Complètement Passer en gamme R et vérifier si un patinage se produit tout
+ouvert en roulant en accélération maximum.
+
+Patinage ?
+
+A72h05
+
+6. ESSAI EN GAMME P
+
+Garnme P Véiiuis enéét Ranger le véhicule en côte (inclinée dé plus de 9°), passer
+UE ane en gamme P et libérer le frein de stationnement. Vérifier
+que le cliquet de verrouillage de stationnement empêche
+
+D > le véhicule de se déplacer.
+
+Engagement du
+cliquet de verrouillage
+de stationnement ATr3bba
+

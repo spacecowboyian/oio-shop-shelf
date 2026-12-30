@@ -1,0 +1,86 @@
+FR-8
+
+CIRCUIT DE FREINAGE — Vérifications et réglages
+
+CEPT
+nAC?Uug
+CS
+À
+Æ
+a
+<<,
+ià
+Bis30
+
+VÉRIFICATION ET RÉGLAGE DU FREIN DE
+STATIONNEMENT
+
+3.
+
+1.
+
+SUR LE PURGEUR DU PREMIER CYLINDRE RÉCEPTE
+DE ROUE À PURGER
+
+Plonger l'autre extrémité du tuyau en plastique dans un #
+piant à moitié plein de liquide de frein.
+
+N.B.: Commencer le purge des freins par le cylindre récep
+teur de roue auquel abouti la plus longue canalisation.
+PURGER LES CANALISATIONS DE FREIN
+
+{a}  Pomper lentement et à plusieurs reprises sur la péd
+de frein. :
+
+Pendant qu'un assistant maintient la pédalé de fr
+enfoncée, desserrer le purgeur jusqu'à ce que le liqui
+de frein commence à s'en écouler. Resserrer
+purgeur.
+
+Recommencer ces opérations jusqu'à disparition to
+des bulles d'air du liquide de frein.
+
+Couple de serrage de pürgeur: 85 cm.kg (8,3 Nm)
+
+EFFECTUER CETTE OPÉRATION SUR CHACUN D
+CYLINDRES RÉCEPTEURS DE ROUE
+
+{b)
+
+{c)
+
+VÉRIFIER QUE LA COURSE DU LEVIER DE FREIN DE ST
+TIONNEMENT EST NORMALE
+
+Tirer au maximum sur le levier du frein de stationnement
+
+pour lui faire parcourir sa course normale et compter le noms
+bre de déclics.
+
+Course du levier du frein de stationnement sous une force
+de 20 kg (196 N)
+Type à frein à tambour arrière 4 — 7 déclics
+Type à frein à disque arrière 5 — 8 déclics
+
+AU BESOIN, RÉGLER LA COURSE DU LEVIER DE FREIN
+DE STATIONNEMENT
+
+N.B.: Vérifier que le jeu des mächoires de frein arrière est
+normal avant d'effectuer des réglages au niveau du frein
+de stationnement.
+
+Se reporter aux alinéas 9 et 10 de la page FR-36 et 8 l'ali-
+
+néa 9 de la page FR-48 pour effectuer le réglage du jeu des
+mächoires.
+
+(a) Déposer le coffret-console.
+
+(b)_ Desserrer le contre-écrou et régler la course du levier
+de frain de stationnement en agissant sur l’écrou de:
+réglage jusqu'à parvenir à la course exacte.
+
+{c) Resserrer le contre-écrou et reposer le coffret-console,
+
+Couple de serrage: 55 cm.kg (5,4 N-m)
+

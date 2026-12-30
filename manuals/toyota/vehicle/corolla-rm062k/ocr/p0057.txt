@@ -1,0 +1,64 @@
+Boîtes de vitesses
+BM-38 ENSEMBLE BOITE DE VITESSES MANUELLE ET PONT AVANT — C140 et C150
+
+VÉRIFICATION DES PIÈCES CONSTITUTIVES DE
+LA BOÎTE DE VITESSES
+
+1. VÉRIFICATION DE L'ARBRE MOTEUR
+
+{a) Mesurer le diamètre extérieur de la surface de portée
+de l'arbre moteur à l'aide d'un micromètre.
+
+Diamètre extérieur minimum:
+Section A 24,870 mm (C150)
+
+B 28,970 mm
+
+C 30,970 mm
+
+D 24,970 mm
+
+(b) Mesurer le taux de voilage de l'arbre avec un compa-
+rateur à cadran.
+
+Taux de voilage maximum: 0,05 mm
+
+CM003
+
+2. VÉRIFICATION DE L'ARBRE DE SORTIE
+
+(al Mesurer le diamètre extérieur de la surface de portée
+de l'arbre de sortie à l'aide d'un micromètre.
+
+Dismètre extérieur minimum:
+Section A 32,970 mm
+
+B 37,970 mm
+
+C 31,970 mm
+
+MT0071
+
+{b) Mesurer le taux de voilage de l'arbre avec Un compa-
+rateur à cadran.
+
+Taux de voilage maximum: 0,05 mm
+
+CMOOYS
+
+3. VÉRIFIER LES BAGUES DE SYNCHRONISATION
+
+(a) Faire tourner chaque bague de synchronisation tout
+en pressant pour vérifier si elles offrent une résistance.
+
+tb) Mesurer le jeu entre la surface arrière de la bague de
+synchronisation et le bord de la cannelure du pignon
+correspondant.
+
+Jeu minimum: 0,6 mm
+
+Remplacer la bague de synchronisation si le jeu est infé-
+rieur à la limite prescrite.
+
+WMDOOU4 WMODES
+

@@ -1,0 +1,34 @@
+em42  ENSEMBLE BOITE DE VITESSES MANUELLE ET PONT AVANT — AoÏteS de vitesses
+
+C140 et C150
+
+[ CM0O03% CMO1 11
+
+62700
+
+14. (C150)
+
+AU BESOIN, REMPLACER LA GOUPILLE DE LIMITATION
+DE MARCHE ARRIÈRE
+
+{ai Déposer le support de limitation de marche arrière à
+l'aide de l'outil SST.
+
+SST 09313-30021
+
+{b) Se servir d'un chasse-goupilles et d'un marteau pour
+chasser la goupille élastique rainurée.
+
+ic) Reposer la goupille de limitation de marche arrière.
+(d) Emmancher une goupille élastique rainurée.
+{e)  Enduire le filetage des bouchons d'agent d'étanchéité.
+
+Agent d'étanchéité: No. de pièce 08833-00080, THREE
+BOND 1344, LOCTITE 242 ou un produit équivalent
+
+{(f)  Serrer le bouchon fileté droit au couple prescrit en se
+servant de l'outil spécial SST.
+
+SST 09313-30021
+Couple de serrage: 200 cm.kg (20 N-m)
+

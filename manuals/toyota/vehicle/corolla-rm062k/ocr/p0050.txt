@@ -1,0 +1,55 @@
+Boîtes de vitesses
+ENSEMBLE BOITE DE VITESSES MANUELLE ET PONT AVANT — C140 et C150 BM-31
+
+CMOD49
+
+CMO0067
+
+A0%00
+
+CMOC74 CMOGE2
+
+DÉMONTAGE DE LA BOÎTE DE VITESSES
+(Se reporter aux pages BM-28 à 30)
+
+1.  DÉPOSER LA FOURCHETTE DE BUTÉE DE DÉBRAYAGE.
+LA BUTÉE DE DÉBRAYAGE ET LE PIGNON MENÉ DE
+L'INDICATEUR DE VITESSE
+
+2. DÉPOSER LE CONTACTEUR DE FEUX DE RECUL
+
+Déposer le contacteur de feux de recul en se servant dé
+l'outil spécial SST.
+
+SST 09817-16011
+
+3. DÉPOSER LE COUVERCLE DE CARTER DE BOÎTE DE
+VITESSES
+
+4. (C150)
+MESURER LE JEU LATÉRAL DU PIGNON DE CINQUIÈME
+
+Mesurer le jeu latéral à l'aide d’un comparateur à cadran.
+Jeu nominal: 0,10 — 0,57 mm
+Jeu maximum: 0,65 mm
+
+5. :DÉPOSER LE BOULON DE FIXATION
+
+6. DÉPOSER L'ENSEMBLE DE LEVIER SÉLECTEUR ET DE
+
+CHANGEMENT DE VITESSE
+
+7. DÉPOSER LE CONTRE-ÉCROU
+(a) Engager l'engrenage à double engrènement.
+
+{b) Se servir d'un marteau et d'un burin pour défreiner
+la section matée de l'écrou.
+
+{c) Déposer le contre-écrou.
+
+id) (C140) !
+Déposer l'entretoise.
+
+le)  Libérer l'engrenage à double engfënement.
+gr
+

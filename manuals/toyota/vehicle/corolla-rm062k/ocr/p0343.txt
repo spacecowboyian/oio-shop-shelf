@@ -1,0 +1,68 @@
+CIRCUITS ÉLECTRIQUES DE LA CARROSSERIE — Essuie-glaces et Lave-glaces
+
+EC-33
+
+6 @
+LE 1269
+G = d 2
+AE
+E oO
+S ®
+ses tro
+E
+SU 3 2 j
+[=] ®
+BE?71
+
+Continuité
+
+DE:772
+
+Aucuns
+‘continuité
+
+B£i779
+
+(Moteur d'essuie-glace de lunette arrière/fonctionnement)
+
+Raccorder le câble positif (+) de la batterie à la borne 2
+et le câble négatif (—} au boîtier du moteur pour vérifier
+que le moteur fonctionne normalement.
+
+Remplacer lé moteur si san fonctionnement n'est pas con-
+forme aux spécifications.
+
+(Moteur d'essuie-glace de lunette arrière/fonctionnement,
+
+en position d'arrêt)
+
+(a) Mettre le moteur en fonction et l'arrêter sur n'importe
+quelle position d'essuyage à l'exception de la position
+d'arrêt en débranchant la borne 2.
+
+{b) Relier les bornes 2 et 3.
+
+(c) Brancher le câble positif (+) de la batterie à la borne
+1 et le câble négatif (—] au boîtier du moteur pour véri-
+fier que le moteur s'arrête bien à la position d'arrêt
+dès qu'il a été remis en marche.
+
+Remplacer le moteur si les résultats ne sont pas confor-
+mes aux spécifications.
+
+VÉRIFICATION DU RELAIS D'ESSUIE-GLACE DE LUNETTE
+ARRIÈRE
+
+{ai Vérifier qu'il n’y a pas de continuité entre les bornes
+1 et 3.
+
+(b) Vérifier qu'il y a continuité entre les bornes 2 et 3.
+
+te) accorder le câble positif (+) de la batterie à la borne
+1 et le câble négatif (—) à la borne 6.
+
+di Vérifier qu’il y a continuité entre les bornes 1 et 3.
+
+(8) Vérifier qu'il n'y a pas de continuité entre les bornes
+2 et 3.
+

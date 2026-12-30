@@ -1,0 +1,83 @@
+CIRCUIT DE FREINAGE — Freins avant
+
+sost:
+
+SRV727 BR 1728
+
+A
+
+MESURER L'ÉPAISSEUR DU DISQUE DE FREIN
+Epaisseur nominale:
+
+Disque ventilé { 18,0 mm|
+Disque plein 12,0 mm
+
+Epaisseur minimum:
+Disque ventilé 17,0 mm
+Disque ventilé (uniquement en version Europe}
+16,0 mm
+Disque plein 11,0 mm
+
+Remplacer ou réparer le disque de frein s'il est usé, rayé
+ou si l'épaisseur est inférieure à la limite minimum.
+
+MESURER LE VOILE DU DISQUE DE FREIN
+
+Mesurer le vaile du disque de frein à 10 mm du bord exté-
+rieur du disque.
+
+Voile maximum du disque: [0,15 mm)
+
+Au besoin, remplacer le disque de frein quand la limité maxi-
+mum de voile est dépassée.
+
+N.B.: S'assurer que le jeu de roulement de moyeu avant
+se situe dans les limites prescrites avant de mesurer la cote
+limite.
+
+AU BESOIN, REMPLACER LE DISQUE ROTATIF
+
+(a) Séparer la chape de frein de l'articulation.
+
+(b) Déposer les écrous de moyeu de roue du disque de
+frein provisoirement reposé et dégeger le disque de
+frein du moyeu d'essieu.
+
+{c) Reposer un disque de frein neuf et le reposer provi-
+soirement avec les écrous de roue.
+
+td) Renoser la chape de fréin sur l'articulation et serrer
+les boulons d'assemblage au couple indiqué.
+
+Couple de serrage: 900 cm.kg (88 N:m)
+
+REMONTAGE DU CYLINDRE RÉCEPTEUR DE ROUE
+(Se reporter à la page FR-26)
+
+Li
+
+ENDUIRE LES PIÈCES IDENTIFIÉES SUR L'ILLUSTRATION
+PAR LES FLÈCHES DE GRAISSE AU GLYCOL À BASE DE
+SAVON DE LITHIUM
+
+REPOSER LE JOINT D'ÉTANCHÉITÉ DU PISTON ET LE PIS-
+TON DANS LE CYLINDRE
+
+REPOSER LA BAGUE DE PROTECTION DE CYLINDRE ET
+L'ANNEAU D'ASSEMBLAGE DANS LE CYLINDRE
+
+REPOSER LE MANCHON, LES BAGUES PARE-POUSSIÈRES
+ET LE MANCHON COULISSANT
+
+(a) Reposer le manchon et les bagues pare-poussière dans
+le cylindre récepteur de roue.
+
+(b) Veiller à ce que les bagues pare-poussière soient par-
+faitement en place dans la gorge du cylindre récep-
+teur de roue.
+
+Remonter le manchon dans les bagues pare-poussière.
+
+Veiller à ce que les bagues pare-poussière soient par-
+faitement en place dans la gorge de manchon.
+

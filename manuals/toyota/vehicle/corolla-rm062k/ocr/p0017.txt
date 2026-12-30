@@ -1,0 +1,55 @@
+EMBRAYAGE — Embrayage complet
+
+EMBRAYAGE COMPLET
+
+DÉPOSE DE L'EMBRAYAGE COMPLET
+Déposer les pièces dans l’ordre indiqué.
+
+Volant-moteur
+Disque d'embrayage
+
+Lcm.kg (N-m) | : Couple de serrage
+
+Plateau de fermeture d'embrayage
+
+Butée et moyeu de débrayage
+
+F
+ei
+n
+13
+-
+
+Fourchette
+de débrayage
+
+Manchon en csoutchouc
+
+CL0971
+
+VÉRIFICATION DES PIÈCES CONSTITUTIVES
+DE L'EMBRAYAGE
+
+1.
+
+MESURER LE DEGRÉ D'USURE ET D'ENDOMMAGEMENT
+DU DISQUE D'EMBRAYAGE
+
+Mesurer la profondeur des têtes de rivet à l'aide d'un pied
+à coulisse.
+
+Profondeur maximum de tête de rivet: 0,3 mm
+
+Rernplacer le disque d'embrayage quand un défaut est
+relevé.
+
+MESURER LE VOILE DU DISQUE D'EMBRAYAGE
+
+Mesurer le voile du disque d'embrayage à l’aide d'un com-
+parateur à cadran.
+
+Limite de voile: 0,8 mm
+
+Remplacer le disque d'embrayage si la limite de voile est
+dépassée.
+

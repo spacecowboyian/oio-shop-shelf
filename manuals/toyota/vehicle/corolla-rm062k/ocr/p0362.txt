@@ -1,0 +1,58 @@
+EC-52 CIRCUITS ÉLECTRIQUES DE LA CARROSSERIE — Combiné de bord
+
+(Résistance)
+Mesurer la résistance entre les bornes.
+
+Résistance (()
+Coupé: conduite à gauche [Exéeot Coupé: coaduñe à
+
+Entre les bornes
+
+A-8 Environ 85 Environ 100
+A-C Environ 250 Environ 200
+B-C Environ 160 Environ 100
+
+Remplacer le récepteur de jauge quand l'indication de
+tance n'est pas conforme aux spécifications.
+
+Coupé: conduite à gauche Coupé: conduite à droite
+? L A PR UT DR
+C k o pe .\
+À 8l+0 ce À ®, RL 6 109 015
+mu 0 os | ne Lj A
+Except. Coupé: conduite à gauche (Except. GT-i] Except. Coupé: conduite à droîte (Excep. GT)
+à D —, JT ——” —— 7
+1 Pr ES
+ke E cm & à FE Em el
+S / lol FA
+ee {Eh + \ fe & A
+| — 5 . ÿ
+Conduite à gauche: GT: Conduite à droite: GT :
+Le y Ve fo PY — De -"
+| B :
+LE LJ L : ART Bt tunis 0e
+BE 431 EX
+CHALTET TE
+2-1. (Coupé)
+
+VÉRIFIER L'ÉMETTEUR DE JAUGE
+{a} Brancher une série de trois piles sèches de 1,5 Un
+
+{b) Appliquer le fit positif (+) provenant des piles sèches
+à la borne 1 en passant par l'intermédiaire d'une lampe
+de contrôle de 3,4 W et le fil négatif (—) à la borne 2.
+
+(c) Vérifier que la tension augmente entre les bornes
+et 2 avec le déplacement du flottaur de la position
+haute à la position basse.
+
+(d) Mesurer la résistance entre les bornes 1 et 2 sur cha-
+que position du flotteur.
+
+Position du flotteur mm Résistance (0)
+Environ 72 Environ 3
+E Environ 172 Environ 110
+
+Remplacer l'émetteur de jauge quand l'indication de résis-
+tance n'est pas conforme aux spécifications.
+

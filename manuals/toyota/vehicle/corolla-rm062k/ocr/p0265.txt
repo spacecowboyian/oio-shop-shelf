@@ -1,0 +1,67 @@
+DIRECTION — Direction assistée (Vérifications sur le véhicule)
+
+EC0O003 £C0004
+
+—
+
+Temp. d'huile
+71 li
+1
+
+Moteur 4A-F
+
+Ssh>167
+
+Except. moteur 4A-F
+
+(Référence)
++ Vérifier la tension de la courroie à l'aide de l'outil 2
+cial SST.
+
+SST 09216-00020 et 09216-00030
+Tension de courroie d'entraînement:
+
+[Moteur 4A-F]
+Courroie neuve: 45 — 55 kg
+Courroie usée: 20 — 35 kg
+[Moteurs 2E, 4A-GE]
+Courroie neuve: 70 — 80 kg
+Courroie usée: 30 — 45 kg
+
+[Moteur 1C]
+Courroie neuve: 70 — 80 kg
+Courroie usée: 30 — 45 kg
+
+VÉRIFIER LE NIVEAU D'HUILE
+
+1.
+
+LE VÉHICULE DOIT ÊTRE RANGÉ SUR UNE SURFACE
+NIVEAU
+
+AUGMENTER LA TEMPÉRATURE DU LIQUIDE
+
+Tout en laissant le moteur tourner à un régime égal ou intén
+rieur à 1.000 tr/mn, manoeuvrer plusieurs fois le volant én
+butée à butée de facon à élever la température du liquiden
+
+Température du liquide: 80°C
+
+VÉRIFIER S'IL MOUSSE OU S'IL S'ÉMULSIFIE
+
+N.B.: Une formation de mousse ou une émulsification ds
+liquide indique une présence d'air dans le circuit ou une
+insuffisance de niveau du liquide.
+
+VÉRIFIER LE NIVEAU DU LIQUIDE DU RÉSERVOIR
+
+Vérifier le niveau du liquide du réservoir et faire l’appoint
+si nécessaire.
+
+Liquide: AFT DEXRON OU DEXRON® I
+
+NB: Vérifier que le niveau du liquide se situe à la hay
+teur du trait HOT LEVEL du réservoir ou de la jauge. Sile
+liquide est froid, vérifier que le niveau du liquide se situe
+à la hauteur du trait COLD LEVEL du réservoir de ls jauge.
+

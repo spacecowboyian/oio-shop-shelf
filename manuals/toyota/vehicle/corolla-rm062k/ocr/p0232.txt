@@ -1,0 +1,60 @@
+CIRCUIT DE FREINAGE — Compensateur asservi à la charge FR-49
+
+2. DÉPOSER LE COMPENSATEUR ASSERVI À LA CHARGE
+ASSEMBLE
+
+(a) Retirer l'écrou de réglage et décrocher le ressort du
+bras de suspension arrière.
+
+{b}) Déposer les trois boulons de fixation et déposer le
+compensateur asservi à la charge assemblé.
+
+REPOSE DU COMPENSATEUR ASSERVI À LA
+CHARGE ASSEMBLÉ
+
+1. REPOSER LE COMPENSATEUR ASSERVI À LA CHARGE
+ASSEMBLÉ
+
+(a)  Reposer le compensateur asservi à la charge avec les
+trois boulons d'assemblage.
+
+Couple de serrage: 260 cm.kg [25 N-m)
+
+(b) Reposer le contre-écrou de boulon de réglage sur le
+boulon de réglage puis reposer le boulon de réglage
+sur le bras de suspension arrière avec l'écrou de
+réglage.
+
+{c) Régler la longueur À du ressort à la dimension initiale
+
+et serrer provisoirement le contre-écrou de boulon de
+réglage.
+
+Réglage initial de longueur: 124,4 mm
+
+REBRANCHER LES CONDUITES FLEXIBLES DE FREIN
+
+Rebrancher les conduites flexibles de frein à l’aide de l'outil
+spécial SST.
+
+SST 09751-36011
+Coupie de serrage: 155 cm.kg (15 N:m)
+REMPLIR LE RÉSERVOIR DE LIQUIDE DE FREIN ET PUR-
+
+GER LE CIRCUIT DE FREINAGE
+{Se reporter à la page FR-7)
+
+VÉRIFIER QU'AUCUNE FUITE DE LIQUIDE DE FREIN N'A
+LIEU
+
+VÉRIFIER ET AJUSTER LA PRESSION DU LIQUIDE DE
+FREIN
+(Se reporter à la page FR-47)
+
+DÉPOSER L'OUTIL SPÉCIAL SST ET PURGER LE CIRCUIT
+DE FREINAGE
+SST 09709-29017
+
+VÉRIFIER QU'AUCUNE FUITE DE LIQUIDE DE FREIN N’A
+LIEU
+

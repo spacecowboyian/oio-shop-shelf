@@ -1,0 +1,38 @@
+EC-76
+
+CIRCUITS ÉLECTRIQUES DE LA CARROSSERIE — Commande électrique de glace
+
+Vérification de dispositif
+
+VÉRIFIER LES COMMANDES
+(Commande principale/continuité)
+
+[|
+
+RE17QN gere La
+
+Arrière
+Glace commandée
+De conducteur De passager Gauche Droit
+C
+Bome [fous 2 101] 7 |12 14 |? 9 | 8
+Canon. de: \ Corse 12/1418) 7 [12 10 |? 5 | 6
+S | Rélevage O0 | CO | © OO | © | o-
+5 | Relevage .
+g automatique
+$ Arrôt O0 Oo o—+o-Lsi
+4 Le, [e, 0 © :
+ë Âbaissement Q C- .. 4) lo: G
+& | Abaissement
+automatique
+s|_Relevags OO © O+Q
+FE Arrêt O—— LO HO
+G>| Abaissement [e, © ©- © ©
+(Commande sur porte/continuité)
+Borne
+5 4 1
+Position dé ls commande
+Relavage es o—1—0
+1 Arrët G——O D
+Abaissement 9 2—
+

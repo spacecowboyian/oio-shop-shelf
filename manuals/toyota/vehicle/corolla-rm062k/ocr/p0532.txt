@@ -1,0 +1,76 @@
+CIRÇUIT DE CLIMATISATION — Compresseur, Récepteur CL-19
+
+REPOSE DU COMPRESSEUR
+{Se reporter à la page CL-17)
+1. REPOSER LES BOULONS DE SUSPENSION DU COM-
+PRESSEUR
+Couple de serrage: 250 cm.kg (25 Nm)
+2. REPOSER LA COURROIE D'ENTRAÎNEMENT
+(a) Remonter la courroie d'entrainement sur la poulie à
+gorge.
+Ib) Retendre 18 courroie d'entraînement avec les boulons
+de réglage.
+{c) Ajuster la tension de la courroie d'entraînement.
+{Se reporter à le page CL-13.)
+3. VÉRIFIER QUE LA COURROIE D'ENTRAÎNEMENT EST INS-
+TALLÉE CORRECTEMENT
+{Se reporter à la page CL-13)
+Après avoir rapogé la courroie d'entraînement, vérifier
+
+qu'elle est bien engagée dans les gorges de quidage de la
+lsésal PDP gli poulie.
+= ne 4.  BRANCHER LES DEUX CONDUITES FLEXIBLES AUX ROBI-
+Montage Montage Montage NETS DE SERVICE DU COMPRESSEUR
+normal anormal anormal Couple de serrage:
+Canalisation de refoulement 250 cm.kg (25 N-m)
+Canalisation d'aspiration 250 cm.kg (25 N-m)
+CE] 65,  REBRANCHER LES FILS DE JONCTION AU FAISCEAU DE
+FILS ÉLECTRIQUES
+6. REBRANCHER LE CÂBLE NÉGATIF À LA BATTERIE
+7. FAIRE LE VIDE ET CHARGER LE CIRCUIT DE RÉFRI-
+GÉRATION
+{Se reporter à la page CL-16.)
+
+RÉCEPTEUR
+
+{Se reporter à {a page CL-9.)
+
+VÉRIFICATION SUR LE VÉHICULE
+
+VÉRIFIER Si LE REGARD DE CONTRÔLE, LE BOUCHON DE FUSI-
+BLE ET LES RACCORDS FUIENT
+Se servir d'un contrôleur d'étanchéité de gaz. Effectuer les
+réparations nécessaires.
+
+DÉPOSE DU RÉCEPTEUR
+
+1.  VIDANGER LE CIRCUIT DE RÉFRIGÉRATION
+{Se reporter à la page CL-15.)
+
+2. DÉBRANCHER LES DEUX CANALISATIONS DE LIQUIDE
+DU RÉCEPTEUR
+N.B.: Obturer immédiatement les raccords pour empêcher
+toute infiltration d'humidité dans le circuit de réfrigération.
+
+3. SÉPARER LE RÉCEPTEUR DE SA PLATINE DE FIXATION
+
+REPOSE DU RÉCEPTEUR
+F REPOSER LE RÉCEPTEUR SUR SA PLATINE DE FIXATION
+AC1229 N.B: Ne pss rétirer les écrous borgne tant que tous les
+préparatifs de raccordement ne sont pas terminés.
+2. REBRANCHER LES DEUX CANALISATIONS DE LIQUIDE
+AU RÉCEPTEUR
+Couple de serrage: 55 cm.kg (5 N-m)
+
+3. SI LE RÉCEPTEUR A ÉTÉ REMPLACÉ, REMPLIR LE COM-
+PRESSEUR D'HUILE DE COMPRESSEUR
+Huile de compresseur: 4A-GE, 2E/DENSO OIL 7
+4A-F, 1C/DENSO OIL 6 ou
+SUNISO 58G
+
+Verser 20 cc d'huile
+
+4. FAIRE LE VIDE, CHARGER ET FAIRE UN ESSAI DE FONC-
+TIONNEMENT DU CIRCUIT DE RÉFRIGÉRATION
+(Se reporter à la page CL-15.)
+

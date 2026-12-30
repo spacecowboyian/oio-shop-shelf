@@ -1,0 +1,96 @@
+EC-80 CIRCUITS ÉLECTRIQUES DE LA CARROSSERIE — Système de condamnation de porte
+
+FREE)
+
+HR 9
+
+(Type 8) Lo
+= FA
+Fa
+
+"+ | \
+
+12 4
+
+SEr7ie
+
+5141
+NE TT44 L4nag
+SEt778 Hi,122
+
+L (HS
+
+—
+
+s+0880
+
+BEL7aR
+BEL MT NE148
+
+Vérification de dispositif
+
+1. VÉRIFIER LES COMMANDES
+(Commande de condamnation/continuité)
+
+L 5 7
+Borne pen R g 7
+Type B 1 2
+Position de la
+commande Type: C 6 4
+Position de condémnation G—t 0
+Position de libération O—t—0
+(Contacteur de clé/continuité)
+Borne À
+1 2
+Position de 1 commande
+Se commute en
+condamnation le O
+{serrure libre)
+£ commute en
+libération (goupille de —+—©
+serrure enclenchéé)
+
+2. VÉRIFICATION DE SOLÉNOÏDE DE SERRURE
+{Solénoïde avant/fonctionnement)
+
+Raccorder le céble positif { +} de la batterie à la borne iridb
+quée dans la colonne À et le câble négatif (—) de la battæ
+tie à la borne indiquée dans la colonne B puis vérifier que
+le solénaïde fonctionne comme indiqué dans la colonne C#
+
+Borne et fonctionnement
+
+Application
+
+A l+) B(-)
+
+C
+
+Excepté ci-dessous
+
+Sens de libération (traction)
+
+Sens dé condamnation (pression)
+
+G.C.C.
+
+Sens de libération (pression)
+
+Sens de condamnation {traction)
+
+Hayon
+
+D'ou |rn |
+
+Sens de libération (pression)
+
+D }æ | | | | ho
+
+4
+
+Sens de condamnation (traction)
+
+Remplacer le solénoide quand son fonctionnement n’est
+
+pas conforme aux spécifications.
+

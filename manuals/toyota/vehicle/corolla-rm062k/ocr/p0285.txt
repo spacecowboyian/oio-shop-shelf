@@ -1,0 +1,64 @@
+DR-52 DIRECTION — Direction assistée (Boîtier de direction)
+
+Repères d'alignement
+
+3.
+
+sn 17
+
+SH2107
+
+Sh2100
+
+3h2110
+
+10.
+
+DÉPOSER LES BARRES D'ACCOUPLEMENT
+
+(a) Desserrer les contre-écrous et tracer des repères d'&
+gnement sur les barres d’accouplement et les embo
+de crémaillère.
+
+{b) Déposer les barres d'accouplement et les co
+écrous.
+
+DÉPOSER LES SOUFFLETS DE PROTECTION DE
+MAILLERE
+
+(a) Déposer les attaches et les colliers de fixation.
+{b) Déposer les soufflets de protection de crémaillère
+
+DÉSACCOUPLER LES EMBOUTS DE CRÉMAILLÈRE ET
+RONDELLES À GRIFFES
+(Se reporter à l'opération 6 de la page DR-65)
+
+DÉPOSER LE CONTRE-ÉCROU DE COUVERCLE DU
+SORT DE GUIDE DE CRÉMAILLÈRE
+
+Déposer le contre-écrou du couvercle de ressort de guidés
+de crémaillère à l'aide de l'outil spécial SST.
+
+SST 09617-12020
+
+DÉPOSER LE COUVERCLE DU RESSORT DE GUIDE
+CRÉMAILLÈRE
+
+Retirer le couvercle du ressort de guide de crémaillère
+l'aide de l'outil spécial SST.
+
+SST 09612-24013 (09612-10022)
+
+DÉPOSER LE RESSORT DE GUIDE DE CRÉMAILLÈRE, LE
+GUIDE DE CRÉMAILLÈRE ET LA CUVETTE
+
+DÉPOSER LE CHAPEAU DE BOÎTIER DE CRÉMAILLÈRE.
+
+DÉPOSER L'ÉCROU AUTOSERRANT ET LE ROULEMENT
+INFÉRIEUR
+
+(a) Retirer l‘écrou autoserrant tout en immobilisant le dis=
+tributeur hydraulique à l’aide de l'outil spécial SST.
+
+SST 08616-00010
+{b) Déposer le roulement inférieur et l'entretoise.

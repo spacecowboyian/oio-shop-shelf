@@ -1,0 +1,65 @@
+ENSEMBLE BOITE DE VITESSES
+BA-12 AUTOMATIQUE ET PONT AVANT — Dépannage
+
+Essai hydraulique
+
+1. MESURER LA PRESSION DE CANALISATION
+
+(a) Laisser l'huile de boîte de vitesses atteindre sa température normale de fonctionnement.
+
+{b) Retirer le bouchon d'essai du carter de boîte de vitesses et brancher le manomètre d'huile à la place
+
+(outil spécial SST).
+
+SST 09992-00094
+
+MESURE DE PRÉCAUTION: Cet essai doit être effectué quand l'huile de boîte de vitesses a atteint
+
+sa température normale de fonctionnement (50 — 80°C).
+
+fc) Serrer complètement le frein de stationnement et bloquer les quatre roues à l'aide de cales.
+
+(d) Mettre le moteur en marche et vérifier le régime ralenti.
+
+(e) Engager le levier sélecteur en gamme D, enfoncer forternent la pédale de frein du pied gauche et
+N tout en actionhant la pédale d'accélérateur du pied droit, mesurer les préssions de canalisation
+
+aux régimes moteur prescrits dans le tébléeau.
+{f} En procédant de la même façon, effectuer les essais en gamme R.
+
+sb
+
+kg/om? (kPa)
+
+Gamme D Gamme R
+| Régime ralenti Calage Régime ralenti Calage
+| 3,7 — 4,3 9,2 — 10,7 5,4 — 7,2 14,4 — 16,8
+1363 — 422) (902 — 1,049) (530 — 706) 11,412 — 1,648)
+
+(g) Siles pressions relevées ne sont pas conformes aux valeurs prescrites, vérifier une seconde fois
+le réglage du câble d'accélération et refaire les essais.
+
+ESTIMATION
+
+(a) Siles valeurs relevées dans toutes les gammes sont supérieures aux valeurs prescrites:
++ Le cäbie d'accélération est déréglé
++ Le papillon des gaz est endommagé
++ La soupäpe de régulateur est défectueuse
+
+{b) Siles valeurs relevées dans toutes les gammes sont inférieures aux valeurs prescrites:
++ Le câble d'accélération est déréglé
++ Le papillon des gaz est endommagé
+* La soupape de régulateur est défectueuse
+*+ La pompe à huile est endommagée
+
+(c) Sila pression est inférieure uniquement en gamme D:
++ Fuites d'huile du circuit de gamme D
++ L'embrayage avant est défectueux
+
+(d) Si la pression est inférieure uniquement en gamme R:
++ Fuites d'huile du circuit de gamme R
++ Les freins de première et de marche arrière sont défectueux
++ L'embrayage direct est défectueux
+
+TEOCHS
+

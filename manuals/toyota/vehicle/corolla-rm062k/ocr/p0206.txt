@@ -1,0 +1,54 @@
+CIRCUIT DE FREINAGE — Pompe à dépression FR-23
+DÉMONTAGE DE LA POMPE À DÉPRESSION
+{Se reporter à la page FR-22)
+
+1. DÉPOSER LE RACCORD DE CONDUITE FLEXIBLE À
+DÉPRESSION ET VÉRIFIER LE CLAPET DE RETENUE
+
+DÉPOSER LE RACCORD DE CONDUITE FLEXIBLE DE
+REFOULEMENT D'HUILE
+
+51200 n1201
+
+FRAPPER SUR LA POMPE POUR SÉPARER LA PLAQUE DE
+FERMETURE
+
+DÉPOSER LE JOINT TORIQUE
+DÉPOSER LE ROTOR ET LES AILETTES
+
+INSPECTION DE LA POMPE À DÉPRESSION
+
+1. INSPECTER LES AILETTES
+
+(a) Vérifier le degré d'usure ou d'endommagement des
+ailettes.
+
+{b) Mesurerla hauteur, l'épaisseur et [a longueur des ailet-
+tes de pompe à l'aide d'un micromètre.
+
+Hauteur minimum: 13,3 mm
+Epaisseur minimum: 5,95 mm
+nid lois Longueur minimum: 22,98 mm
+
+Au besoin, rernplacer les ailettes.
+
+VÉRIFIER LE ROTOR ET L'AXE
+
+(8) Vérifier le degré d'usure et d'endommagement du
+rotor et de l'axe.
+
+{b) Mesurer l'écartement entre le rotor et l'axe à l'aide
+d'un comparateur à cadran.
+
+Epaisseur
+
+VÉRIFIER LE FONCTIONNEMENT DU CLAPET DE RETENUE
+
+{a) Vérifier que l'air passe normalement de la caniduité
+flexible à la pompe à dépression.
+
+Refoule- (b] Vérifier que l'air ne peut pes circuler de la pompe à
+ment dépression à la conduite flexible.
+
+Au besoin, remplacer le clapet de retenue.
+

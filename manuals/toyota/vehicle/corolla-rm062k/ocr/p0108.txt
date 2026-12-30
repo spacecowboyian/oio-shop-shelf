@@ -1,0 +1,35 @@
+ENSEMBLE BOITE DE VITESSES .
+AUTOMATIQUE ET PONT AVANT — Description BA-3
+
+TRAIN ÉPICYCLOÏDAL PLANÉTAIRE
+
+Construction
+
+2 train planétaire épicycloïdal se compose en réalité de deux groupes de train de pignons planétaires, deux
+hrayages qui transmettent la puissance aux trains de pignons planétaires, trois freins et deux embraya-
+5» roue libre qui immobilisent le porte-rou8 planétaire et la roue solaire planétaire.
+
+Fonctionnement
+
+Lspuissance du moteur transmise per l'arbre d'entréeet l'intermédiaire du convertisseur de couple est transmise
+aux trains de pignon planétaires par l'embrayage,
+
+commande d'un frein et d'un embrayage à roue libre fait qu’un porte-roue planétaire ou qu'une roue solaire
+taire sont immobilisés, ce qui a pour effet de faire varier la vitesse de rotation du train planétaire épicy-
+
+changement de rapport est réalisé en modifiant là combinaison de commände embrayage-frein.
+Dbsque embrayage et frein est commandé par la pression hydraulique, le positionnement des pignons est
+terminé par l'angle d'ouverture du papillon des gaz et la vitesse de déplacement du véhicule de sorte que
+changement de rapport est réalisé automatiquement,
+
+2s conditions de fonctionnement suivant chaque position de pignon sont représentées schématiquement
+
+e D ou 2 Première Gamme 2 Seconde
+
+AT2830 ATI853
+mé D Seconde Gamme L Première
+
+AT283t AT2634
+
+AT2025
+

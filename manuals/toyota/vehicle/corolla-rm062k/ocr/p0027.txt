@@ -1,0 +1,68 @@
+ENSEMBLE BOITE DE VITESSES MANUELLE ET PONT AVANT — Boîtes de vitesses
+
+_ C40, C50 et C52
+
+CMOD7à CMOOFE
+
+CMO076 CM0O45
+
+DÉMONTAGE DE LA BOÎTE DE VITESSES
+{Se reporter aux pages BM-5 à 7)
+
+6
+
+10.
+
+DÉPOSER LA FOURCHETTE DE BUTÉE DE DÉBRAYAGE,
+LA BUTÉE DE DÉBRAYAGE ET LE PIGNON MENÉ DE
+L'INDICATEUR DE VITESSE
+
+DÉPOSER LE CONTACTEUR DE FEUX DE RECUL
+
+Déposer le contacteur de feux de recul en se servant de
+l'outil spécial SST.
+
+SST 08817-16011
+DÉPOSER LA CAGE DE ROULEMENT AVANT
+
+DÉPOSER LE COUVERCLE DE CARTER DE BOÎTE DE
+VITESSES
+
+MESURER LE JEU LATÉRAL DU PIGNON DE CINQUIÈME
+{C50 et C52)
+
+Mesurer le jeu latéral à l'aide d'un comparateur à cadran.
+
+Jeu nominal: 0,10 — 0,57 mm
+Jeu maximum: 0,65 mm
+
+DÉPOSER LE LEVIER COUDÉ DE SÉLECTION
+DÉPOSER LE BOULON DE FIXATION
+
+DÉPOSER L'ENSEMBLE DE LEVIER SÉLECTEUR ET DE
+CHANGEMENT DE VITESSE
+
+DÉPOSER LE CONTRE-ÉCROU
+
+(a) Engager l'engrenage à double engrènement.
+(bl Déposer le contre-écrou,
+
+(c) Déposer l'entretoise, (C40)
+
+(d) Libérer l'engrenage à double engrènement.
+
+DÉPOSER L'ENSEMBLE DE MANCHON BALADEUR NO. 3
+ET LA FOURCHETTE NO. 3 (C50 ET C52)
+
+(a) Se munir de deux tournevis et d'un marteau pour déga-
+ger l'anneau élastique en le Chassant.
+
+{b) Déposer le boulon de la fourchette No. 3.
+(c) Déposer le manchon baladeur No. 3 et la fourchette.
+
+(d) Se servir de l'outil spécial SST pour déposer le pignon
+de 5ème, le manchon baladeur No. 3 et la bague de
+synchronisation.
+
+SST 09213-36029
+

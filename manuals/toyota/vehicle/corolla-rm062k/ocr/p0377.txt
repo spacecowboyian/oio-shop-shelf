@@ -1,0 +1,51 @@
+CIRCUITS ÉLECTRIQUES DE LA CARROSSERIE — Chauffage
+
+EC-67
+
+Vérification de dispositif
+
+1. VÉRIFICATION DU RELAIS PRINCIPAL DE CHAUFFAGE
+(Continuité)
+
+B£1017
+
+Borne ä à : £
+Conditions de vérification 1
+©— O
+e, O
+Appliquer ln tention de lé
+batterie aux bornes 1 et à OO
+
+2. VÉRIFICATION DE LA RÉSISTANCE DE SOUFFLERIE DE
+CHAUFFAGE
+
+(Continuité)
+Borne
+Conditions do vérification 1 2 4 3
+CAN OMAN ATEAMAANRO
+LE Dre
+
+BE»725
+
+3. VÉRIFICATION DE LA COMMANDE DE SOUFFLERIE DE
+CHAUFFAGE
+(Continuité)
+nduite à gauche) (Conduite à droite) Bono cum) 6 5 1 2 8
+1 Conditions de Conduite
+Ë nb = ab Se Vérification à droite 8 12 1 8 Li
+(| LO O— D
+| AT PAXIL
+Core RE er,
+12 11 9 8 . o——0- 7;
+Suis BEI TRE HI [e, <— O
+4. VÉRIFICATION DU MOTEUR DE SOUFFLERIE DE
+CHAUFFAGE
+(Fonctionnement)
+
+Raccorder le câble positif (+) de la batterie à la borne 1
+etle céble négatif (—) de la batterie à la borne 2 pour véri-
+fier que le moteur fonctionne normalement.
+
+Remplacer le motaur quand son fonctionnement n'est pas
+conforme aux spécifications.
+

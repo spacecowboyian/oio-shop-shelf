@@ -1,0 +1,92 @@
+ENSEMBLE BOITE DE VITESSES MANUELLE ET PONT AVANT — Boïñe de vitesses S50 BM-65
+
+21288 81700
+
+B6688 81770
+
+Zb\00 20185
+
+7:
+
+10.
+
+11:
+
+AU BESOIN, REMPLACER LE JOINT D'ÉTANCHÉITÉ
+D'HUILE AVANT DE L'ARBRE MOTEUR
+
+(a)  Dégager le joint d'étanchéité d'huile en faisant levier
+à l'aide d'un tournevis.
+
+(b) Emmancher un joint d'étanchéité d'huile neuf à l'aide
+de l'outil spécial SST.
+
+SST 09608-20012 (09608-00080, 09608-03020)
+Profondeur de joint d'étanchéité d'huile: 1,0 — 2,2 mm
+lc) Enduire la lèvre du joint d'étanchéité d'huile de graisse
+
+AU BESOIN, REMPLACER LE JOINT D'ÉTANCHÉITÉ
+D'HUILE MONTÉ DU CÔTÉ GAUCHE
+
+(s)  Dégager le joint d'étanchéité d'huile en faisant levier
+à l’aide de l'outil spécial SST.
+
+SST 09608-20012 (09608-00030, 09608-03020)
+
+{b) _ Emmancher un joint d'étanchéité d'huile neuf jusqu'à
+affleurement avec le surface du carter.
+
+SST 09316-60010 (09316-00010)
+{c) ane la lèvre du joint d'étanchéité d'huile de graisse
+P.
+
+AU BESOIN, REMPLACER LE JOINT D'ÉTANCHÉITÉ
+D'HUILE MONTÉ DU CÔTÉ DROIT
+
+(8)  Dégager le joint d'étanchéité d'huile en faisant levier
+à l'aide d'un tournevis.
+
+(b)_ Emmancher un joint d'étanchéité d'huile neuf à l'aide
+de l'outil spécial SST jusqu'à sffleurement avec la sur-
+face du carter.
+
+SST 09316-60010 (09316-00010)
+(c)  Enduire la lèvre du joint d'étanchéité d'huile de graisse
+
+AU BESOIN, REMPLACER LA CAGE EXTÉRIEURE MON-
+TÉE DU CÔTÉ GAUCHE DU ROULEMENT LATÉRAL
+
+(a) EL o la cage extérieure à l'aide de l'outil spécial
+
+SST 09608-20012 (09608-00060, 09608-03020)
+
+{b) Remonter la bague de retenue de roulement sans joint
+torique.
+
+lc) Serrer les boulons de la bague de retenue au couple
+prescrit.
+
+Couple de serrage: 185 cm.kg (18 N-m)
+
+(d) Logerla cale d'épaisseur la plus mince dans le carter.
+(Consulter le tableau de la page BM-70)
+
+(e) Emmancher une cage extérieure neuve à la presse en
+se servant de l'outil spécial SST.
+
+SST 09608-20012 (09608-03020, 09608-03060)
+
+AU BESOIN, REMPLACER LA CAGE EXTÉRIEURE MON-
+TÉE DU CÔTÉ DROIT DU ROULEMENT LATÉRAL
+
+{a\) Chasser la cage extérieure et la cale d'épaisseur à
+l'aide de l'outil spécial SST.
+
+SST 09608-20012 (09608-00030, 09608-03020)
+(b) Loger la cale d'épaisseur dans le carter.
+
+le) Emmancher une cage extérieure neuve à la prèsse en
+se servant de l'outil spécial SST.
+
+SST 09608-20012 (09608-03020, 09608-03060)
+

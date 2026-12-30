@@ -1,0 +1,68 @@
+CIRCUITS ÉLECTRIQUES DE LA CARROSSERIE — Combiné de bord EC-59
+
+Manomtre d'hutté Système de manomètre de pression d'huile
+
+: VÉRIFIER LE FONCTIONNEMENT DU RÉCEPTEUR DE
+— 4 — MANOMETRE
+FES (Fonctionnement)
+b": Sonte (a) Débrancher le bloc raccord de câblage de la sonde
+
+émettrice ; '
+de jauge émettrice de jauge.
+
+{b) Placer le contacteur d'allumage en position ON et véri-
+fier que l‘aiguille du manomètre d'huile va se placer
+sur la position de basse pression.
+
+f—+#-—
+
+gE1222
+
+Lampe de contréle de 3,4 W {e) Mettre la borne du bloc raccord de céblage de fais-
+ceau de fils électriques à la masse en passant par
+l'intermédiaire d’une lampe de contrôle dé 3,4 W.
+
+{d) Placer le contacteur d'allumage en position ON pour
+vérifier que la lampe s'allume et que l'aiguille du mano-
+mètre d'huile va se placer sur la position de liquide
+chaud.
+
+Si le fonctionnement n'est pas satisfaisant, effectuer une
+mesure de résistance de la sonde émettrice de jauge.
+
+B£Ot44
+
+(Résistance)
+
+Mesurer la résistance du récepteur de jauge entre les
+bornes.
+
+Résistance: environ 42 {
+
+Remplacer le récepteur de jaugé quand l'indication de résis-
+tance n'est pas conforme aux spécifications,
+
+Conduite à gauche Conduite à droite
+
+BE tS26 BEIR2E
+
+2. VÉRIFIER L'ÉMETTEUR DE JAUGE
+
+(a) Débrancher l& bloc raccord de câblage de la sonde
+émettrice de jauge.
+
+Lampe dé contrôle de 3,4 W {tb} Appliquer la tension de la batterie à la bome de la
+ÉS sonde émettrice de jauge en passant par l'intermé-
+diaire d'une lampe de contrôle de 3,4 W.
+
+{c) Vérifier que la lampe ne s'allume pas quand le moteur
+Batterie est arrêté.
+
+© (d) Vérifier que la lampe clignote quand le moteur est en
+I marche. Le nombre de clignotements doit varier avec
+
+le régime du moteur.
+meerer Remplacer l'émetteur de jauge quand l'indication de résis-
+
+tance n'est pas conforme aux spécifications.
+

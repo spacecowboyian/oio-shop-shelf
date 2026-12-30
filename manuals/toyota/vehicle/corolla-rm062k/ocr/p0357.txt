@@ -1,0 +1,64 @@
+RES, |
+
+CIRCUITS ÉLECTRIQUES DE LA CARROSSERIE — Combiné de bord
+
+EC-47
+
+Except. Coupé:
+
+conduite à droite (GT:-i)
+
+Bloc raccord
+dé céblage ‘’B‘'
+
+Bloc raccord
+de cèblage ‘A
+
+Bloc raccord Bloc raccord
+de câblage "C”' de câblage ‘’D'’
+108 4 ? & ba 32
+
+O00C ln
+
+CL F2)
+
+No. Sur bloc raccord de câblage
+Capteur de vitesse
+rad. — Q A2 1 | Unit de réguletion de viresse
+— cs 2 | Mssse
+crade L 4 | Fusibie TAIL
+Econodrive 5 | Masse (sans rhéostat de réglage d'éclairage)
+renard À Bome 1 de rhéostat de réglage d'éclairage
+#80 ©) Voyant de feux de | (avec un rhéostat dé réglage d'éclairage)
+8-2 O— D arr 46 Giono O C-10 8 | Borne 10 de contacteur de désembueur de lunette arrière
+81 0—/1 —— Ts TN 10 | Borne 10 de contacteur de projecteurs sntibrouillerd arrière
+14]
+ln He 7 11 | Masse
+ou de sep 2 oil 12 | Sonde émettrice de thermomètre d'esu
+A0 O— Fi
+Voyant de décharge 1 | Borne 28 da commande combinés
+D4 © wo 8-8 Z | Borne 23 de commande combinée
+3 g | + | Bome 25 de commande combinée
+870 Juge & nvra See © è e 4 | Allumeur ou IA
+Q_ 2 3 7 | Fusible GAUGE
+Thérmométre d'eau > - #5 8 | Fusible CHARGE
+3 ê © 11 1 | Borne 2 de sonde émettrice de niveau d'essence
+Voyant do mveau
+d'essence ] 2 | Masse
+—Q C1 |
+Votont:dà frein j C 3 | Borne 3 de sondo émettrice dé niveau d'essence
+Vovant de vérification One 8 | Contréleur d'Econodrive de contacteur de dépression
+OS moteur o osse
+ovant d'ouvirtune 040 LI
+NO SE © 06 1 | Fusible CIG
+«4 Vayant d'écisirsge ] A6 3 | Fusible DOME
+<—0
+É 4 | Jauge émettrice de pression d'huile
+03 Montre élactrique
+mr, ô 6 | Contacteur de plafonnier sur porte
+Volumèbtre 8 | Bome 1 de contacteur de rappel de niveau de liquide dé
+1e) froin et contacteur da froin de stationnement
+Mimomtte 10 presaion d'inpie 8: | Fuslbis INE
+© DA 10 | ECU de TCCS
+BEST
+

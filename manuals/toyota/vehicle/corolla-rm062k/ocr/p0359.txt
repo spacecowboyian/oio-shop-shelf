@@ -1,0 +1,72 @@
+CIRCUITS ÉLECTRIQUES DE LA CARROSSERIE — Combiné de bord
+
+EC-49
+
+Sans compte-tours
+
+__" n —
+
+es à ES
+
+BEIRZS
+LREFI
+
+H2t19)
+
+{b) Placer l'aiguille du compteur de vitesse sur l'indica-
+tion 130 km/h et l'y maintenir.
+
+{c) Tourner plusieurs fois l'axe du compteur de vitesse
+et vérifier que la continuité entre les bornes À et B varie
+successivement.
+
+Remplacer lé compteur dé vitesse quand son fonctionne-
+ment n'est pes conforme aux spécifications.
+
+VÉRIFIER LA SONNERIE DE VITESSE LIMITE
+
+Appliquer la tension de la batterie par intermittence sur che-
+cune des bornes de le sonnerie et vérifier que la sonnerie
+retentit.
+
+NB: Le bruit par la sonnerie est déformé si la sonnerie
+est inclinée.
+
+Remplacer la sonnerie quand son fonctionnement n'est pas
+conforme aux spécifications.
+
+Système de compte-tours
+
+L'
+
+VÉRIFIER LE FONCTIONNEMENT DU COMPTE-TOURS
+{SUR LE VÉHICULE)
+
+(a) Brancher un compte-tours étalonné de mise au point
+et mettre le moteur en marche.
+
+MESURE DE PRÉCAUTION:
+
++ Le fait d'inverser les branchements du compte-tours
+endommage les transistors et les diodes internes.
+
++ Veiller à ne pas faire tomber ni buter le compte-tours au
+cours des opérations de dépose et de repose.
+
+{b) Comparer les indications fournies par le compte-tours
+étalonné et le compte-tours du véhicule.
+
+13,5 V c:c,, 25°C
+
+jai Gamme admissible ltr/mn)
+SEE Except. Coupé
+stondard (tr/mn) Coupé CT ec
+700 610— 750! 610— 750| 580— 720
+3.000 2.850—-3.150 | 2.930-3.380 | 2.800 —3.200
+5.000 4.850—5.160 | 5.000—5.400 | 4.800—5.200
+7.000 6.780—7,210 | 6.990-7,590 | 6.700—7.300
+
+Remplacer le compte-tours quand la marge d'erreur est trop
+
+grande.
+

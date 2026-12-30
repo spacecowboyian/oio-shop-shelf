@@ -1,0 +1,55 @@
+DIRECTION — Direction assistée (Pompe de direction assistée) DR-43
+
+VÉRIFICATION DE LA POMPE D'ASSISTANCE
+1. MESURER LE JEU DE GRAISSAGE DE L'ARBRE ET DU
+/ MANCHON
+
+Mesurer le jeu de graissage à l’aide d’un micromètre et d'un
+pied à coulisse.
+
+Jeu standard: 0,01 — 0,03 mm
+Limite de jeu: 0,07 mm
+
+Rempiacer la pompe d'assistance si la limite de jeu est
+dia mit dépassée.
+
+2. VÉRIFIER LE ROTOR ET LES AILETTES
+us (8) Mesurer la hauteur, l'épaisseur et la longueur des ailet-
+tes à l'aide d'un micromètre.
+
+Hauteur minimum: 8.00 mm
+Epaisseur minimum: 1,77 mm
+Longueur minimum: 14,97 mm
+
+Hauteur
+
+{b) Mesurer le jeu entre gorge de rotor et ailette à l'aide
+d'un jeu de cales d'épaisseur.
+
+Limite de jeu 0,028 mm
+
+Si la limite maximum ést dépassée, remplacer la plaque de
+pompe et/ou le rotor par un élément possédant urie mar-
+que identique à celle de la bague de came.
+
+Marque gravée: 1, 2, 3, 4 ou aucune
+
+N.B.: llexiste cinq longueurs d'ailettes pour les marques
+sut rotor et bague de came suivantes:
+
+Marque gravée
+Sur rotor et Longueur d'aillette mm
+bägue de came
+Aucune 14,996 — 14,998
+1 14,994 — 14,996
+2 14,992 — 14,984
+3 14,990 — 14,992
+4 14,988 — 14,990
+
+3, bi L'ÉTAT DE LA SOUPAPE RÉGULATRICE DE
+DÉBIT
+
+(a)  Enduire la soupape de liquide de direction assistée et
+vérifier qu'elle descend sans être ralentie dans l'ori-
+fice de soupape sous son propre poids.
+

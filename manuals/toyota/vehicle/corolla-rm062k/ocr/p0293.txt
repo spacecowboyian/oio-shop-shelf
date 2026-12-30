@@ -1,0 +1,101 @@
+DIRECTION — Direction assistée (Boîtier de direction)
+
+sA210û
+
+L'UPARES
+
+Longueur de
+pivotement
+t
+
+Sñ2135
+
+36 d Rondelle 2
+
+è griffes e
+
+PT AS
+
+LS pivotement !
+
+Ms190
+A0573 25519
+
+2528
+
+13.
+
+14.
+
+15.
+
+lc) Ramener le couvercle du ressort de guide de créme
+lère sur 15° dans le sens inverse à l’aide de l'outil pl
+cial SST.
+
+SST 09612-24013 (09612-10022)
+
+(à) Tourner l'axe dû distributeur hydraulique vers la dr
+et vers la gauche, une ou deux fois.
+
+(e}  Desserrer le couvercle du ressort jusqu'à ce que le
+sort de compression de crémaillère n‘agisse plus:
+
+{f) Se munir de l'outil spécial SST et d'un indicateur j
+couple, serrer le couvercle du guide de ressort de c#
+Maillère jusqu'à ramener la précharge dans les |
+tes prescrites.
+
+SST 09612-24013 (09612-10022) et 09616-00010
+
+Précharge (en rotation}: 8 — 13 cm.kg (0,8 — 1,3 Nm
+
+REPOSER LE CONTRE-ÉCROU DU COUVERCLE DE
+SORT DE GUIDE DE CRÉMAILLÈRE
+
+(ä)  Enduire de l'étanchéifiant liquide sur 2 où 3 fitets
+contré-écrou.
+
+Etanchéifiant:
+Pièce No. 08833-00080, THREE BOND 1344, L
+TITE 242 ou un produit équivalent
+
+(b) Reposer le contre-écrou à l'aide de l'outil spécial SS
+et le serrer au couple prescrit.
+
+SST 09612-24013 (09612-10022) et 09617-12020
+Couple de serrage: 390 cm.kg (38 N-m)
+
+N.B.: Se servir d'une clé dynamométrique dont la longuet
+de pivotement est de 30 cm.
+
+{c) Contre-vérifier le réglage de précharge totale.
+REPOSER LES RONDELLES À GRIFFES ET RÉ-ACCOUPLER
+LES EMBOUTS DE CRÉMAILLÈRE
+
+{a} Reposer une rondelle à griffes neuve.
+
+{b)_ Reposer les embouts de crémaillère à l'aide de l'outil
+SST et les serrer au couple prescrit.
+
+SST 09612-10093 (09628-10020) et
+09612-24013 (09617- 24010)
+
+Couple de serrage: 730 cm.kg (72 N-m)
+
+N.B.: Se servir d'une clé dynamométrique dent la longueur,
+de pivotement est de 34 cm.
+
+(c)  Mater la rondelle à griffes avec un mandrin en laiton!
+et un marteau:
+
+REPOSER LES SOUFFLETS DE PROTECTION DE CRÉMAIL-
+LÈRE, LES COLLIERS DE FIXATION ET LES ATTACHES
+
+(8) Vérifier que l'ouverture du tube n'est pas bouchée par
+de la graisse.
+
+N.B.: Si le tube est bouché, la pression interne du souf-
+flet de protection variera après l'assemblage et une
+manoeuvre du volant,
+

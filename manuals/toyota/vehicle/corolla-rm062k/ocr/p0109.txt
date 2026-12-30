@@ -1,0 +1,62 @@
+ENSEMBLE BOITE DE VITESSES
+
+BA-4 AUTOMATIQUE ET PONT AVANT — Description
+SYSTÈME À COMMANDE HYDRAULIQUE
+Construction
+
+La commande hydraulique se compose de la pompe à huile entraînée par le moteur chargée d'entretenir 18
+pression hydraulique, un distributeur hydraulique régulant la pression hydraulique ainsi que l'ouverture et
+la fermeture des passages de circulation de liquide et une soupape régulatrice produisant la pression hydraus.
+lique requise en fonction de la vitesse de déplacement du véhicule.
+
+Fonctionnement
+
+La pression hydraulique assurée par la pompe à huile est contrôlée par la soupape réaulatrice de pression
+d'huile de sorte que la pression d'huile régulée par la soupape régulatrice de pression d'huile est appelée
+‘’pression de canalisation".
+
+La pression de canalisation engendre la pression hydraulique nécessaire à la préssion d'accélération et la
+pression de régulateur de pression d'huile. Par ailleurs, la pression de canalisation engendre la pression hydrau-
+lique nécessaire au fonctionnement de chacun des freins et des embraÿages du train planétaire épicycloïdal.
+
+Le papillon des gaz produit la pression hydraulique appelée ‘‘pression d'accélération’’ répondant aux diverses
+commandes de la pédale d'accétérateur. La pression d'accélération croit avec la pression exercée sur la pé-
+dale d'accélérateur.
+
+La soupape régulatrice de pression d'huile produit la pression hydraulique appelée ‘‘pression de régulateur’
+en fonction de la vitesse de déplacement du véhicule. La pression de régulateur croît avec l'accroissement
+de vitesse du véhicule.
+
+Quand un changement de rapport de démultiplication a lieu, en fonction de la différence entre la pression
+d'accétération et la pression de régulateur, chacun des tiroirs de passage réagit en conséquence, les pas-
+sages de liquide menant aux embrayages et aux freins du train planétaire épicycloïdal sont ouverts tandis,
+que les embrayages et les freins sant commandés.
+
+Le fonctionnement du système de commande hydraulique est représenté ci-dessous en prenant comme exemple
+le tiroir de passage 2-3:
+
+(Basse vitesse] IGrande vitesse]
+Position de vitesse: Seconde Position de vitesse: Troisième
+Ressort Ressort
+Pression ur Pressi iroi
+É ; Tiroir:de tession Tiroir de
+d'accélératior passage 2-3 d'accélération passage 2-3
+Pression de Pression de
+canalisation por. canalisation === Vers
+—+ l'embrayage ’
+Û direct Qi ] Lonnaeqe
+—={ {1h
+Pression de 2 | Pression de
+régulateur régulateur
+AT AT2837
+
+Le pression de régulateur est faible. Quand la vitesse du véhicule croît, la pression de régu-
+Le tiroir de passage 2-3:est repoussé vers le bas sous | Iateur augmente aussi et asServit la pression d'accélé-
+la pression d'accélération et ls force du ressort. ration et ls force du ressort. || s'ensuit que le tirair de
+Le passage du liquide de pression de canalisation #st | passage 2-3 est repoussé Vers le haut. Le passage du
+fermé. liquide de pression de canalisation est ouvert,
+
+l'embrayage direct entre en fonction et le passage en trai-
+
+sième est opéré.
+

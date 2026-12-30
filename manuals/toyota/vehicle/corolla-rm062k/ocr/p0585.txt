@@ -1,0 +1,85 @@
+SCHÉMAS DE CÂBLAGE
+
+PROCÉDÉ D'INTERPRÉTATION DE CE CHAPITRE
+BLOC DE RACCORDEMENT OÙ BLOC INTERMÉDIAIRE
+
+Couleur de fil No. de bloc
+
+A-G
+
+Couleur de fil
+
+<
+
+Interne au bloc
+
+COULEUR DE FIL
+
+La couleur des fils est identifiée à l’aide d'un code alphabétique qui est le suivant.
+
+B = Noir L Bleu
+
+BR = Brun LG = Vert clair
+G = Vert O = Orange
+GR = Gris P Rose
+
+R = Rouge
+V = Violet
+W= Blanc
+Y = Jaune
+
+La 1ère lettre indique la couleur fondamentale du fil de base et la 2ème la couleur des rayures.
+Exemple: R-G signifie que la couleur du fil est le rouge et celle des rayures, le vert.
+
+ABRÉVIATIONS
+
+Les abréviations suivantes sont employées dans les schémas de cablage.
+
+AIC = Climatiseur J/B
+AT Boîte-pont automatique L/B
+CB Coupe-cireuit LH
+Coupé MIT
+DL Serrure de porte
+Valve de purge électrique RH
+
+Unité de commande S/D
+électronique SW
+
+Injection
+électronique de carburant
+
+Europe
+Elément-fusible
+
+Accroissement de la pression
+d'essence
+
+Toutes zones
+
+Ensemble d'allumage
+électronique intégré
+
+= Bloc de raccordement
+
+Liftback
+
+Gauche
+
+Bolte-pont mécanique
+Surmuitiplicateur
+Droit(e)
+
+Berline
+Contacteur/interrupteur
+
+Dispositif de positionnement de papillon
+des gaz
+
+Système à induction variable Toyota
+Soupape de commutation à dépression
+Royaume-Uni
+
+Avec
+
+Sans
+

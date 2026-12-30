@@ -1,0 +1,93 @@
+CIRCUIT DE FREINAGE — Servotrein
+
+FR-15
+
+HNOLA2
+
+M0
+
+LIFE
+
+ite à droite
+r
+
+LE
+ÈS
+
+Côté moteur
+
+e à gauche et 2E en version
+
+| Ï = injsction
+
+d'air
+
+Côté servofrein
+
+Î — Absence
+
+d'air
+
+éems Air
+
+Côté servotrein
+
+Ææ Absence
+fR1722
+#1243
+
+3. SÉPARER LA MEMBRANE ASSEMBLÉE DU CARTER POS-
+TÉRIEUR
+
+4. SÉPARER LE JOINT D'ÉTANCHÉITÉ DU CARTER POS-
+TÉRIEUR
+
+Retirer le joint d'étanchéité à l'aide de l'outil spécial SST,
+SST 09308-00010
+
+5. SÉPARER LE CORPS DE SOUPAPE ET LA MEMBRANE DU
+PISTON DE SERVOFREIN
+
+(a) Installer l'outil spécial SST dans un étau.
+SST 09736-27010
+
+{b} Installer la membrane assemblée sur l'outil spécial SST
+et tourner l'ensemble de façon à séparer le corps de
+soupape du piston de servofréin.
+
+ic) Séparer la membrane du piston de servofrein.
+
+6. SÉPARER LA TIGE D'ACTIONNEMENT DU CORPS DE
+SOUPAPE
+
+(a)  Repousser la tige d'actionnement dans le corps de
+soupape et retirer la clavette d'arrêt,
+
+{b) Sortir la tige d'actionnament avec ses deux éléments.
+
+7. SÉPARER LE DISQUE DE RÉACTION DU CORPS DE
+SOUPAPE
+
+8. DÉPOSER LE JOINT D'ÉTANCHÉITÉ DE CORPS DE SOU-
+PAPE ET L'ANNEAU CIRCULAIRE DU CARTER ANTÉRIEUR
+
+INSPECTION DU SERVOFREIN
+
+VÉRIFIER LE FONCTIONNEMENT DU CLAPET DE RETENUE
+(Moteur à essence)
+{a) Déposer le clapet de retenue.
+
+(b)_ Vérifier que l'air circule norrnalement du servofrein au
+moteur.
+
+(c) S'assurer que l'air ne peut pas circuler du moteur au
+servofrein.
+
+AU besoin, remplacer le clapet de retenue.
+(d) Reposer le clapet de retenue.
+
+le) Serrer le clapet de retenue au couple prescrit. (Con-
+duite à gauche et 2E en version conduite à droite)
+
+Couple de serrage: 575 cm.kg (56 Nm)
+

@@ -1,0 +1,78 @@
+L_ | : u
+
+SE:38 SUSPENSION ET ESSIEU —
+
+Moyeu d'essieu arrière et support (Type à jambe
+élastique de suspension Mac-Pherson)
+
+AA1207 fA1266
+
+£a00Qû
+
+RAI?EN
+
+SA00O?
+
+SA0G14
+
+2.
+
+REMPLACEMENT DES BOULONS D'ESSIEU
+ARRIÈRE
+{Se reporter à la page SE-13)
+
+REPOSER LE MOYEU D'ESSIEU ARRIÈRE
+
+(a) Reposer le frein complet où le couverclé pa
+poussière et un joint d'étanchéité d'huile neuf sur
+support d'essieu arrière.
+
+(b) (Type à tambour de frein)
+
+Rebrancher provisoirement la canalisation de frein
+plateau d'appui.
+
+{ci Reposer les quatre boulons d'assemblage de moy,
+d'essieu et les serrer au couple prescrit.
+
+Couple de serrage: 820 cm.kg (80 Nm)
+
+SERRER LA CANALISATION DE FREIN AU COUPLE
+PRESCRIT
+
+Serrer le raccord de canalisation de frein au couple prescrit
+à l'aide de l'outil spécial SST,
+
+SST 09751-36011
+Couple de serrage: 155 cm.kg (15 Nm)
+
+REPOSER LE TAMBOUR DE FREIN OU LE ROTOR ROTATIF
+
+REPOSER LES ROUES ET ABAISSER LE VÉHICULE AU SOL
+(a) Reposer les roues.
+
+{(b) Retirer les chandelles d'appui et faire rebondir le vé-
+hicule de facon à équilibrer la suspension.
+
+SERRER LES BOULONS D'ASSEMBLAGE DU SUPPORT
+D'ESSIEU ARRIÈRE AU COUPLE PRESCRIT
+
+Serrer les boulons d'assemblage de support d'essieu ar-
+tière au couple prescrit quand le poids du véhicule repose
+sur la suspension.
+
+Couple de serrage:
+
+Barre de réaction à support d'essieu arrière
+1.200 cm.kg (118 N-m)
+
+Bras de suspension No. 1 et No. 2 à support
+d'essieu arrière
+1.200 cm.kg (118 N-m)
+
+PURGER LE CIRCUIT DE FREINAGE
+{Se reporter à la page FR-7)
+
+VÉRIFIER LA GÉOMÉTRIE DES ROUES ARRIÈRE
+{Se reporter à la page SE-3)
+

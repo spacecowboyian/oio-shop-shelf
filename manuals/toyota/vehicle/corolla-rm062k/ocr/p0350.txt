@@ -1,0 +1,46 @@
+EC-40 CIRCUITS ÉLECTRIQUES DE LA CARROSSERIE — Combiné de bord
+
+Except. Coupé: conduite à gauche, avec un compte-to
+(Except. Europe: Except. GT:-i)
+
+Bloc rsccord Bloc raccord Bloc ractord
+de câblage ‘A’ de câblage ‘'B'" de câblage ‘‘C'*
+
+dé 3 & bà 324 rm di d a,
+
+ati
+No. Sur bloc raccord de câblage
+Voyant de décharge 1 | Borne 28 de commande combinée
+86 Voyant de Tue es
+* re 2 | Borne 23 de commande combinée
+Voyant as ceinture 3 | Borne 25 de commande combinée
+e Voyant de Hiveag Q 8-3 4 | Masse {sans rhéostat de réglage d'éclairage)
+d'essence ci Bormné 1 de théostat de réglnge d'éclairage
+ue Fe tartes O A ” Re un rhostat de réglage d'éclairage!
+8.2 O— ression d'huile ag 5 | Fusible TAIL
+Témoin de préchaufiage Si 7 | Bome 1 de commande de starter (séris EE]
+Voyant de frein Borne: 1 de contacteur de rappel de filtre à essence (sèrie CE)
+5 —Q 84 8 | Manocontact de busse pression d'huile
+Jouge de niveau 8 | Temporisateur de préchauffage {série CE)
+D — —0 24 10 | Bome 10 de contacteur de désermbueur de lunette orrièré
+A Tnermomanre deu © #10 2 | Fusible GAUGE
+de) —O C6 3 | Bome 2 de relois d'intégration
+Compte-rours
+FT 0 C7 4 | Borne 1 dé contactéur de rappel de niveu de liquide de frein, cuntne-
+€ SE . RS ë teur de frein de statiannument ét contuctour à dépression (sûre CE
++é— de sonnerie 5 | Fusible CHARGE
+| | Pa | 6 | Fusibile ENGINE
+8 | Borne 3 de sonde émettrice de nlvenu d'essénce
+Voyma de clignotant 10 | Masse
+tiroit
+A1 oyant de clignotant! 1 | Borne 2 de sonde émettrice de niveau d'essence
+AI o—0ÿ OVÉRT US leux +—0 ca 2 | Contacteur de plafonnier sur porte
+A2 de tout 3 | Fusible DOME
+ésombueur cé : .
+40 l arriè € 5 | Sonde émettrice de thermométre d'eau
+A Voyent d'ouverture 6 | Masse
+ca Je porte —0 t2 |
+Vovanx d'écisirage 7 | Allumeur ou IA (séries FE, AE)
+AS o—(- O A4 Borne 1 de copteur de vitesse (série CE)
+8 | Masse
+

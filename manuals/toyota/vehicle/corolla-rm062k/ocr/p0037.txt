@@ -1,0 +1,90 @@
+BM-18
+
+ENSEMBLE BOITE DE VITESSES MANUELLE ET PONT AVANT —
+
+Boñtes de vitesses
+C40, C50 et C52
+
+#2707 22108
+
+û20û4
+
+6,0 mm
+
+24738
+
+Côté moteur <
+
+CM9QC3
+
+62700 n2705
+
+6.
+
+10.
+
+REPOSER L'ANNEAU ÉLASTIQUE
+
+Choisir un anneau élastique favorisant un minimum de jeu
+axial et le rnonter sur l'arbre.
+
+Repère | Epaisseur en mm | Repère | Epaisseur en mm
+A 2,29 D 2,47
+B 2,35 E 2,53
+C 2,41 F 2,59
+
+MESURER LE JEU AXIAL DU PIGNON DE QUATRIÈME
+
+Mesurer le jeu axial du pignon de quatrième à l'aide d'un
+jeu de cales d'épaisseur.
+
+Jeu nominal: 0,10 — 0,55 mm
+
+SI L'ARBRE DE SORTIE A ÊTÉ REMPLACÉ, EMMANCHER
+LA GOUPILLE ÉLASTIQUE RAINURÉE
+
+Si l'arbre de sortie a été remplacé, emmancher la goupille
+élastique rainurée dans l'arbre sur une profondeur de 6,0
+mm,
+
+INTRODUIRE LE MOYEU D'EMBRAYAGE NO. 1 DANS LE
+MANCHON BALADEUR
+
+(a) Remonter le moyeu d'embrayage at les clavettes de
+sélection sur le manchon baladeur.
+
+(bl_ Reposer les ressorts des clavettes de sélection en
+prenant soin de les plaçer sous les clavettes de
+sélection.
+
+MESURE DE PRÉCAUTION: Effectuer le tierçage ap-
+proprié des ressorts de clavette de sélection de telle sorte
+que leurs coupes ne se trouvent pas dans le même
+alignement.
+
+REPOSER L'ENSEMBLE BAGUE DE BUTÉE, PIGNON DE
+PREMIÈRE, ROULEMENT À GALETS CYLINDRIQUES,
+BAGUE DE SYNCHRONISATION ET MANCHON
+BALADEUR NO. 1 SUR L'ARBRE DE SORTIE
+
+{a) Reposer la bille de blocage dans l'arbre.
+
+(bl  Engager correctement la rainure de la bague de bu-
+tée sur la bille de blocage au moment de reposer la
+bague de butée sur l'arbre.
+
+Enduire les roulements à galets cylindriques d'huile
+pour engrenagé.
+
+{c)
+
+(4) Monter la bague de synchronisation sur le pignon et
+faire coïncirler les rainures de la bague avec les
+
+clavettes de sélection.
+
+Reposer le pignon de première et le manchon baladeur
+No. 1 à l'aide d'une presse.
+
+(e)
+

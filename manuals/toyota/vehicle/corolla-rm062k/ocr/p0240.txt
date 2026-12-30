@@ -1,0 +1,30 @@
+DIRECTION — Colonne de direction (Colonne de direction non basculante) DR-7
+
+SA2038
+
+REMONTAGE DE LA COLONNE DE DIRECTION
+NON BASCULANTE
+
+{Se reporter à la page DR-4)
+1. REPOSER L'ARBRE PRINCIPAL SUR LE TUBE ENVELOPPE
+DE COLONNE
+
+(al Reposer un anneau élastique dans la gorge inférieure
+de l'arbre principal à l'aide d'une pince à anneau
+élastique.
+
+(b) Introduire l'arbre principal dans le tube enveloppe de
+colonne.
+
+{c) Se servir d'une paire de pinces à anneau élastique pour
+remonter un anneau élastique supérieur.
+
+REPOSER LA PLATINE DE FIXATION SUPÉRIEURE SUR LE
+TUBE-ENVELOPPE DE COLONNE
+
+(a) Reposer la platine de fixation supérieure à l'aide des
+deux boulons à tête conique.
+
+{b) Serrer chaque boulon à tête conique jusqu'à ce que
+la tête du boulon se brise.
+

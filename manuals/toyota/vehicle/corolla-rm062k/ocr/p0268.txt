@@ -1,0 +1,78 @@
+DIRECTION — Direction assistée (Vérifications sur le véhiculé) DR-35
+
+bloquée Ÿ
+
+A9403
+
+VÉRIFIER QUE LA TEMPÉRATURE DU LIQUIDE ATTEINT
+AU MOINS 80°C
+
+METTRE LE MOTEUR EN MARCHE ET LE LAISSER TOUR-
+NER AU RÉGIME RALENTI
+
+VÉRIFIER L'INDICATION DE PRESSION DU LIQUIDE APRÈS
+AVOIR FERMÉ LA SOUPAPE
+
+Fermer la soupape du manomètre de pression et observer
+l'indication de pression fournie par lé manomètré.
+
+Pression minimum:
+Moteur 2E 55 kg/em* (5.394 kPa)
+Moteur 4A 65 kg/cm* (6.374 kPa)
+Moteur 1C 75 kg/cm? (7.355 kPa)
+
+NB: Ne pas conserver la soupape fermée pendant plus
+de 10 secondes.
+
+Si la pression est insuffisante, remettre la pompe d'assis-
+tance en état ou ls remplacer.
+
+OUVRIR ENTIÈREMENT LA SOUPAPE
+
+VÉRIFIER ET RELEVER L'INDICATION DE PRESSION AU
+RÉGIME DE 1.000 TR/MN
+
+VÉRIFIER ET RELEVER L'INDICATION DE PRESSION AU
+RÉGIME DE 3.000 TA/MN
+
+Vérifier qu'il existe une différence de pression égale ou infé-
+rieure à 5 kg/orn? (490 kPa) entre les vérifications effec-
+tuées aux régimes de 1.000 et 3.000 tr/mn.
+
+Si la différence de pression est excessive, réparer ou rem-
+placer la soupape régulatrice de débit de là pompe
+d'assistance.
+
+VÉRIFIER L'INDICATION DE PRESSION QUAND LE
+VOLANT EST BRAQUÉ JUSQU'EN BUTÉE
+
+Vérifier tout d'abord que la soupape du manomètre de pres-
+sion est complètement ouverte et que le moteur tourne au
+régime ralenti.
+
+Pression minimum:
+Moteur 2E 55 kg/cm* (5.394 kPa)
+Moteur 4A 65 kg/em? [6.374 kPa)
+Moteur 1C 75 kg/cm* (7.355 kPa)
+
+Si le pression est basse, c'est l'indice que le boîtier de direc-
+tion a des fuites internes et qu'il doit être remis en état où
+remplacé.
+
+MESURER LES EFFORTS DE BRAQUAGE
+
+Placer le volant en position droite et laisser le moteur tour-
+ner au régime ralenti.
+
+Se servir d'une clé dynamométrique pour mesurer les
+efforts de braquage dans les deux directions.
+
+Effort de braquage maximum: 60 cm.kg (5,9 N-m)
+
+Si les efforts de braquage sont excessifs, remettre le cir-
+cuit de la direction assistée en état.
+
+N.B.: Il faut également tenir compte du type de pnaurms-
+tiques, de la pression et la résistance de contact en sur-
+face avant d'effectuer ces vérifications.
+

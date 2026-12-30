@@ -1,0 +1,30 @@
+A-16 CARACTÉRISTIQUES D'ENTRETIEN — Circuit de freinage
+
+Couples de serrage
+
+Organe à serrer cm.kg
+
+Baulon de butée de piston x Maître-cylindre 100
+Maïtre-cylindre x Réservoir 17,5
+Moître-cylindre x Servofrgin 130
+Servotrein x Platine de pédale 130
+Contre-écrou d'étrier de servofrein 260
+Boulon dé fixation de cylindre récepteur de frein 8 disque avant 255
+Plateau de réaction de frein à disque avant x Fusée d'essieu 900
+Cylindre récepteur de frein 4 disque avant x Ecrou de raccord 310
+Ecrou de raccord de canalisation de frein 155
+Bouchon de purgeur 85
+Boulon de montage de cylindre récepteur de roue de frein à tambour arrière 100
+Piateau dé réaction de cylindre récepteur de roue de frein à disque arrière x Carter de pont arrière 475
+Boulon de montage de cylindra récepteur de roue de frein à disque arrière 200
+Cylindre récepteur de roue de frein à disque arrière x Boulon de raccord 310
+Ecrou de réglage de pédale de frein 375
+Levier de frein stationnement x Carrosserie 130
+Pompe 8 dépression x Alternateur 70 — 90 6,9 — 7,6
+Pompe à dépression x Clapet de retenue 750
+Pompe à dépression x Boulon de raccord (à dépression) 140
+Pompe à dépression x Raccord de sortie d'huile 325
+Soupape com. dépression x Platine de fixation de soupape com. dépres. 130
+Boulon de réglage de soupape com. dépression x Bras inférieur de suspension 260
+Soupape com. dépres, x Carrosserie 260
+

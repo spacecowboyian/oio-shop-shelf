@@ -1,0 +1,66 @@
+| FR-12 CIRCUIT DE FREINAGE — Maître-cylindre
+
+MESURE DE PRÉCAUTION: Le raccord du réservoir et de
+
+maître-cylindre étant du type à rondelle isolante, la
+—. d'assemblage est conçue pour qu'il n'y ait pas de sé
+tion du réservoir et du maître-cylindre et ne retienne
+
+à elle seule le réservoir. Ceci fait qu'il existe un écartemen
+au niveau du point A. Ne pas introduire de rondelles ni d'
+F A
+
+ment équivalent dans le but d'assurer un serrage total.
+
+F#OJBA
+
+REPOSE DU MAÎTRE-CYLINDRE
+{Se reporter à la page FR-9)
+
+1: NETTOYER SOIGNEUSEMENT LA GORGE AMÉNAG
+DANS LA SURFACE DE MONTAGE INFÉRIEURE
+MAÎTRE-CYLINDRE
+
+2. VÉRIFIER QUE LA MARQUE ‘‘UP"' IMPRIMÉE SUR LE MAN:
+CHON DE MAÏTRE-CYLINDRE EST ORIENTÉE CORREC:
+TEMENT
+
+089228
+
+3.  RÉGLER LA LONGUEUR DE LA TIGE DE POUSSÉE DU SER*
+VOFREIN AVANT DE REPOSER LE MAÎTRE-CYLINDRE
+{Se reporter à la page FR-21)
+
+4. REPOSER LE MAÏTRE-CYLINDRE
+
+Reposer le maître-cylindre et le joint sur le servofrein aveo
+les écrous puis le raccord à 3 Voies.
+
+Couple de serrage: 130 cm.kg 113 N-m)
+
+h1221
+
+5.  REBRANCHER LES CONDUITES FLEXIBLES DE FREIN
+
+Rebrancher les conduites flexibles de frein au maître
+cylindre à l'aide de l'outil spécial SST. Serrer les écrous
+de raccord au couple prescrit.
+
+SST 09751-36011
+Couple de serrage: 155 cm.kg (15 N-m)
+
+7%) 6. REBRANCHER LE BLOC RACCORD DE CÂBLAGE DU CON-
+TACTEUR DE NIVEAU DE LIQUIDE DE FREIN
+
+7. REMPLIR LE RÉSERVOIR DE LIQUIDE DE FREIN ET PUR-
+GER LE CIRCUIT DE FREIN {Se reporter à la page FR-7)
+
+NB: Si le maître-cylindre a été démonté ou remplacé,
+effectuer systématiquement une purge du circuit de frei-
+nage äprès avoir rempli de liquide de frein.
+
+8. VÉRIFIER SI DES FUITES DE LIQUIDE SE PRODUISENT
+
+9, VÉRIFIER ET RÉGLER LA PÉDALE DE FREIN
+(Se reporter à la page FR-6)
+

@@ -1,0 +1,58 @@
+CIRCUITS ÉLECTRIQUES DE LA CARROSSERIE — Système de toit ouvrant EC-83
+
+IModéle Coupé) Relais de commande de toit ouvrant
+
+Contacteur
+d'sll
+ui TT detoit
+ON ouvrant
+Ci
+
+Batterie interrupteur
+à j limiteur
+1}
+. a)
+_— Commande de Relais de commande Interrupteur Moteur de
+: toit ouvrant de toit ouvrant limiteur tait ouvrant
+
+(3 [SV lan Î 1
+16 1) LrASAS |: 4
+
+6t1750
+S'Ô-2-4 G:7:7 4.2 72
+
+\E
+
+"Dès que le contacteur d'allumage est placé en position ON, le courant circule de la batterie à la borne 7 du
+relais de commande de toit ouvrant.
+
+Des exemples de fonctionnement de la commande de toit ouvrant sont indiqués ci-après.
+
+Fonctionnement en mode OPEN
+
+Dès que la section "OPEN" de la commande de toit ouvrant est enfoncée, une continuité est établie
+entre la borne 5 du relais de commande de toit ouvrant et la masse de la carrosserie.
+
+Ensuite, le relais de commande de toit ouvrant entre en fonction et le courant peut circuler de la façon
+suivante: borne 7 — borne 3 du relais de commande de toit ouvrant = borne 2 — borne 1 du moteur
+de toit ouvrant = borne 2 = borne 6 du relais de commande de toit ouvrant — la masse de la carrosse-
+rie de sorte que le moteur de toit ouvrant entre en fonction et permet au toit ouvrant d'être ouvert,
+
+Fonctionnement en mode CLOSE
+
+Dès que la section ‘CLOSE’ de la commande de toit ouvrant est enfoncée, une continuité est établie
+entre la borne 1 du relais de commande de toit ouvrant et la masse de la carrosserie.
+
+Ensuite, le relais de commande de toit ouvrant entré en fonction et l& courant peut circuler de la facon
+suivante: borne 7 = borne 2 du relais de commande de toit ouvrant — borne 1 — borne 2 du moteur
+de toit ouvrant —= borne 3 — borne 6 du relais de commande de toit ouvrant = la masse de la carrosse-
+rie de sorte que le moteur de toit ouvrant entre en fonction et permet au toit ouvrant de se fermer.
+Quand le toit ouvrant se trouve à 100 mm de la position d'ouverture totale, l'interrupteur limiteur est
+arrété de sorte que la continuité entre ls borne 4 du relais de commande de toit ouvrant et la masse
+de la carrosserie est interrompue. Ceci a pour effet de mettre le relais de commande de toit ouvrant
+au repos et d'arrêter le toit dans la position où || se trouve.
+
+Dès que la commande de tait ouvrant est pressée une seconde fois, le relais de commande de toit ouvrant
+est à nouveau sollicité et excite l'interrupteur limiteur pour que les opérations reprennent comme décrit
+ci-dessus et permettent au toit ouvrant de parvenir à sa position de fermeture totale.
+

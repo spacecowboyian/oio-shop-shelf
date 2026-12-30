@@ -1,0 +1,50 @@
+12
+
+Boites de vitesses
+ENSEMBLE BOITE DE VITESSES MANUELLE ET PONT AVANT — C140 et C150 BM:39
+
+VM0O066
+
+: MTO07S CMOO10
+
+4.
+
+MESURER LE JEU DES FOURCHETTES DE SÉLECTION ET
+DES MANCHONS BALADEURS
+
+Mesurer le jeu entre le manchon baladeur et ta fourchetts
+de sélection à l'aide d'un jeu de cales d'épaisseur.
+
+Limite maximum: 1,0 mm >
+
+Remplacer la fourchette de sélection ou le manchon bal
+deur si le jeu est supérieur à la limite prescrite. N =
+
+AU BESOIN, REMPLACER LE ROULEMENT AVANT DE
+L'ARBRE MOTEUR
+
+(a) Extraire le roulement à l'aide de l'outil spécial SST.
+SST 09612-65014
+
+{b)  Reposer un roulement neuf à l'aide de l'outil spécial
+SST,
+
+SST 08310-35010
+
+AU BESOIN, REMPLACER LE ROULEMENT AVANT DE
+L'ARBRE DE SORTIE
+
+(a) Déposer le boulon et la plaque d'arrêt de roulement.
+(b) Chasser le roulement à l'aide l'outil spécial SST.
+SST 09308-00010
+
+(cl  Ernmancher un roulement neuf à la presse à l'aide de
+l'outil spécial SST.
+
+SST 09310-35010
+
+(ä)  Reposer la plaque d'arrêt de roulement et serrer le bou-
+lon au couple de serrage prescrit.
+
+Couple de serrage: 115 cm.kg (11 N+m)
+

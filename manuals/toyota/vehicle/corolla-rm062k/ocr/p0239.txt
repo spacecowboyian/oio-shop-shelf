@@ -1,0 +1,41 @@
+DIRECTION — Colonne de direction (Colonne de direction non basculante)
+
+INSPECTION ET RÉPARATION DE LA COLONNE
+DE DIRECTION NON BASCULANTE
+
+ir.
+
+INSPECTER LA PLATINE DE FIXATION SUPÉRIEURE
+
+Vérifier si le mécanisme antivol de direction fonctionne nor-
+mäalement,
+
+AU BESOIN, REMPLACER LE BARILLET DE CONTACTEUR
+D'ALLUMAGE
+
+(a) Placer la clé de contact en position ACC.
+
+{b) Repousser la ciavette d'arrêt avec une mince tige
+métallique et dégager le barillet de contacteur
+d'allumage.
+
+(c) Faire pivoter la plaque de contacteur d'allumage
+jusqu'à la position ACC et reposer le barillet de con
+tacteur d'allumage sur lé platine de fixation supérieure,
+
+INSPECTER LE ROULEMENT SUPÉRIEUR
+
+Vérifier les conditions de rotation du roulement supérieur
+et vérifier s'il produit un bruit anormal,
+
+Remplacer le tube enveloppe de colonne de direction si le
+roulement est usé ou endommagé.
+
+AU BESOIN, REMPLACER LE MANCHON D'ISOLEMENT
+
+(a) Dégager le manchon à l'aide d'un tournevis.
+
+{(b) Faire coïncider les trous de tube enveloppe et les
+ergots du manchon pour introduire le manchon dans
+le tube enveloppe de colonne.
+

@@ -1,0 +1,59 @@
+EC-34
+
+CIRCUITS ÉLECTRIQUES DE LA CARROSSERIE — Essuie-glaces et Lave-glaces
+
+#£1774
+
+0E1776
+
+Serr70
+
+SEtait
+
+Système de lave-glace
+1.
+
+2
+
+(f}  Raccorder le câble positif (+) de la batterie aux &
+nes 1 et 2 et le câble négatif (—) aux bornes 4
+pour vérifier qu'il y a une continuité entre tes bo
+1 et 3 pendant 3 à 5 secondes puis que la cont
+disparaît.
+
+(ag) Débrancher le câble positif (+) de la batterie de
+borne 2 et vérifier qu'il n'y a pas de continuité
+les bornes 1 et 3 pendant 9 à 15 secondes puis: Ê
+la continuité disparaît.
+
+Remplacer le relais si le fonctionnement n'est pas conf:
+aux spécifications.
+
+VÉRIFIER LA COMMANDE
+Se reporter au systéme d'essuie-glace, page EC-30.
+
+VÉRIFICATION DU MOTEUR
+
+Relier le câble positif (+) de la batterie à la borne 2-et
+câble négatif (—} 8 la borne 1 pour vérifier que le fonctions
+nement du moteur est normal. I
+
+MESURE DE PRÉCAUTION: Ces essais sont à effectuef
+rapidement (en moins de 20 secondes) pour éviter de brû-
+ler le bobinage du meteur.
+
+Remplacer le moteur si son fonctionnement n’est pas con
+forme aux spécifications.
+
+VÉRIFICATION DE LA VALVE DE LAVE-GLACE
+
+{al Souffler dans le conduit ‘’A°' pour vérifier que l'air sort
+normalement par le conduit ‘‘B‘'.
+
+{b) Appliquer la tension de la batterie aux bornes.
+
+{c)  Souffler dans le conduit ‘’A'’ pour Vérifier que l'air sort
+normalement par le conduit ‘’C'’.
+
+Remplacer la valve si son fonctionnement n'est pas con
+forme aux spécifications.

@@ -1,0 +1,52 @@
+CIRCUITS ÉLECTRIQUES DE LA CARROSSERIE — Système audio EC-87
+
+SYSTÈME AUDIO
+
+Dépannage
+SIGNIFICATION DES SYMBOLES
+LR Vérifi Vérifier ou remplacer Faire un essai en faisant
+EN C_) l'organe concerné ©: fonctionner l'autoradio
+ABSENCE TOTALE DE SON DE L'AUTORADIO ET DU LECTEUR DE CASSETTE
+
+STÉRÉO
+{3)
+
+Absence d'alimentation de l'autoradio ou du lecteur de cassette stéréo ou obtention du courant
+d'alimentation sans le son.
+
+Causes possibles:
+
++ Le fusible RADIO a sauté e Panne de haut-parleur
+
++ Court-circuit où coupure de fil dans le faisceau + Coupure de fil dans le faisceau de fils électri-
+de fils électriques d'alimentation ques de haut-parleur
+
++ Branchement incomplet des prises entre + Installation anormale de l'autoradio où du lec-
+l'autoradio et le lecteur de cassette stéréo teur de cassette stéréo
+
+* Branchement incomplet des prises de * Panne de l'autoradio ou du lecteur de cassette
+
+haut-parleur stéréo
+
+Bon état Passer à l'essai 2.
+TRemplecer le Ne saute pes Bon
+fusible, / (@)æ état
+Saute encore
+Vérifier s'il y à un court- $ Remplacer l'autoradio et
+éireuit dans le faisceau de fils AHOÿn ODER-GIEUNS Re VOntOUr de cauaite
+électriques d'alimentation. : \stéréo.
+Court-cireuit
+Vérifier et remettre en état le tais-
+ceau de flln électriques d'autoradio
+et le lecteur dé cassette stéréo.
+Passer à l'essai 3, |
+Qui
+L'ensemble des prises au dos de l'autors- Oui Le courant d'alimantation parvient-l Oui Les branchemunts de l'autoradio
+dio et du lecteur de cussette stéréo sont: aux prises de l'autoradio et du lecteur et du tecteur de cansette stéréo
+elles branchées correctement ? de cassette stéréo ? sont-ls réalisés correctement ?
+|
+Non | Non
+Refane les Vérifier et réparer lo faisceau de fils
+branchements électriques d'almentation de l'auto- ne
+correctement. radio at du lecteur de cassette stérét. mm
+

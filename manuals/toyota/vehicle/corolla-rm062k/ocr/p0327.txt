@@ -1,0 +1,66 @@
+CIRCUITS ÉLECTRIQUES DE LA CARROSSERIE — Dispositifs d'éclairage EC-17
+
+Vérification de système
+
+(Se reporter à la page EC-4 pour savoir comment procéder)
+
+Choisir tout d'abord le point auquel se rapporte la panne dans {a colonne PANNE du tableau de dépan-
+nage et chercher ensuite les codes qui s’y rapportent dans la colonne ORDRE DE VÉRIFICATION.
+Se servir du tableau de vérification pour vérifier le premier point indiqué dans la colonne ORDRE DE
+VÉRIFICATION.
+
+Si le résultat des vérifications est satisfaisant, passer au point de dépannage suivant Quand il n'existe
+plus d'autres codes, passer 8 l'opération (4).
+
+Si le résultat des vérifications n'est pas satisfaisant, Vérifier le point de dépannage mentionné dans
+la colonne ORIGINE POSSIBLE du tableau de vérification. Quand les vérifications sont terminées, vérifier
+encore une fois le fonctionnement du système. Si ie résultat des vérifications n'est toujours pas satis-
+faisant, vérifier le point de dépannage suivant.
+
+Si tous les points de vérification donnent satisfaction, vérifier le point de vérification qui s'y rapporte
+dans la colonne ORIGINE POSSIBLE du tableau de dépannage.
+
+Système rétractable de projecteurs
+ableau de dépannage]
+
+PANNE ORDRE DE VÉRIFICATION ORIGINE POSSIBLE
+
+Lüs projecteurs ne se relévent pas quand ts com- A=567C20 «+ Détaillunee de circuit de bome 4 du
+mande d'éclairage est placée an position HEAD môteur de rétratour de projecteurs
+
+Les projecteurs Se rétractent quand ln commande :
+d'éclnirsde est cormmutée de [a position HEAD à — RS f = ass
+ka position TAIL ou UP
+
+Les projecteurs ne 58 rétractent pas quand la à
+» d F 6 — a Défailiance de circuit de bome 4 du
+‘"snshsé d'éclairage es1 placée en position A8 :E — D motour de rétrosteur de projecteurs
+
+plantation des organes et schéma du bloc raccord de câblage]
+
+Bloc raccord de câblage de moteur de rétrecteur de projecteurs sur faisceau de fils électriques
+
+LLALS IL
+
+\rrabieau de vérification]
+
+HDébrancher le bloc raccord de câblage du moteur de rétracteur de projecteurs et vérifier le bloc raccord
+“de câblage sur le faisceau de fils électriques.)
+
+|
+CODE | BRANCHEMENT | CONDITIONS DE VÉRIFICATION ae ORIGINE POSSIBLE
+
+À Fe Vénfier le moteur de rétracteur de pro- Bon état Défaillance du moteur de
+jocteurs (se reporter à la nage EC-24] rétracteur de projecteurs
+
+8 5 — Masse T Continuité Défaillance de circuit de borne 5
+
+c pemes [RENTE PER Continuité Défaillance-de ciréuit de borne 1
+
+D 2 — Masss : Version del Défaillance de ciroult de borne 2
+
+batterie
+E 3 — Masse cs nids :d'écirege commande Continuité Défaillance de cirauit de borne 3
+
+le position HEAD à ts position OFF
+

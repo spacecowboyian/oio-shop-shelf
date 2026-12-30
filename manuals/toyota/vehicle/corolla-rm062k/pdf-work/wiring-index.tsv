@@ -1,0 +1,40 @@
+sheet_cell	fr	en	pdf_page
+1-1	Alimentation électrique	Power supply	587
+1-2	Démarrage	Starting	587
+1-4	Injection électronique de carburant (EFI)	Electronic fuel injection (EFI), first diagram	589
+1-7	Injection électronique de carburant (EFI)	Electronic fuel injection (EFI), 4A-GE with oxygen sensor	591
+2-2	Charge	Charging	592
+2-4	Allumage	Ignition	594
+2-6	Bougies de préchauffage	Glow plugs	595
+2-8	Ralenti accéléré	Fast idle	596
+3-1	Système anti-pollution (sans sonde à oxygène)	Emissions control, without oxygen sensor	597
+3-3	Système anti-pollution (2E avec sonde à oxygène)	Emissions control, 2E with oxygen sensor	598
+3-4	Système anti-pollution (4A-F avec sonde à oxygène)	Emissions control, 4A-F with oxygen sensor	599
+3-5	Ventilateur de radiateur	Radiator fan	599
+3-7	Climatiseur (avec chauffage), climatiseur (sans chauffage) et chauffage	Air conditioning and heating, left-hand drive	601
+4-2	Climatiseur (avec chauffage), climatiseur (sans chauffage) et chauffage	Air conditioning and heating, right-hand drive	603
+4-6	Bloc d’instruments de bord	Instrument cluster	605
+4-8	Feux de recul	Reversing lights	606
+5-1	Dégivrage	Defogger	607
+5-2	Essuie-glace et lave-glace de pare-brise	Windshield wiper and washer	608
+5-3	Essuie-glace et lave-glace arrière	Rear wiper and washer	608
+5-4	Lave-phares	Headlight washers	608
+5-4	Toit ouvrant	Sunroof	609
+5-6	Lève-glace électriques	Power windows	610
+5-8	Verrouillage de portières	Door locks	611
+6-3	Feux arrière et éclairages	Tail lights and illumination	613
+6-5	Phares	Headlights	615
+6-7	Phares (Allemagne de l’Ouest, Norvège, Suède, Finlande)	Headlights, West Germany, Norway, Sweden and Finland	616
+7-1	Phares (Royaume-Uni)	Headlights, United Kingdom	617
+7-3	Phares (modèle escamotable)	Headlights, retractable type	618
+7-5	Clignotants et feux de détresse	Turn signals and hazard lights	619
+7-6	Avertisseur sonore	Horn	620
+7-7	Feux de stop	Brake lights	621
+7-7	Contacteur de feux anti-brouillard arrière	Rear fog light switch	621
+7-8	Chauffage de sièges	Seat heaters	621
+8-1	Allume-cigare	Cigarette lighter	622
+8-1	Montre	Clock	622
+8-2	Ceintures de sécurité	Seat belts	622
+8-3	Interrupteur d’éclairage intérieur	Interior light switch	623
+8-4	Autoradio et lecteur de cassette stéréo	Radio and stereo cassette player	624
+8-5	Rétroviseurs télécommandés avec réchauffeur	Heated power mirrors	625

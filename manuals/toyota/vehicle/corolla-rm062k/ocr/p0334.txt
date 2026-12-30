@@ -1,0 +1,68 @@
+EC-24
+
+CIRCUITS ÉLECTRIQUES DE LA CARROSSERIE —- Dispositifs d'éclairage
+
+Côté faisceau de
+
+Système rétractable de projecteurs
+
+1. VÉRIFIER LE RELAIS DE RÉTRACTEUR DE PROJEC
+
+Débrancher le bloc raccord de cäblage du relais et vérités
+l’état du bloc raccord de câblage côté faisceau de fils éleé
+triques d'après les indications du tableau ci-dessous.
+
+ALL
+Elément à vérifier | Btanchament de l'ins- Conditions de vérification Valeur spécifiée
+Contnite j — Pres - *! Continuité
+22 7 Cosition de Saut en position élevée maximun Continuité
+#7 projecteurs Position relevée maximum Aicüne continuité
+"22 — 11 Saut on porition minimum Continuité
+“5-11 Position dé projecteurs ’
+Position minimum Aucune continuité
+OFF ou HEAD Aucune continuité
+6 — Manse Mers Mes
+DANLCNTSE UP où TAÏL Continuité
+Position dela com- OFF, UP ou TAIL Auoune continuité
+B — Müsse mande d'éclairige HEAD Continuité
+Inverseur feux de route-croigement placé en position dé Cantinuité
+cligroturnent ét commande d'éclairage an position OFF
+12 — Masse _ Continuité
+3 — Mouse - Tension de batterie
+Tension
+10 — Masse _ Tension de batterie
+
+“1: Une résistance est relsvée parce que ce circuit est mis à la masse du moteur.
+*2: Appliquer les pointes de touché de façon que lé courant proveriant du ohmmiétre puisse cinculer d'aprés l'ordre mentionné plus tri
+
+Bé10t0
+
+Le
+
+5t1008
+
+Remplacer le relais les vérifications sont comme indiquées
+
+2. VÉRIFIER LE MOTEUR DE RÉTRACTEUR DE
+PROJECTEURS
+{Diode/continuité)
+
+(a) Commander le moteur de façon à placèr les projée
+tœurs en position haute ou basse maximum.
+
+(b] Appliquer la pointe de touche de l'ohmmètre de facot
+que le courant provenant de l'appareil puisse cir
+de !8 borne 1 à le borne 2 puis vérifier qu'il n'y a ps#
+de continuité.
+
+(C) Appliquer la pointe de touche de l'ohmmètre de facom
+que le courant provenant de l'appareil puisse circuies
+de la borne 3 à la borne 2 puis vérifier qu'il n'y a ps:
+de continuité.
+
+(d) Inverser la position des pointes de touche de l'o
+mètre et vérifier qu'il Y a une continuité.
+
+Remplacer le moteur quand la continuité n'est pas confo
+aux spécifications.
+

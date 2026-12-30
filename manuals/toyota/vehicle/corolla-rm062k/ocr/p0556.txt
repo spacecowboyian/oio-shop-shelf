@@ -1,0 +1,26 @@
+CARACTÉRISTIQUES D'ENTRETIEN — Boîte-pont automatique A-11
+
+Couples de serrage
+
+Organe à serrer cm.kg Nm
+Carter de boîte-pont x Moteur 12 mm 650 64
+10 mm 470 46
+Plateau d'entraînement x Vilebrequin 650 64
+Convertisseur de couple x Plôteau d'entrainement 280 27
+Couvercle inférieur de convertisseur de couple x Carter de boïte-pont 230 23
+Couvercle pare-poussière x Carter de balte-pont 185 18
+Pompe à huile 225 22
+Distributeur hydraulique 100 10
+Crépine d'huile 100 10
+Carter inférieur 50 4,9
+Bouchon de vidange de carter inférieur 500 49
+Ecrou de raccord de conduit de radiateur 350 34
+Bouchon d'essai 75 7,4
+Contacteur de point mort x Carter de boïte-pont 55 5,4
+Contacteur de paint mort 70 6,9
+Rotule x Bras inférieur 1.450 142
+Traverse de suspension x Chässis 1.300 127
+Longeron central x Chéssis 620 61
+Longéron central x Support de suspension de carter de boîte-pont 620 61
+Tuyeu d'échappement x Collecteur d'échappament 630 62
+

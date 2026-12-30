@@ -1,0 +1,63 @@
+CIRCUIT DE CLIMATISATION — Amplificateur de climatiseur CL-29
+
+AMPLIFICATEUR DE CLIMATISEUR
+
+Côté faisceau de fils électriques
+
+{Se reporter à la page CL-9.)
+
+le tableau ci-dessous.
+Conditions de vérification:
+
+VÉRIFICATION DE L'AMPLIFICATEUR
+
+VÉRIFIER LE CIRCUIT AMPLIFICATEUR
+Débrancher l'amplificateur et vérifier le bloc raccord de
+câblage du faisceau de fils électriques comme indiqué dans
+
+= {1} Contacteur d'allumage: sur ON
+(2) Levier de réglage de ternpératuré: sur MAX
+cooL
+(Moteurs 4A-GE, 2E avec la direction assistée) (3) Réglage de puissance de soufflerie: sur HI
+Elément à vérifier | Branchement de l'instrument Conditions de vérification Valeur spécifiée
+Continuité 13 — Masse — Continuité
+8 — Masse - Continuité
+15 — Masse
+luniquémänt 4A-GE) = Continuité
+« Placer le contacteur dé climetiseur sur :
+Tension 1 = Miss inatohi. Tension de la batterie
+(avec ün chauffage) Placer l& contacteur de climatiseur sur arrët. Aucune tension
+1-M — Tension de 18 batterie
+annees Placer ln commande de climatiseur sur arrêt, Auveuns tension
+18 — Masse Placer le contacteur de climatiseur sur : R
+(conduite à gauche et uni. | marche. Tansion de la batterie
+quement avec un =
+chauffage) Placar lo éontécteur de climatiseur sur art. Aucune la tañsion
+18 — Masse Placer les contacteurs de climatiseur ot ÉCONOQ sur L
+{conduite & droite at uni- marche. Tunsion de la batterle
+quement avez un Placer lé contacteurs de climatisuur et ECONO _.
+chautfage) sur arrêt. Aucune 1ensiün
+9 — Massa Placer les contacteurs de climotiseur ar ECONO sur Ténsion de In batterie
+(conduite à droite et unique- a
+mnt avec h r les contocteurs de climatiseur et
+seuncho  | SCOND air srèr. Aucune tension
+_ Tension de la batterie
+4 — Mosse
+Placer le contacteur d'allumage sur arrët. Aucune tension
+_ Tension de la batterie
+3 — Masse
+Placar le réglage de puissance de soutflenie sur arrêt Aucune tension
+_ Tension dé la batterie
+5 — Masse
+Placer le réglage de puissance de soufflarie sur arrêt. Aucune tension
+12 — Mosse — Tension de la batterie
+4
+(uniquement 4A:GE Placer le réglsge de puissance de soulllorie sur arrêt. Aucune tension
+Mettre le moteur en marche. Environ 10 à 14 V
+10 — Masse
+Arrèter le motaur. Aucune tunsidn
+Résistance 2 — 14 _ Environ 1,7 kft à 25°C
+17 — 14 _ Enwiron 250 {!
+
+Remplacer l'amplificateur quand le circuit est normal.
+

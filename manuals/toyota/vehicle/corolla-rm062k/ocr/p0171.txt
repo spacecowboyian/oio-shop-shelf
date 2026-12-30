@@ -1,0 +1,66 @@
+__ Moyeu d'essieu arrière et support (Type à jambe
+SUSPENSION ET ESSIEU élastique de suspension Mac-Pherson) SE-35
+
+VÉRIFICATION DU ROULEMENT DE MOYEU
+D'ESSIEU
+1. FAIRE TOURNER LE TAMBOUR DE FREIN OÙ DISQUE
+ROTATIF
+Faire tourner le tambour de frein ou le disque rotatif à la
+main et remplacer le roulement de moyeu d’essieu si la ro-
+tation est Irrégulière et difficile.
+2. DÉPOSER LES PIÈCES SUIVANTES:
+(Type à tambour de frein)
++ Tambour de frein
+(Type à disque de frein) J
+* Etrier de frein
++ Disque rotatif Res a
+
+3. VÉRIFIER LE JEU AXIAL DU ROULEMENT %
+Jeu maximum: 0,05 mm ce
+
+Démonter et vérifier le moyeu d'essieu si le jeu relevé ne
+se situe pas dans les limités prescrites. .
+
+DÉPOSE DU MOYEU D'ESSIEU ARRIÈRE ET
+DU SUPPORT
+{Se reporter à la page SE-34)
+
+1. DÉPOSER LES PIÈCES SUIVANTES:
+(Type à tambour de frein)
+e Tambour de frein
+(Type à disque de frein)
++ Etrier de frein
++ Disque rotatif
+2. DÉBRANCHER LA CANALISATION DE FREIN AU NIVEAU
+DU PLATEAU D'APPUI
+(Type à tambour de frein)
+
+Débrancher la canalisation de frein au niveau du plateau
+d'appui à l'aide de l'outil spécial SST.
+
+SST 09751-36011
+
+3. DÉPOSER LE MOYEU D'ESSIEU ARRIÈRE
+
+(a) Déposer les quatre boulons d'assemblage du moyeu
+d’essieu at du support.
+
+{b) Déposer le moyeu d'essieu et le fréin assemblés.
+{c) Séparer le joint torique du plateau d'appui.
+
+4. DÉPOSER LE SUPPORT D'ESSIEU ARRIÈRE
+(a) Désaccoupler la barre de réaction du support d'essieu.
+
+{b) Désaccoupler les bras de suspension No. 1 et No. 2
+du support d'essieu arrière. :
+
+{c) Déposer le support d'essieu arrière et le séparer de
+l'amortisseur arrière.
+
+REMPLACEMENT DU MOYEU D'ESSIEU
+ARRIÈRE ET DU ROULEMENT
+
+1.  DÉPOSER LE CONTRE-ÉCROU
+{a}  Défreiner l'écrou avec un marteau et un buürin.
+{b) Déposer le contre-écrou. h
+

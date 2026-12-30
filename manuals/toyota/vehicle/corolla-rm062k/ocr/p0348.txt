@@ -1,0 +1,46 @@
+EC-38 CIRCUITS ÉLECTRIQUES DE LA CARROSSERIE — Combiné de bord
+Except. Coupé: conduite à gauche, sans compte-tours (Except. Euro
+Bloc raccord Bloc raccord Bioc raccord
+de câblage ‘A de cébisge ‘‘B'° de cäbiage ‘’C’'
+| | \°
+884 LENS 6448 ELSN Gran
+arte
+No. Sur bloc raccord de câblage
+Voyant dé nivaiu F
+d'essence Sea 1 | Borne 28 de commande combinée
+2 | Bome 23 de commande combinée
+820 ) Juuge de niveau 3 | Borne 25 de commande combinée
+68 4 | Masse (sans théostst de réglage d'éclairage)
+eThermomktre d'eau Q 8-10 Borne 1 de rhéostat de réglage d'éclairage
+1 FRE ed) C6 A lavec un rhéostat de réglage d'éclairage)
+ete ocs 5 | Fusible TAIL
+Contes Aube 7 | Borns 1 de comminride de starter (série EE)
+orne 97 6 Bome 1 de contacteur de rappel de filtre à essence isûrie CE)
+8 | Manocontect de basse pression d'huile
+ges dioit 8 | Temporisateur de préchauffage {série CE]
+ATO— ©) Voyant de ' 10 | Bome 10 dé contacteur de désembueur de lunette arrière
+clignotant gauche L_ocs à
+A3 ON D-nr de a 2 | Fusible GAUGE
+feux do route | j
+A2 OO avant duvet à Fe 2 de relais d'intégration
+- porte Barnn 1 de contacteur de rappet de niveau de liquide de fréin, contsc-
+C3 o— NO c:2
+Désembusur de teur de frain de stétionnement ét contoctour à dépression (sdrie CE)
+A0 0 pente aride | 5 |
+5 | Fugible CHARGE
+Voyant de décharge +
+8-5 O— FO vor seine Z 85 6 | Fusible ENGINE
++0 à essence +0 A7 8 | Bome 3 de sonde émettrice de niveau d'essence
+Voyant de frein Olia 10 | Masse
+Témoin de starter On 1 | Borne 2 de sonde émentrice de niveau d'essonce
+te hele ne 2 | Contacteur de ptsfonnier sur porte
+LE Rs o e 3 | Fusible DOME
+moin de préchauffage E À
+HD ren nt ve D A9 5 | Sonde émattrice de thermomëtre d'aou
+do sécurité 83 6 | Masse
+“éclai 8 | Masse
+àS @ Voyant d'éclairage O'n4
+
+* Trait plein: type bimétal
+Ligne paintillée: typ# à bobinuge
+

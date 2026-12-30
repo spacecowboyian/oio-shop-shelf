@@ -1,0 +1,88 @@
+CIRCUIT DE CLIMATISATION — Amplificateur de climatiseur CL-31
+{Moteur 1C avec la direction assistée)
+Elément à vérifier | pingument de mesure Conditions de vérification Valeur spécifiée
+Continuité 10 — Masse _ Continuité
+11 — Masse - Continuité
+13 — 14 _ Continuité
+Tension _ Tension de la batrene
+2 — Masse
+Placer le contoëteur d'allumage:sur arrêt. Aucune tension
+6 = Masse : Tension de la bättérie
+lavec un, chauffage} Placer le contacteur de climatiseur sur arrêt. Aucune tension
+S:= Mis — Tension de lu batterie
+fsans chauffage) Placer lo.commandé de climatiseur sur arrét. Aucune tension
+9 — Masse — Tension de la batterie
+lsvoë un chauffoge) Placer le contacteur de climatiseur sur arrêt, Aucune tension
+— Tension de l& batterie
+3 — Masse
+Placer le réglage de puissance de souffert sur arrêt Aucune tension
+. Tension de lu batterie
+4 — Masse
+Placer le réglnge de puissance dé soutllerie sur arrêt. Aucune ténsion
+Meture le moteur en marche. Environ 10 à 14 V
+12 — Masse
+Arrèter la moteur. Aucune tension
+Résistance 11 — 13 _ Environ 1,7 kQ à 25°C
+8— 11 _ Environ 250 (
+
+(Moteur 1C sans direction assistée)
+
+Remplacer l’amnplificateur si les relevés sont exacts.
+
+Branchement de
+
+favec un chauffage)
+
+Elément à vérifier Hétroman: de Mesure Conditions de vérification Valeur spécifiée
+Continuité 10 — Masse _ Cominuité
+Tension _ Tension de ls batterie
+2 — Mosse
+Placer le contacteur d'allumage sur arrêt, Aucune tension
+6 = Mise _ Tension de le batterie
+
+Piacer le comtactour de climatiseur sur arrêt.
+
+Aucuno tension
+
+6 — Mosse
+{sans chauffage)
+
+Tension de ln batterie
+
+Placer là commande de climatiseur sur arrêt,
+
+Aüeune terbion
+
+3 — Messe
+
+Tension de la batterie
+
+Placer le réglage de puissencé sur arrët,
+
+Aucunt tension
+
+# — Mass
+
+Tension de la batterie
+
+Placer le réglage dé puissance de sauffleris sus arrét
+
+Aucune ténsion
+
+8 — Masse (uniquement
+sans direction assistée)
+
+Mettre le moteur en marche,
+
+Tension de la batterie
+
+Arrêter ls moteur:
+
+Aucune tension
+
+Résistance 11 — 14
+
+Environ 1,7 kQ à 25°C
+
+Remplacer l'amplificateur si les relevés sont exacts.
+

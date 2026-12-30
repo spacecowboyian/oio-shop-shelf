@@ -1,0 +1,109 @@
+CIRCUITS ÉLECTRIQUES DE LA CARROSSERIE — Commande électrique de rétroviseur
+
+EC-71
+
+COMMANDE ÉLECTRIQUE DE
+RÉTROVISEUR
+
+Fusible rodio
+154
+
+Commande électrique de rétroviseur
+
+—. À
+F4 + + \ £
+{ dé à 10. Supérieur à ? | Inférieur
+Ï quel Droit Vets (r | Vers le gauche 1 droit
+hi h
+NE Su NOEL US 4æa
+LS Gau \ 4
+che \ Droite Gouche \Droite
+FL 404
+{AMT ù b—
+FL 80A LL mn:
+(ALTI
+Barrorie
+}—
+
+Rétrovisgur à commande
+électriques
+
+LIRE
+
+Vérification de dispositif
+1. VÉRIFIER LA COMMANDE
+
+(Continuité)
+
+109 8765
+
+HE 767
+
+Rétroviseur
+
+Gauche
+
+Droit
+
+Borne
+Position de {a commande
+
+10 | 9
+
+Î 4
+
+Vers le haut
+
+Ô
+
+Vers le bas
+
+Vers la gauche
+
+Vers la droite
+
+o
+
+51753
+
+(Fonctionnement)
+
+Raccorder le câble positif (+) de la batterie à |a borne indi-
+quée dans la colonne À et le cèble négatif (—) de la batte-
+rie à là borne indiquée dans la colonne B puis vérifier que
+le solénoïde fonctionne comme indiqué dans la colonne C.
+
+VÉRIFIER LE RÉTROVISEUR
+
+A (+)
+
+B {—)
+
+C
+
+2
+
+1
+
+Le rétrovisaur s'oriente vers le haut
+
+1
+
+2
+
+Le rétroviseur s'oriente vers le bas
+
+1
+
+3
+
+Le rétroviseur s'oriente vers le droite
+
+3
+
+1
+
+Le rétroviseur s'uriente vers la gauche
+
+Remplacer le rétroviseur s'il ne réagit pas comme prévu.
+

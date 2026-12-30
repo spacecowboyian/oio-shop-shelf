@@ -1,0 +1,86 @@
+INTRODUCTION — instructions générales de travail IN-5
+
+4. Vérifier que les raccords de canalisationsetles blocs rac-
+cord de câblage sont correctement fixés et branchés.
+
+5. Pièces non-réutilisables
+
+(ai Remplacer systématiquement les goupilles fendues,
+les joints, les joints toriques, les joints d'étanchéité
+d'huile et toutes les autres pièces usables.
+
+fr, tb) Les pièces qui ne doivent pas être réutilisées sont iden-
+tifiées dans les illustrations par le symbole **@"".
+
+6. Pièces pré-enduites
+
+Les pièces pré-enduites sont principalement les boulons et
+les écrous qui ont été pré-enduits à l'usine d'un produit
+adhésif d'étanchéité.
+
+> (a) Quand une pièce pré-enduite doit être resserrée, des-
+serrée ou déplacée d'une façon ou d'une autre, elle
+doit être ré-enduite à l'aide du produit adhésif d'étan-
+chéité recommandé.
+
+(b) Méthode d'application de produit adhésif d'étanchéité
+sur une pièce pré-enduite
+
+{1} Eliminer les anciennes traces de produit adhésif
+d'étanchéité du filetage des boulons, écrous ou
+section filétées d'assemblage de la pièce con-
+cernée.
+
+(2) Assécher à l'air comprimé.
+
+(3) Enduire le filetage des boulons ou des écrous de
+produit adhésif d'étanchéité.
+
+(c) Les pièces pré-enduites sont identifiées dans les illus-
+trations par le symbole ‘#".
+
+7. Au besoin, appliquer un produit d'étanchéité sur les joints
+pour interdire les fuites.
+
+8. Appliquer scrupuleusement toutes les caractéristiques rela-
+tives aux couples de serrage. Effectuer systématiquement
+le serrage à l'aide d'une clé dynamométrique.
+
+9. Suivant la nature du travail à effectuer, l'emploi d'un outil
+spécial ISST) ou d'un produit spécial (SSM) peut s'avérer
+indispensable, Se servir de l'outil spécial SST ou du pro-
+duit spécial SSM en fonction des travaux à faire à chaque
+fois que cels est indiqué et respecter scrupuleusement la
+rnéthode de travail décrite. La liste des outils spéciaux SST
+et des produits spéciaux SSM peut être consultée à la fin
+de l'ouvrage.
+
+10. Lors du remplacement d'ün fusible, s'assurer que le fusi-
+ble neuf qui est employé possède un ampérage identique
+au fusible détruit. NE JAMAIS installer un fusible possé-
+dant un ampérage différent du fusible remplacé, qu'il sait
+supérieur où Inférieur.
+
+11. Toutes les précautions de sécurité nécessaires doivent être
+prises lors du lévage et du soutènement du véhicule. Ces
+opérations doivent toujours s'effectuer aux emplacements
+prévus à cet effet. (Se reporter à la page IN-6).
+
+(2) _ Quand le véhicule doit être relevé uniquement à l'avant
+
+ou à l'arrière, par mesure de sécurité, prendre soin de
+| caler préalablement les roues qui se trouvent à
+l'opposé des roues levées,
+
+(b) Après avoir levé le véhicule; le faire reposer sur des
+chandelles d'atelier suffisamment robustes pour sup:
+| porter le poids du véhicule, En effet, il est ext'ême-
+
+Produit adhésif d'étônchéité
+
+INOG3S
+
+ment dangereux d'effectuer des travaux sur un
+véhicule reposant uniquement sur le cric, même quand
+il s'agit d'un travail de courte durée.
+

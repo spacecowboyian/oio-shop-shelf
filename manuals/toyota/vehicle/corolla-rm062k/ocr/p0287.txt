@@ -1,0 +1,70 @@
+DR-54 DIRECTION — Direction assistée (Boîtier de direction)
+
+INSPECTION ET RÉPARATION DES PIÈCES
+CONSTITUTIVES DU BOÎTIER DE DIRECTION
+1.  INSPECTION DE LA CRÉMAILLÈRE
+
+(al Vérifier le cintrage de la crémaillère et le degré d'
+ou d'endornmagerment des dents.
+
+Limite de cintrage: 0,3 mm
+
+{b) Inspecter égslement le dos de la crémaillère pour.
+cas où elle serait usée ou endommagée.
+
+Remplacer la crémaillère en cas d’anomalie.
+
+2. MESURER LE JEU DE GRAISSAGE DE L'ARBRE ET
+
+25044
+
+MANCHON
+) Se servir d'un micromètre et d'un diamétreur pour m
+— rer le jeu de graissage.
+EE | Jeu de graissage nominal: 0,021 — 0,083 mm
+ho Limite de jeu: 0,125 mm
+f "e : Remplacer le manchon quand lalimite de jeu est dépa
+633196542116
+
+3. AU BESOIN, REMPLACER LE JOINT D'ÉTANC
+D'HUILE DE BOÎTIER DE CRÉMAILLÈRE ET LE MANC
+
+(a) Déposer le manchon à l'aide de l'outil spécial S
+SST 09612-65014
+
+MESURE DE PRÉCAUTION: Comme représenté sur l
+tration et en regardant du côté opposé à l'outil spécial S:
+vérifier que sa griffe est solidement prise dans le man
+
+Plaque
+d'acier
+
+SAOJSA 5A0270
+
+(b) Se servir d'un mandrin en laiton pour chasser le ja
+d'étanchéité d'huile,
+
+(c) Enduire la lèvre du joint d'étanchéité d’huile neuf dt
+liquide de direction assistée.
+
+{d)  Emmancher un joint d'étanchéité d'huile neuf à coup
+de marteau dans le boîtier avec une clé & douille de.
+24 mm et une barre.
+
+sn bus Lil (le) Emmancher un manchon neuf avec une clé à douills
+
+de 24 mm, une barre et à l’aide de l'outil spécial SSH
+= sur une profondeur de 69,5 rm.
+
+SST 09515-21010
+
+MESURE DE PRÉCAUTION: Si le manchon est emman-
+ché trop en profondeur, il déformera le boîtier. Par contre,
+s'il n'est pas engagé suffisamment, il constituera une,
+entrave au distributeur hydraulique. Il est donc essentiel.
+de se servir d'une presse et de reposer le manchon sur l&
+course indiquée. Quand ceci est terminé, reposer le distri:
+buteur hydraulique et vérifier qu'il tourne librement sans
+HNIGO W33Y2 rencontrer de résistance.
+
+ee D

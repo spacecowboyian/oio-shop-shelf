@@ -1,0 +1,55 @@
+SE-6 SUSPENSION ET ESSIEU — Géométrie des roues
+
+Carrassage Géométrie des roues arrière
+
+1. VÉRIFIER LE CARROSSAGE
+Angle de carrossage: Se reporter à la page A-13
+
+L'angle de carrossage n'est pas réglable de sorte que s'il
+ne se situe pas dans les limites prescrites, vérifier et rem-
+placer les pièces de la suspension concernées.
+
+RAU7S2
+
+2. VÉRIFIER LE PINCEMENT
+(Se reporter à la page SE-4)
+
+Pincement: norme de vérification 4 + 2 mm
+
+Régler le pincement avec la came quand il ne se situe pas
+dans les limites prescrites par les spécifications.
+
+3. RÉGLAGE DE PINCEMENT
+
+(a) Mesurer la distance comprise entre chaque disque de
+roue et coin du support de came et vérifier qu'elle est
+bien identique de chaque côté.
+
+Tolérance de réglage gauche-droite: inférieure à 3 mm
+
+Si la tolérance de réglage gauche-droite est supérieure à
+3 mm, effectuer le réglage de la façon décrite ci- dessous.
+
+* Sile pincement positif est inférieur à la valeur prescrite
+en direction du pincement négatif, allonger la longueur
+du bras le plus court à l'aide de la came.
+
++ Sile pincement positif est supérieur à la valeur prescrite
+en direction du pincement positif, raccourcir la longueur
+du bras le plus long à l'aide de la came,
+
+(b] Mesurer le pincement positif,
+Pincement: norme de réglage 4 + 1 mm
+
+Si la tolérance de réglage gauche-droite dans les limites
+prescrites mais que le pincement général ne s'y trouve pas,
+allonger ou raccourcir les deux bras sur la même valeur en
+tournant les cames de réglage dans la direction opposée
+et jusqu'à ce que la valeur de pincement nominale se situe
+dans les limites prescrites.
+
+N.B.: Le réglage du pincement varie d'environ 2,0 mm
+pour chaque graduation de la came (d'un côté).
+
+Pincement positif  Pincement négatif
+

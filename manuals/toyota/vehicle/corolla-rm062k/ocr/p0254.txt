@@ -1,0 +1,64 @@
+DIRECTION — Boîtier de direction mécanique DR-21
+
+INSPECTION ET RÉPARATION DES PIÈCES
+CONSTITUTIVES DU BOÎTIER DE DIRECTION
+
+1. INSPECTION DE LA CRÉMAILLÈRE
+
+{ai Vérifier le cintrage-de la crémaillère et le degré d'usure
+ou d'endormmagement des dents.
+
+Limite de cintrage: 0,3 mm
+
+{(b} Inspecter également le dos de la crémaillère pour le
+cas où elle serait usée ou endommagée.
+
+Remplacer la crémaillère en cas d'anomalie.
+
+MESURE DE PRÉCAUTION: Ne pas utiliser de brosse
+métallique pour nettoyer les pièces.
+
+AU BESOIN, REMPLACER LE ROULEMENT SUPÉRIEUR DE
+PIGNON DE CRÉMAILLÈRE
+
+(8) Déposer le roulement supérieur à l'aide de l'outil spé-
+cial SST.
+
+SST 09950-20017
+
+(b)  Reposer un roulernent supérieur neuf à l'aide de l'outil
+spécial SST.
+
+SST 09612-24013 (09612-10061)
+
+SAOESS ALT
+
+AU BESOIN, REMPLACER LE ROULEMENT INFÉRIEUR DE
+PIGNON DE CRÉMAILLÈRE
+
+(3) Réchauffer le boîtier de crémaillère de façon que sa
+température dépasse 80°C.
+
+(b) Frapper sur le boîtier de crémaillère avec un maillet
+en plastique ou avec un outil similaire de façon à per-
+mettre au roulement de se mettre en place par rappel.
+
+C1675 51026 |
+
+(c) Réchauffer le boîtier de crémaillère de façon que sa
+température dépasse 80°C.
+
+(d) Reposer un roulement inférieur neuf à l'aide de l'outil
+spécial SST.
+
+SST 09631-10010 et 09631-12020
+NB: Prendre soin 8 l'orientation du roulement.
+
+AU BESOIN, REMPLACER LE MANCHON DE GUIDAGE DE
+CRÉMAILLÈRE
+
+(a  Desserrer les rondelles à griffes et chasser le manchon
+de guidage de crémaillère du boîtier de crémaillère.
+
+Su1#18
+

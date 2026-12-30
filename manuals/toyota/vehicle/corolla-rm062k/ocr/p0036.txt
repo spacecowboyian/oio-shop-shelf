@@ -1,0 +1,80 @@
+ENSEMBLE BOITE DE VITESSES MANUELLE ET PONT AVANT — C40, C50 et C52
+
+Boites de vitesses
+B8M-17
+
+é moteur
+
+CMOOO!1)
+
+REMONTAGE DE LA BOÎTE DE VITESSES
+{Se reporter aux pages BM-5 à 7)
+
+,
+
+INTRODUIRE LE MOYEU D'EMBRAYAGE NO. 2 DANS LE
+MANCHON BALADEUR
+
+(8) Remonter le moyeu d'embrayage et les clavettes de
+sélection sur le manchon baladeur.
+
+Reposer les ressorts des clavettes de sélection en pre-
+nant soin de les plaçer sous les clavettes de sélection.
+
+MESURE DE PRÉCAUTION: Effectuer le tierçage appro-
+prié des ressorts de clavette de sélection de telle sorte que
+leurs coupes ne se trouvent pas dans le même alignement.
+
+REPOSER L'ENSEMBLE PIGNON DE TROISIÈME, ROULE-
+MENTS À GALETS CYLINDRIQUES, BAGUE DE SYNCHRO-
+NISATION ET MANCHON BALADEUR NO. 2 SUR L'ARBRE
+MOTEUR
+
+{a) Enduire les roulements à galets cylindriques d'huile
+pour engrenage.
+
+{b) Monter la bague de synchronisation sur le pignon et
+faire coïincider les rainures de la bague avec les cla-
+vettes de sélection.
+
+(c) Reposer le pignon de troisième et le manchon bala-
+deur No. 2 à l’aide d’une presse.
+REPOSER L'ANNEAU ÉLASTIQUE
+
+Choisir un anneau élastique favorisant un minimum de jeu
+axial et le monter sur l'arbre.
+
+{b}
+
+Repère | Epaisseur en mm | Repère | Epaisseur #n mm
+[e) 2,30 3 2,48
+1 2,36 4 2,54
+2 2,42 5 2,60
+
+MESURER LE JEU AXIAL DU PIGNON DE TROISIÈME
+
+Mesurer le jeu axial du pignon de troisième à l'aide d'un
+jeu de calés d'épaisseur.
+
+Jeu nominal: 0,10 — 0,35 mm
+
+REPOSER LA BAGUE DE SYNCHRONISATION, LES ROU-
+
+LEMENTS A GALETS CYLINDRIQUES, L'ENTRETOISE, LE
+
+PIGNON DE QUATRIÈME ET LE ROULEMENT À BILLES
+
+RADIAL
+
+(a) Enduire les roulements à galets cylindriques d'huile
+pour engrenage.
+
+{bi Monter la bague de synchronisation sur le pignon et
+faire comcider les rainures de la bague avec les cla-
+vettes de sélection.
+
+(ci) Emmancher le roulement à billes radial à l'aide de l'outil
+spécial SST.
+
+SST 09608-12010 (09608-00070)
+

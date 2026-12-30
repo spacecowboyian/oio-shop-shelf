@@ -1,0 +1,54 @@
+am-86 ENSEMBLE BOITE DE VITESSES MANUELLE ET PONT AVANT — Différentiel (Boîtes de
+
+vitesses C 140 et C150)
+
+MT0092
+
+MT0987 MYOOGÉ
+
+{d) Mesurer le jeu réactif de denture d'un pignon plané-
+taire tout en répoussant un des pignons vers le carter.
+
+Jeu réactif de denture nominal: 0,05 — 0,20 mm
+
+Se servir du tableau ci-dessous comme moyen de référence
+
+pour choisir les bagues de butée permettant d'obtenir le
+
+jeu réactif de denture se plaçant dans les limites spécifiées.
+
+Essayer de choisir des bagues dont l'épaisseur est égale
+de chaque côté.
+
+Epaisseur de bague de butée
+
+Epaisseur en mm Epaisseur en mm
+1,15 1,65
+1,55 1,70
+1,60 1,76
+
+Sile jeu réactif de denture ne se situe pas dans les limites
+spécifiées, remonter des bagues de butée de différente
+épaisseur.
+
+(e) Reposer la goupille d'arrêt.
+
+(1) Emmancher la goupille d'arrêt dans le carter et
+dans le trou de l'axe de pignons satellites avec
+un chasse-goupilles et un marteau,
+
+(2) Freiner le carter de différentiel.
+
+REPOSE DU DIFFÉRENTIEL
+
+4.
+
+REPOSER LE DIFFÉRENTIEL ASSEMBLÉ SUR LA
+BOÎTE-PONT
+
+{Se reporter aux descriptions 18 à 37 et 39 à 44 des pages
+BM-46 à 53)
+
+REPOSER LA BOÎTE-PONT
+(Se reporter à la page BM-4)
+

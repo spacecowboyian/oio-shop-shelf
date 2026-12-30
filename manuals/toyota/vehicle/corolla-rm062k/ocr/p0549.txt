@@ -1,0 +1,55 @@
+| A-4 CARACTÉRISTIQUES D'ENTRETIEN — Boîte-pont mécanique
+
+Caractéristiques techniques (Suite)
+
+Boîtes de Epaisseur de cale de réglane de palier de pignon planétaire Repère |
+vitesses M 2,65 mm
+C40, C50 et N 2,70 mm
+C52 (Suite) P 2,75 mm
+Q 2,80 mm
+R 2,85 mm
+S 2,90 mm
+É 2,95 mm
+U 3,00 rm
+Jeu vertical de levier de changement de vitesse 0,15 mm
+Boîtes de Arbre moteur
+vitesses Diamètre de tourillon de roulement à galets cylindriques Limite 24,970 mm
+C140 et Dismètre de tourillon de pignon de 3ème Limite 30,970 mm
+C150 Diamètre de tourillon de pignon de 4ème Limite 28,970 mm
+Disméètre de tourillon de pignon de 5ème Limite 24.870 mm
+Ovalisstion Limite 0,05 mm I
+Arbre de sortie
+Diamètre de tourillon de roulement à galets cylindriques Limite 32,970 mm
+Dismètre de tourilion de pignon de 1ère Limite 37,970 mm
+Diamètre de tourillon de pignon de 2ème Limite 31,970 mm
+Ovalisstion Limite 0,05 mm
+Jeu axisl de pignon 1ère Nominal 0,10 — 0,40 mm
+Limite 0,45 mm
+2ème Nominal 0,10 — 0,45 mm ;
+Limite 0,50 mm 1
+3ème Nominal 0,10 — 0,35 mm
+Limite 0,40 mm
+4ème Nominal 0,10 — 0,55 mm |
+Limite 0,60 mm
+5ème (C150) Norminal 0,10 — 0,57 mm
+Limite 0,65 mm
+Jeu de graissage de pignon
+Tère, 2ème, 3ème, 4ème et 5ème [C 150) Nominal 0,015 — 0,058 mm
+Limite 0,070 mm
+Jeu de fourchette à fourreau dé moyeu Limite 1,0 mm
+Jeu de bague de synchronisation à pignon Limite 0,6 mm
+Profondeur d'emmanchement de joint d'étanchéité d'huile
+Pignon mené d'indicateur de vitesse 15,6 — 16,0 mm
+Joint d'étanchéité d'huile gauche 2,1 — 2,7 mm
+Joint d'étanchéité d'huile droite 1,6 — 2,2 mm
+Joint d'étanchéité d'huile de couvercle d'arbre de commande 1,0 — 2,0 mm
+Joint d'étanchéité d'huile de pignon mené d'indicateur de vitesse 25 mm
+Epaisseur d'anneau élastique d'arbre moteur
+Moyeu d'embrayage No: 2 Repère
+A 2.30 mm
+B 2,36 mm
+[es 2,42 mm
+D 2,48 mm
+E 2,54 mm
+F 2,60 mm
+

@@ -1,0 +1,43 @@
+Boîtes de vitesses
+ENSEMBLE BOITE DE VITESSES MANUELLE ET PONT AVANT — C40, C50 et C52 BM-21
+
+SE
+
+RÉ
+
+ti
+
+CMOS CMO1CY
+
+5e
+En
+“
+
+CMO0BG CHAN 11
+
+19. DÉPOSER LE CARTER DE BOÎTE DE VITESSES
+
+20. REPOSER LES ARBRES MOTEUR ET DE SORTIE
+Reposer les arbres moteur et de sortie en même temps.
+
+21. REPOSER LES AXES DE FOURCHETTE ET LES FOUR-
+CHETTES
+
+{a) Introduire les fourchettes No. 1 et No. 2 dans les gor-
+ges des manchons baladeurs No. 1 et No. 2.
+
+{b) introduire l'axe de fourchette No. 1 dans le trou d'axe
+de fourchette No. 1.
+
+{c) Introduire les deux billes de blocage dans la fourchette
+de marche arrière (C50 et C52).
+
+(d) Reposer l'axe de fourchette No. 3 et la fourchette de
+marche arrière,
+
+{e) Reposer l'axe de fourchette No. 2 et la téte de
+sélection.
+
+{(f)  Reposer les trois boulons d'assemblage.
+Couple de serrage: 160 cm.kg (16 N-m)
+

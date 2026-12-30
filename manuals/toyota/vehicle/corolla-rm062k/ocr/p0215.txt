@@ -1,0 +1,78 @@
+CIRCUIT DE FREINAGE — Freins arrière
+
+20838 50038
+
+Bague pere- Coupelle Ressort Piston
+poussière
+
+RO S70
+
+3. DÉPOSER LA MÂCHOIRE AVANT
+
+(a) Déposer le ressort de rappel à l'aide de l'outil-spée*s
+SST.
+
+SST 09703-30010
+
+(b}) Déposer le ressort de maintien de mâchoire, les ce
+pelles et la goupille d'assemblage.
+
+{c) Décrocher le ressort d'ancrage de la mâchoire ava
+et déposer l8 mâchoire avant.
+
+DÉPOSER LE RESSORT D'ANCRAGE
+
+DÉPOSER LA MÂCHOIRE ARRIÈRE
+
+(3) Déposer le ressort de maintien de mâchoire, les cat
+pelles et la goupille d'assemblage.
+
+{b) Séparer le câble du frein de stationnement du plates
+d'ancrage à l'aide d'un tournevis.
+
+{c) Débrancher le câble de frein de stationnement du levis
+de commande et déposer la mächoire de frein arriètæ
+avec le tendeur à l'aide d'une paire de pinces.
+
+SÉPARER LE TENDEUR DE LA MÂCHOIRE ARRIÈRE
+
+{ai Déposer le ressort du levier de tendeur.
+
+{b} Déposer le tendeur avec le ressort de rappel.
+
+DÉSACCOUPLER LA CANALISATION DE FREIN DU CYLIN*
+
+DRE RÉCEPTEUR DE ROUE
+
+Débrancher la canalisation de frein à l'aide de l'outil SST*
+Se munir d'un récipient approprié pour récupérer le liquide
+de frein.
+
+SST 09751-36011
+DÉPOSER LE CYLINDRE RÉCEPTEUR DE ROUE
+
+AU BESOIN, RETIRER LES PIÈCES SUIVANTES DU CYLIN>
+DRE RÉCEPTEUR DE ROUE:
+
++ Les deux bagues pare-poussière
++ Les deux pistons
+
+* Les deux coupelles de piston
+
+* Le ressort
+
+INSPECTION DES PIÈCES CONSTITUTIVES DES
+FREINS ARRIÈRE
+
+Li
+
+MESURER LE DIAMÈTRE INTÉRIEUR DE TAMBOUR DE
+FREIN
+
+Diamètre intérieur nominal: 200,0 mm
+Diamètre intérieur maximum: 201,0 mm
+
+Si le tambour de frein est entaillé ou usé, il est éventuelle-
+ment possible de le rectifier au tour jusqu'à la limite de dia-
+mètre intérieur maximum.
+

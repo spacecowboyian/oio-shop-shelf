@@ -1,0 +1,68 @@
+EM-8 EMBRAYAGE — Embrayage complet
+
+3. MESURER LE VOILE DU VOLANT-MOTEUR
+
+Mesurer le voile du volant-moteur à l'aide d'un compsra-
+teur à cadran.
+
+Limite de voile: 0,1 mm
+
+Remplacer le volant-moteur si la limite de voile est
+dépsssée.
+
+C10972
+
+4. MESURER LE DEGRÉ D'USURE DU RESSORT
+DE DIAPHRAGME
+
+Mesurer l'üsure en profondeur et en largeur du ressort de
+diaphragme à l'aide d'un pied à coulisse.
+
+Limites: Profondeur 0,6 mm
+Largeur 5,0 mm
+
+Remplacer le carter d'embrayage si nécessaire.
+
+CLo?7es
+
+5. VÉRIFIER LA BUTÉE DE DÉBRAYAGE
+2 = Faire tourner la butée de débrayage à la main en lui impri-
+
+mant une pression dans le sens axial.
+< NB: La butée de débrayage étant lubrifiée de façon per-
+
+manente, elle n'exige aucun entretien ni lubrification.
+
+Remplacer le butée de débrayage en même temps que le
+moyeu si elle est endommagée.
+
+s:n97
+
+REPOSE DE L'EMBRAYAGE COMPLET
+(DESCRIPTIONS PRINCIPALES DES OPÉRA-
+TIONS DE DÉPOSE ET REPOSE)
+
+1. REPOSER LE DISQUE ET LE PLATEAU DE FERMETURE
+D'EMBRAYAGE SUR LE VOLANT-MOTEUR
+
+{a) introduire l'outil spécial SST dans le disque
+d'embrayage, les assembler et remonter le plateau de
+fermeture d'embrayage.
+(}
+
+CLONE CLOUI SST 09301-32010
+
+{bi Serrer uniformément les boulons en procédant pro-
+gressivement et tout en exerçant une préssion sur
+l'outil spécial SST. Effectuer le serrage en plusieurs
+passes sur le plateau de fermeture d'embrayage
+jusqu'à ce que ce dernier soit parfaitement bloqué
+dans la position appropriée. Serrer les boulons au cou-
+ple spécifié.
+
+SST 09301-32010
+Couple de serrage: 195 cm.kg (19 N-m)
+
+Repères d'alignement PS NB: Serrer en premier les boulons situés au plus près
+| cio2ss des goupilles d'assemblage.
+

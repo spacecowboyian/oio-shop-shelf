@@ -1,0 +1,63 @@
+ENSEMBLE BOITE DE VITESSES
+BA-10 AUTOMATIQUE ET PONT AVANT — Dépannage
+
+Essai de calage
+
+Le but de cet essai consiste à contrôler les performances générales de la boîte de vitesses et du moteur
+en mesurant les régimes maximums du moteur dans les gammes D et R.
+
+MESURE DE PRÉCAUTION:
+
+(a) Cet essai doit être effectué quand l'huile de boîte de vitesses se trouve à sa température normale
+de fonctionnement (50 —80°Ci).
+
+(b) L'essai ne doit pes durer sans interruption pendant plus de 5 secondes.
+MESURE DE RÉGIME DE CALAGE
+
+(a) Bloquer les roues avant et arrière avec des cales.
+
+{b}, Installer un tachymètre sur l8 moteur.
+
+{ci Serrer complétement le frein de stationnement
+
+{d), Enfoncer fortement la pédale de frein du pied gauche.
+
+lel Mettre le moteur en marche.
+
+{f}  Engager le levier sélecteur en gamme D. Enfoncer la pédale d'accélérateur jusqu'au plancher du
+pied droit, interpréter rapidement le régime moteur obtenu dans ces conditions.
+
+Régime de calage:
+Moteur 2E Europe 2.050 + 150 tr/mn, Except. Europe 2.000 + 150 tr/mn
+Moteur 4A-F Europe 2.150 + 160 tr/mn, Except. Europe 2.100 + 150 tr/mn
+
+(gl Effectuer le même essai en gamme R.
+
+ESTIMATION
+
+(a) Sile régime moteurest identique dans les deux gammes mais qu'il est inférieur à la valeur nominale:
++ Le rendement du moteur est insuffisant.
++ L'embrayage à roue libre de stator ne fonctionne pas correctement.
+(b) Si le régime de calage est supérieur à la valeur nominale en gamme D:
++ La pression de canalisation est trop basse
++ L'embrayage avant patine
++ L'embrayage à roue libre No. 2 ne fonctionne pas correctement.
+(c) Si le régime de calage est supérieur à la valeur norninale en gamme R:
++ La pression de canalisation est insuffisante
+° L'embrayage direct patine
++ Les freins de première et de marche arrière patinent
+
+d) Si le régime de calage est supérieur à la valeur nominale en gammes R et D:
+
++ Le pression de canalisation est trop basse
+P
+
++ Le niveau d'huile est insuffisant
+(D}}*
+
+A]
+
+L
+
+10047
+

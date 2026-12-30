@@ -1,0 +1,48 @@
+CIRCUITS ÉLECTRIQUES DE LA CARROSSERIE — Système de chauffage de siège EC-69
+
+SYSTÈME DE CHAUFFAGE DE SIÈGE
+Description du système
+
+Commande de chouffoge de siège
+
+LO
+Fusible de FO — — —
+se À LE
+
+LL
+Batterie ;
+il Coussin de siège h
+
+Commande de chauffage de siége Coussin de siège Dossier de siège
+
+2|1
+
+BEr7ÿ0
+W42GA43G27
+
+ës que le contacteur d'allumage est placé en position ON, le courant circule de la batterie à la borne 4 de
+commande de chauffage de siège.
+
+S exemples de fonctiorinement de chaque commande de chauffage de siège sont indiqués ci-après.
+
+4. Fonctionnement en mode ‘‘Hl''
+
+Dès que 18 commande de chauffage de siège est placée en position ‘’HI‘’, le courant circule de ta façon
+suivante: borne 4 + borne 2 de ls commande de chauffage de siège — borne 3 côté coussin de siège
+— le coussin de siège où il est divisé en circuit parallèle. Ensuite, le courant circule de la facon sui-
+vante: borne 2 du coussin de siège — borne 1 = borne 2 du dossier de siège = masse de la carrosse-
+rie pour que le dossier de siège puisse être réchauffé. Dans ce même temps, le courant emprunte
+également le circuit suivant: borne 1 du coussin de siège = borne 3 = borne 1 de la commande de
+Chauffage de siège — masse de la carrosserie pour que le coussin de siège puisse être réchauffé.
+
+Dès que la température en surface du siège dépasse 40°C, le courant est coupé par le thermostat pour
+que l8 température ne puisse plus augmenter. Quand la température descend en-dessous de 20°C, le
+contact est à nouveau établi par le thermostat pour que le siège soit réchauffé.
+
+Fonctionnement 8n mode ‘‘LO'‘
+
+Dés que la commande de chauffage de siège est placée en position “’LO’”’, le courant circule en série
+de la façon suivante: borne 4 — borne 3 de la commande de chauffage de siège —+ borne 1 — borne
+2 de coussin de siège — borne 1 — borne 2 de dossier de siège —> masse de la carrosserie pour que
+le coussin de siège puisse être réchaufté.
+

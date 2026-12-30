@@ -1,0 +1,44 @@
+ct 1
+
+CIRCUITS ÉLECTRIQUES DE LA CARROSSERIE — Dispositifs d'éclairage EC-19
+
+PANNE ORDRE DE VÉRIFICATION ORIGINE POSSIBLE
+Les projecteurs ne s'allument pas quand la Corn: À 45 10 — Défaillance de circuit de borne 4 du relais
+de commande de projecteurs
+
+mandé d'éclairage est placée en position HEAD
+
+i » Détalllance de bloc raccord de céblage où
+Les projecteurs ne $'étéignent pas quand la car _ Fe san
+mande d'éclairage est placée en position OFF AD eur À (ring relais de com-
+
+Vérifier le reteis d'inverseur Fe
+Auéune conversion dos projecteurs faux de route-crolsemant ls sue Voiles 3 du relais
+(Se reporter à ln noge EC-23) Luce
+Les projecteuré ne s'ellument pas an feux de
+croisement quand l& contacteur d'allumnge est . Détaillence du relnis d'éclairage Felix dé
+£n position ON ét la commande d'éclairage en touté-croisement
+
+position TAIL
+
+plantation des organes et schéma du bloc raccord de câblage]
+
+Relais de commande de projecteurs
+
+Êtt030
+
+BRANCHEMENT | CONDITIONS DE VÉRIFICATION ÉTAT SPÉCIFIÉ ORIGINE POSSIBLE
+
+Défaillance du relais de
+commande de projecteurs
+
+Vérifier le rolais de commande du pro-
+jecteurs {se reporter à la page EC-23) Bonétat
+
+1 — Masse Commande d'éclairage placée sur HEAD Continuité Défaillance de circuit de borne 1
+
+2 — Masse Défaillance de circuit de source
+3 — Masse : Tension de la battené! d'ufimentotion
+
+1 — Mousse Communde d'échiinage placée an position OFF Aucune continuité | Défaillance de circuit de borne 1
+

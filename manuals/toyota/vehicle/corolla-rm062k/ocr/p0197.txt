@@ -1,0 +1,61 @@
+FR-14 CIRCUIT DE FREINAGE — Servofrein
+
+Servofrein (type AISIN)
+PIÈCES CONSTITUTIVES
+
+Corps de soupape
+Anneau circulaire Tige de poussée
+
+Disque de réaction Tige d'actionnement
+
+Joint de carter Ressort de membrane
+
+Carter antérieur Ciavette d'arrér  SOUffler-protecteur
+Ch d' ouplement
+Forte-membrane Bague en feutre ape d'accoupl
+lore
+Bague-éponge
+
+Joint d'étanchéité de carter postérieur
+
+Membrane Carter postérieur
+
+: Couple de serrage indiqué
+
+DÉMONTAGE DU SERVOFREIN
+
+1. SÉPARER LES CARTERS ANTÉRIEUR ET POSTÉRIEUR
+
+(a)  Trécer des repères d'alignement sur les carters anté
+rieur et postérieur.
+
+(b) Installer le servofrein dans l'outil spécial SST.
+SST 09753-00013 et 09753-40010
+
+MESURE DE PRÉCAUTION: Prendre soin de ne pas trop
+serrer les deux écrous de fixation de l'outil spécial SST.
+
+{c) Faire pivoter le carter antérieur dans le sens des aiguil:
+
+BHOC4Z
+
+les d’une montre jusqu'à pouvoir le séparer du carter
+postérieur.
+
+(d) Desserrer les écrous supérieurs gauche et droit dé
+l'outil spécial SST et introduire les deux blocs de bois
+entre le carter antérieur et la plaque supérieure.
+
+MESURE DE PRÉCAUTION: Veiller à ce que les blocs de
+
+bois ne touchent pas le carter postérieur.
+
+(e)  Serrer Uniformément les quatre écrous d'accouple-
+ment du servofrein de façon à séparer les carters anté-
+rieur et postérieur.
+
+(N Retirer le ressort de membrane et la tige de poussée.
+
+saocx0| 2:  RETIRER LE SOUFFLET-PROTECTEUR DU CARTER POS:
+TÉRIEUR
+

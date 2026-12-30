@@ -1,0 +1,53 @@
+EC-58 CIRCUITS ÉLECTRIQUES DE LA CARROSSERIE — Combiné de bord
+
+2. VÉRIFIER L'ÉMETTEUR DE THERMOMËÈTRE D'EAU
+
+Cal Mesurer la résistance entre la borne et un point de m
+de la carrosserie,
+
+—— Température Résistance (0)
+
+°C Yazaki Nippondenso t
+
+50 : 226-320
+
+69 152,7 _
+
+acoosn 115 26,4°72 26,4';};;
+
+Remplacer l'émetteur de thermomètre d'eau si l'indice
+L de résistance n'est pas conforme aux spécifications.
+
+Voyant Système de voyant de basse pression d'huile
+
+- @) ES 1. VÉRIFIER LE FONCTIONNEMENT DU VOYANT DE BASS
+! PRESSION D'HUILE
+
+Contacteur d'alluma
+di dc (8) Débrancher le bloc raccord de câblage du manocot
+
+tact et mettre le bloc raccord de câblage à la ma
+[Batterie sur le faisceau de fils électriques.
+{(b} Placer le contacteur d'allumage en position ON et v
+L fier que le voyant s'allume.
+aznoë4 Si le voyant ne s'allume pas, retirer et inspecter la lam
+2. VÉRIFIER LE FONCTIONNEMENT DU MANOCONTACT
+
+{al  Débrancher le bloc raccord de câblage du contacteue.
+
+{b) Une continuité doit être relevée entre la borne et
+
+point de masse de la carrosserie quand le moteur
+O arrêté.
+
+O $ (c) Aucune continuité ne doit être relevée entre la born&
+
+et le point de masse de la carrosserie quand le moteut
+est en marche.
+
+N.B.: La pression d'huile doit dépasser 0,3 kg/emi
+_— (28 kPa).
+
+Remplacer le contacteur quand son fonctionnement n'est
+pas conforme aux Spécifications.
+
